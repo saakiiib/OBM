@@ -1,0 +1,374 @@
+{
+  "bangla-newspapers": {
+    "en": {
+      "title": "Bangla newspapers and news sources",
+      "description": "Find Bengali news sources and learn how to compare reporting before sharing a story.",
+      "sections": [
+        {
+          "heading": "Find a range of publishers",
+          "body": "Browse the media directory for national, regional, English-language and international publishers. Use the original publisher website to read the full report."
+        },
+        {
+          "heading": "Check before sharing",
+          "body": "Check the publication date, author and original source. Compare important claims across independent outlets, distinguish opinion from reporting, and look for corrections before forwarding a story."
+        },
+        {
+          "heading": "Find local coverage",
+          "body": "Use district and regional listings to discover local publishers. If a link is missing or broken, suggest a correction to OBM."
+        }
+      ],
+      "links": [
+        {
+          "label": "Media directory",
+          "url": "/categories/news-media"
+        },
+        {
+          "label": "District directory",
+          "url": "/districts"
+        },
+        {
+          "label": "Live news",
+          "url": "/live-news"
+        }
+      ]
+    },
+    "bn": {
+      "title": "বাংলা সংবাদপত্র ও সংবাদমাধ্যম",
+      "description": "বাংলা সংবাদমাধ্যম খুঁজুন এবং খবর শেয়ারের আগে বিভিন্ন সূত্র যাচাই করুন।",
+      "sections": [
+        {
+          "heading": "বিভিন্ন সংবাদমাধ্যম খুঁজুন",
+          "body": "জাতীয়, আঞ্চলিক, ইংরেজি ও আন্তর্জাতিক সংবাদমাধ্যমের জন্য ডিরেক্টরি দেখুন। সম্পূর্ণ প্রতিবেদন মূল সংবাদমাধ্যমের ওয়েবসাইটে পড়ুন।"
+        },
+        {
+          "heading": "শেয়ারের আগে যাচাই করুন",
+          "body": "প্রকাশের তারিখ, লেখক ও মূল সূত্র যাচাই করুন। গুরুত্বপূর্ণ দাবি একাধিক স্বাধীন সংবাদমাধ্যমে মিলিয়ে দেখুন, মতামত ও সংবাদ আলাদা করুন এবং সংশোধনী আছে কি না দেখুন।"
+        },
+        {
+          "heading": "স্থানীয় সংবাদ খুঁজুন",
+          "body": "স্থানীয় সংবাদমাধ্যমের জন্য জেলা ও আঞ্চলিক তালিকা দেখুন। কোনো লিংক অনুপস্থিত বা অকার্যকর হলে OBM-কে জানান।"
+        }
+      ],
+      "links": [
+        {
+          "label": "সংবাদমাধ্যমের ডিরেক্টরি",
+          "url": "/categories/news-media"
+        },
+        {
+          "label": "জেলা ডিরেক্টরি",
+          "url": "/districts"
+        },
+        {
+          "label": "সর্বশেষ সংবাদ",
+          "url": "/live-news"
+        }
+      ]
+    }
+  },
+  "bangladesh-jobs": {
+    "en": {
+      "title": "Bangladesh jobs and job circulars",
+      "description": "A practical guide to finding job opportunities and checking recruitment notices.",
+      "sections": [
+        {
+          "heading": "Start with the employer",
+          "body": "Search published job listings and visit the employer’s own careers page. Check the role, location, deadline and application method in the original notice."
+        },
+        {
+          "heading": "Prepare your application",
+          "body": "Keep a current CV and relevant qualifications ready. Tailor your application to the role and retain a copy of the notice and submission confirmation."
+        },
+        {
+          "heading": "Avoid recruitment scams",
+          "body": "Be cautious about unsolicited offers, personal payment requests and pressure to share identity documents. Confirm any official fee and payment channel independently before paying."
+        }
+      ],
+      "links": [
+        {
+          "label": "Published jobs",
+          "url": "/opportunities/job"
+        },
+        {
+          "label": "Job resources",
+          "url": "/categories/jobs"
+        }
+      ]
+    },
+    "bn": {
+      "title": "বাংলাদেশে চাকরি ও নিয়োগ বিজ্ঞপ্তি",
+      "description": "চাকরির সুযোগ খোঁজা ও নিয়োগ বিজ্ঞপ্তি যাচাইয়ের ব্যবহারিক নির্দেশিকা।",
+      "sections": [
+        {
+          "heading": "নিয়োগদাতার তথ্য দিয়ে শুরু করুন",
+          "body": "প্রকাশিত চাকরির তালিকা দেখুন এবং নিয়োগদাতার নিজস্ব ক্যারিয়ার পেজে যান। মূল বিজ্ঞপ্তিতে পদ, কর্মস্থল, শেষ তারিখ ও আবেদন পদ্ধতি যাচাই করুন।"
+        },
+        {
+          "heading": "আবেদনের প্রস্তুতি নিন",
+          "body": "হালনাগাদ জীবনবৃত্তান্ত ও প্রাসঙ্গিক যোগ্যতার নথি প্রস্তুত রাখুন। পদের সঙ্গে মিলিয়ে আবেদন করুন এবং বিজ্ঞপ্তি ও আবেদন নিশ্চিতকরণের কপি রাখুন।"
+        },
+        {
+          "heading": "নিয়োগ প্রতারণা এড়ান",
+          "body": "অযাচিত চাকরির প্রস্তাব, ব্যক্তিগত অ্যাকাউন্টে টাকা চাওয়া ও পরিচয়পত্র দেওয়ার চাপ সম্পর্কে সতর্ক থাকুন। কোনো ফি দেওয়ার আগে সরকারি বা প্রাতিষ্ঠানিক সূত্রে ফি ও পেমেন্ট পদ্ধতি যাচাই করুন।"
+        }
+      ],
+      "links": [
+        {
+          "label": "প্রকাশিত চাকরি",
+          "url": "/opportunities/job"
+        },
+        {
+          "label": "চাকরির তথ্যসূত্র",
+          "url": "/categories/jobs"
+        }
+      ]
+    }
+  },
+  "international-scholarships": {
+    "en": {
+      "title": "International scholarships for Bangladeshi students",
+      "description": "Plan a scholarship search, compare funding and prepare a strong application.",
+      "sections": [
+        {
+          "heading": "Choose your study options",
+          "body": "Decide your subject, degree level and preferred destinations. Search scholarship listings and university funding pages, then verify nationality and academic eligibility directly with the provider."
+        },
+        {
+          "heading": "Compare total funding",
+          "body": "Check whether tuition, living expenses, travel or other costs are covered. A scholarship described as funded may still leave expenses for the student; read the award terms carefully."
+        },
+        {
+          "heading": "Plan the application",
+          "body": "Create a checklist for transcripts, references, personal statements and language evidence if requested. Record deadlines and time zones, and apply using the official provider’s instructions."
+        }
+      ],
+      "links": [
+        {
+          "label": "Scholarship listings",
+          "url": "/opportunities/scholarship"
+        },
+        {
+          "label": "Scholarship providers",
+          "url": "/categories/scholarship-providers"
+        }
+      ]
+    },
+    "bn": {
+      "title": "বাংলাদেশি শিক্ষার্থীদের জন্য আন্তর্জাতিক বৃত্তি",
+      "description": "বৃত্তি খোঁজার পরিকল্পনা, অর্থায়ন তুলনা ও আবেদন প্রস্তুতির নির্দেশিকা।",
+      "sections": [
+        {
+          "heading": "পড়াশোনার সুযোগ বেছে নিন",
+          "body": "বিষয়, ডিগ্রির স্তর ও পছন্দের দেশ ঠিক করুন। বৃত্তির তালিকা ও বিশ্ববিদ্যালয়ের অর্থায়ন পেজ দেখুন এবং প্রদানকারীর কাছে জাতীয়তা ও শিক্ষাগত যোগ্যতার শর্ত যাচাই করুন।"
+        },
+        {
+          "heading": "মোট অর্থায়ন তুলনা করুন",
+          "body": "টিউশন ফি, জীবনযাত্রা, ভ্রমণ ও অন্যান্য খরচ অন্তর্ভুক্ত কি না দেখুন। অর্থায়িত বৃত্তিতেও শিক্ষার্থীর কিছু খরচ থাকতে পারে; শর্ত ভালোভাবে পড়ুন।"
+        },
+        {
+          "heading": "আবেদনের পরিকল্পনা করুন",
+          "body": "ট্রান্সক্রিপ্ট, সুপারিশপত্র, ব্যক্তিগত বিবৃতি ও প্রয়োজন হলে ভাষাগত যোগ্যতার তালিকা তৈরি করুন। শেষ তারিখ ও সময় অঞ্চল নোট করুন এবং প্রদানকারীর নির্দেশনা অনুযায়ী আবেদন করুন।"
+        }
+      ],
+      "links": [
+        {
+          "label": "বৃত্তির তালিকা",
+          "url": "/opportunities/scholarship"
+        },
+        {
+          "label": "বৃত্তি প্রদানকারী",
+          "url": "/categories/scholarship-providers"
+        }
+      ]
+    }
+  },
+  "bangladesh-government-services": {
+    "en": {
+      "title": "Bangladesh government services online",
+      "description": "Find official public-service resources and prepare before using online services.",
+      "sections": [
+        {
+          "heading": "Find the appropriate service",
+          "body": "Use the government directory to locate public-service websites, including passport, identity and birth-registration resources. Start from the responsible authority rather than an unofficial intermediary."
+        },
+        {
+          "heading": "Prepare documents",
+          "body": "Read the current requirements, fees and appointment instructions on the official website. Keep your reference numbers and receipts, and check whether an in-person appointment is required."
+        },
+        {
+          "heading": "Protect your information",
+          "body": "Do not send passwords, one-time codes or identity documents to unverified contacts. OBM is a directory, not a government agency, and does not process government applications."
+        }
+      ],
+      "links": [
+        {
+          "label": "Government directory",
+          "url": "/categories/government"
+        },
+        {
+          "label": "Bangladesh National Portal",
+          "url": "https://bangladesh.gov.bd/"
+        }
+      ]
+    },
+    "bn": {
+      "title": "বাংলাদেশের অনলাইন সরকারি সেবা",
+      "description": "সরকারি সেবার নির্ভরযোগ্য তথ্যসূত্র খুঁজুন ও অনলাইন সেবার প্রস্তুতি নিন।",
+      "sections": [
+        {
+          "heading": "সঠিক সেবা খুঁজুন",
+          "body": "পাসপোর্ট, পরিচয়পত্র ও জন্মনিবন্ধনসহ সরকারি সেবার ওয়েবসাইট খুঁজতে সরকারি ডিরেক্টরি দেখুন। অননুমোদিত মধ্যস্থতাকারীর পরিবর্তে সংশ্লিষ্ট কর্তৃপক্ষের ওয়েবসাইট থেকে শুরু করুন।"
+        },
+        {
+          "heading": "নথি প্রস্তুত করুন",
+          "body": "সরকারি ওয়েবসাইটে বর্তমান শর্ত, ফি ও অ্যাপয়েন্টমেন্টের নির্দেশনা পড়ুন। রেফারেন্স নম্বর ও রসিদ সংরক্ষণ করুন এবং সরাসরি উপস্থিতির প্রয়োজন আছে কি না যাচাই করুন।"
+        },
+        {
+          "heading": "নিজের তথ্য সুরক্ষিত রাখুন",
+          "body": "অযাচাইকৃত ব্যক্তির কাছে পাসওয়ার্ড, এককালীন কোড বা পরিচয়পত্র পাঠাবেন না। OBM একটি ডিরেক্টরি, সরকারি সংস্থা নয় এবং সরকারি আবেদন প্রক্রিয়া করে না।"
+        }
+      ],
+      "links": [
+        {
+          "label": "সরকারি ডিরেক্টরি",
+          "url": "/categories/government"
+        },
+        {
+          "label": "বাংলাদেশ জাতীয় তথ্য বাতায়ন",
+          "url": "https://bangladesh.gov.bd/"
+        }
+      ]
+    }
+  },
+  "bengali-communities-abroad": {
+    "en": {
+      "title": "Bangladeshi communities abroad",
+      "description": "Discover community organisations, events and useful resources for Bangladeshis overseas.",
+      "sections": [
+        {
+          "heading": "Explore by country",
+          "body": "Browse the country directory for local organisations and useful services. Contact organisations directly to confirm membership, availability and local activities."
+        },
+        {
+          "heading": "Find community events",
+          "body": "Check the events section and the organiser’s own page for the date, venue, accessibility and registration details. Confirm arrangements before travelling."
+        },
+        {
+          "heading": "Help improve the directory",
+          "body": "Suggest a community organisation, public event or useful website using the submission form. Include a public source and clear description; do not submit private personal information."
+        }
+      ],
+      "links": [
+        {
+          "label": "Country directory",
+          "url": "/probashi"
+        },
+        {
+          "label": "Events",
+          "url": "/opportunities/event"
+        },
+        {
+          "label": "Suggest a resource",
+          "url": "/submit"
+        }
+      ]
+    },
+    "bn": {
+      "title": "প্রবাসী বাংলাদেশি কমিউনিটি",
+      "description": "প্রবাসী বাংলাদেশিদের জন্য সংগঠন, অনুষ্ঠান ও দরকারি তথ্য খুঁজুন।",
+      "sections": [
+        {
+          "heading": "দেশ অনুযায়ী খুঁজুন",
+          "body": "স্থানীয় সংগঠন ও সেবা খুঁজতে দেশভিত্তিক ডিরেক্টরি দেখুন। সদস্যপদ, সেবা ও স্থানীয় কার্যক্রম নিশ্চিত করতে সরাসরি সংগঠনের সঙ্গে যোগাযোগ করুন।"
+        },
+        {
+          "heading": "কমিউনিটির অনুষ্ঠান খুঁজুন",
+          "body": "অনুষ্ঠানের তারিখ, স্থান, প্রবেশগম্যতা ও নিবন্ধনের তথ্যের জন্য অনুষ্ঠান বিভাগ ও আয়োজকের নিজস্ব পেজ দেখুন। যাত্রার আগে তথ্য নিশ্চিত করুন।"
+        },
+        {
+          "heading": "ডিরেক্টরি উন্নয়নে সাহায্য করুন",
+          "body": "তথ্য পাঠানোর ফর্মে কমিউনিটি সংগঠন, উন্মুক্ত অনুষ্ঠান বা দরকারি ওয়েবসাইটের প্রস্তাব দিন। প্রকাশ্য সূত্র ও স্পষ্ট বিবরণ দিন; ব্যক্তিগত গোপন তথ্য পাঠাবেন না।"
+        }
+      ],
+      "links": [
+        {
+          "label": "দেশভিত্তিক ডিরেক্টরি",
+          "url": "/probashi"
+        },
+        {
+          "label": "অনুষ্ঠান",
+          "url": "/opportunities/event"
+        },
+        {
+          "label": "তথ্য প্রস্তাব করুন",
+          "url": "/submit"
+        }
+      ]
+    }
+  },
+  "uk-bangladeshi-community": {
+    "en": {
+      "title": "Bangladeshi community resources in the UK",
+      "description": "Explore UK community resources, events and practical starting points for Bangladeshis.",
+      "sections": [
+        {
+          "heading": "Find local organisations",
+          "body": "Browse UK listings and look for community groups in your town or borough. Check the organisation’s public contact details and current programme before visiting."
+        },
+        {
+          "heading": "Use official public services",
+          "body": "For UK public services, start with GOV.UK or the relevant local council. For Bangladesh consular services, check the responsible Bangladesh mission through official channels. Requirements can change."
+        },
+        {
+          "heading": "Connect and contribute",
+          "body": "Browse events or suggest a UK Bengali community organisation to help others discover local resources. Share public information only and confirm event details with the organiser."
+        }
+      ],
+      "links": [
+        {
+          "label": "UK directory",
+          "url": "/probashi/uk"
+        },
+        {
+          "label": "UK government",
+          "url": "https://www.gov.uk/"
+        },
+        {
+          "label": "Events",
+          "url": "/opportunities/event"
+        }
+      ]
+    },
+    "bn": {
+      "title": "যুক্তরাজ্যে বাংলাদেশি কমিউনিটির তথ্য",
+      "description": "যুক্তরাজ্যে বাংলাদেশিদের জন্য কমিউনিটি, অনুষ্ঠান ও প্রয়োজনীয় তথ্যের সূচনা।",
+      "sections": [
+        {
+          "heading": "স্থানীয় সংগঠন খুঁজুন",
+          "body": "যুক্তরাজ্যের তালিকা দেখুন এবং নিজের শহর বা বরোতে কমিউনিটি সংগঠন খুঁজুন। যাওয়ার আগে প্রকাশ্য যোগাযোগের তথ্য ও বর্তমান কার্যক্রম যাচাই করুন।"
+        },
+        {
+          "heading": "সরকারি সেবা ব্যবহার করুন",
+          "body": "যুক্তরাজ্যের সরকারি সেবার জন্য GOV.UK বা সংশ্লিষ্ট স্থানীয় কাউন্সিল থেকে শুরু করুন। বাংলাদেশের কনস্যুলার সেবার জন্য সরকারি সূত্রে সংশ্লিষ্ট বাংলাদেশ মিশনের তথ্য দেখুন। শর্ত পরিবর্তিত হতে পারে।"
+        },
+        {
+          "heading": "যোগাযোগ করুন ও অবদান রাখুন",
+          "body": "স্থানীয় তথ্য অন্যদের জানাতে অনুষ্ঠান দেখুন বা যুক্তরাজ্যের বাংলা কমিউনিটি সংগঠনের প্রস্তাব দিন। শুধু প্রকাশ্য তথ্য শেয়ার করুন এবং আয়োজকের কাছে অনুষ্ঠানের তথ্য নিশ্চিত করুন।"
+        }
+      ],
+      "links": [
+        {
+          "label": "যুক্তরাজ্যের ডিরেক্টরি",
+          "url": "/probashi/uk"
+        },
+        {
+          "label": "যুক্তরাজ্য সরকার",
+          "url": "https://www.gov.uk/"
+        },
+        {
+          "label": "অনুষ্ঠান",
+          "url": "/opportunities/event"
+        }
+      ]
+    }
+  }
+}

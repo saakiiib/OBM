@@ -1,7 +1,7 @@
 @extends('layout')
 @section('title', $entry->title . ' | Online Bangla Media')
 @section('description', \Illuminate\Support\Str::limit((string) $entry->summary, 150))
-@section('robots', $entry->type === 'directory' && !$entry->verified_at ? 'noindex,follow' : 'index,follow')
+@section('robots', ($entry->type === 'news' || !trim((string)$entry->summary) || ($entry->type === 'directory' && !$entry->verified_at)) ? 'noindex,follow' : 'index,follow')
 @push('structured')
 <script type="application/ld+json">{!! json_encode(['@context'=>'https://schema.org','@type'=>'BreadcrumbList','itemListElement'=>[['@type'=>'ListItem','position'=>1,'name'=>'Home','item'=>url('/')],['@type'=>'ListItem','position'=>2,'name'=>config('obm.types')[$entry->type],'item'=>url('/opportunities/'.$entry->type)],['@type'=>'ListItem','position'=>3,'name'=>$entry->title,'item'=>url('/entry/'.$entry->slug)]]],JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT|JSON_UNESCAPED_SLASHES) !!}</script>
 @endpush

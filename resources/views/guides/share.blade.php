@@ -1,0 +1,2 @@
+@php($shareUrl = \App\Services\Seo::url(request()->getPathInfo()))
+<div class="obm12-share"><a href="https://wa.me/?text={{ rawurlencode($shareUrl) }}" target="_blank" rel="noopener noreferrer">{{ ($lang??'en')==='bn'?'হোয়াটসঅ্যাপে শেয়ার করুন':'Share on WhatsApp' }}</a><a href="https://www.facebook.com/sharer/sharer.php?u={{ rawurlencode($shareUrl) }}" target="_blank" rel="noopener noreferrer">Facebook</a></div>

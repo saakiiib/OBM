@@ -1,7 +1,7 @@
 @extends('layout')
 @section('title',($category?->name??config('obm.types')[$type]).' | Online Bangla Media')
-@section('description',$category?->description??'Find resources and opportunities from Online Bangla Media. Confirm details with the original provider.')
-@section('robots',request()->getQueryString()||$entries->isEmpty()?'noindex,follow':'index,follow')
+@section('description',$category?->description??'Explore '.strtolower(config('obm.types')[$type]).' for Bengali communities worldwide. Confirm details with the original provider.')
+@section('robots',count(array_diff(array_keys(request()->query()),['page']))||$entries->isEmpty()?'noindex,follow':'index,follow')
 @section('body')
 <p class="small"><a href="/">Home</a> / <a href="/categories">Categories</a></p><h1>{{ $category?->name??config('obm.types')[$type] }}</h1>
 @if($category?->name_bn)

@@ -1,0 +1,386 @@
+{
+  "dhaka": {
+    "name": "Dhaka",
+    "bn": "ঢাকা",
+    "division": "Dhaka",
+    "official": "https://dhaka.gov.bd/"
+  },
+  "faridpur": {
+    "name": "Faridpur",
+    "bn": "ফরিদপুর",
+    "division": "Dhaka",
+    "official": "https://faridpur.gov.bd/"
+  },
+  "gazipur": {
+    "name": "Gazipur",
+    "bn": "গাজীপুর",
+    "division": "Dhaka",
+    "official": "https://gazipur.gov.bd/"
+  },
+  "gopalganj": {
+    "name": "Gopalganj",
+    "bn": "গোপালগঞ্জ",
+    "division": "Dhaka",
+    "official": "https://gopalganj.gov.bd/"
+  },
+  "kishoreganj": {
+    "name": "Kishoreganj",
+    "bn": "কিশোরগঞ্জ",
+    "division": "Dhaka",
+    "official": "https://kishoreganj.gov.bd/"
+  },
+  "madaripur": {
+    "name": "Madaripur",
+    "bn": "মাদারীপুর",
+    "division": "Dhaka",
+    "official": "https://madaripur.gov.bd/"
+  },
+  "manikganj": {
+    "name": "Manikganj",
+    "bn": "মানিকগঞ্জ",
+    "division": "Dhaka",
+    "official": "https://manikganj.gov.bd/"
+  },
+  "munshiganj": {
+    "name": "Munshiganj",
+    "bn": "মুন্সীগঞ্জ",
+    "division": "Dhaka",
+    "official": "https://munshiganj.gov.bd/"
+  },
+  "narayanganj": {
+    "name": "Narayanganj",
+    "bn": "নারায়ণগঞ্জ",
+    "division": "Dhaka",
+    "official": "https://narayanganj.gov.bd/"
+  },
+  "narsingdi": {
+    "name": "Narsingdi",
+    "bn": "নরসিংদী",
+    "division": "Dhaka",
+    "official": "https://narsingdi.gov.bd/"
+  },
+  "rajbari": {
+    "name": "Rajbari",
+    "bn": "রাজবাড়ী",
+    "division": "Dhaka",
+    "official": "https://rajbari.gov.bd/"
+  },
+  "shariatpur": {
+    "name": "Shariatpur",
+    "bn": "শরীয়তপুর",
+    "division": "Dhaka",
+    "official": "https://shariatpur.gov.bd/"
+  },
+  "tangail": {
+    "name": "Tangail",
+    "bn": "টাঙ্গাইল",
+    "division": "Dhaka",
+    "official": "https://tangail.gov.bd/"
+  },
+  "bagerhat": {
+    "name": "Bagerhat",
+    "bn": "বাগেরহাট",
+    "division": "Khulna",
+    "official": "https://bagerhat.gov.bd/"
+  },
+  "chuadanga": {
+    "name": "Chuadanga",
+    "bn": "চুয়াডাঙ্গা",
+    "division": "Khulna",
+    "official": "https://chuadanga.gov.bd/"
+  },
+  "jashore": {
+    "name": "Jashore",
+    "bn": "যশোর",
+    "division": "Khulna",
+    "official": "https://jashore.gov.bd/"
+  },
+  "jhenaidah": {
+    "name": "Jhenaidah",
+    "bn": "ঝিনাইদহ",
+    "division": "Khulna",
+    "official": "https://jhenaidah.gov.bd/"
+  },
+  "khulna": {
+    "name": "Khulna",
+    "bn": "খুলনা",
+    "division": "Khulna",
+    "official": "https://khulna.gov.bd/"
+  },
+  "kushtia": {
+    "name": "Kushtia",
+    "bn": "কুষ্টিয়া",
+    "division": "Khulna",
+    "official": "https://kushtia.gov.bd/"
+  },
+  "magura": {
+    "name": "Magura",
+    "bn": "মাগুরা",
+    "division": "Khulna",
+    "official": "https://magura.gov.bd/"
+  },
+  "meherpur": {
+    "name": "Meherpur",
+    "bn": "মেহেরপুর",
+    "division": "Khulna",
+    "official": "https://meherpur.gov.bd/"
+  },
+  "narail": {
+    "name": "Narail",
+    "bn": "নড়াইল",
+    "division": "Khulna",
+    "official": "https://narail.gov.bd/"
+  },
+  "satkhira": {
+    "name": "Satkhira",
+    "bn": "সাতক্ষীরা",
+    "division": "Khulna",
+    "official": "https://satkhira.gov.bd/"
+  },
+  "bandarban": {
+    "name": "Bandarban",
+    "bn": "বান্দরবান",
+    "division": "Chattogram",
+    "official": "https://bandarban.gov.bd/"
+  },
+  "brahmanbaria": {
+    "name": "Brahmanbaria",
+    "bn": "ব্রাহ্মণবাড়িয়া",
+    "division": "Chattogram",
+    "official": "https://brahmanbaria.gov.bd/"
+  },
+  "chandpur": {
+    "name": "Chandpur",
+    "bn": "চাঁদপুর",
+    "division": "Chattogram",
+    "official": "https://chandpur.gov.bd/"
+  },
+  "chattogram": {
+    "name": "Chattogram",
+    "bn": "চট্টগ্রাম",
+    "division": "Chattogram",
+    "official": "https://chattogram.gov.bd/"
+  },
+  "cumilla": {
+    "name": "Cumilla",
+    "bn": "কুমিল্লা",
+    "division": "Chattogram",
+    "official": "https://comilla.gov.bd/"
+  },
+  "coxs-bazar": {
+    "name": "Cox's Bazar",
+    "bn": "কক্সবাজার",
+    "division": "Chattogram",
+    "official": "https://coxsbazar.gov.bd/"
+  },
+  "feni": {
+    "name": "Feni",
+    "bn": "ফেনী",
+    "division": "Chattogram",
+    "official": "https://feni.gov.bd/"
+  },
+  "khagrachhari": {
+    "name": "Khagrachhari",
+    "bn": "খাগড়াছড়ি",
+    "division": "Chattogram",
+    "official": "https://khagrachhari.gov.bd/"
+  },
+  "lakshmipur": {
+    "name": "Lakshmipur",
+    "bn": "লক্ষ্মীপুর",
+    "division": "Chattogram",
+    "official": "https://lakshmipur.gov.bd/"
+  },
+  "noakhali": {
+    "name": "Noakhali",
+    "bn": "নোয়াখালী",
+    "division": "Chattogram",
+    "official": "https://noakhali.gov.bd/"
+  },
+  "rangamati": {
+    "name": "Rangamati",
+    "bn": "রাঙ্গামাটি",
+    "division": "Chattogram",
+    "official": "https://rangamati.gov.bd/"
+  },
+  "bogura": {
+    "name": "Bogura",
+    "bn": "বগুড়া",
+    "division": "Rajshahi",
+    "official": "https://bogra.gov.bd/"
+  },
+  "joypurhat": {
+    "name": "Joypurhat",
+    "bn": "জয়পুরহাট",
+    "division": "Rajshahi",
+    "official": "https://joypurhat.gov.bd/"
+  },
+  "naogaon": {
+    "name": "Naogaon",
+    "bn": "নওগাঁ",
+    "division": "Rajshahi",
+    "official": "https://naogaon.gov.bd/"
+  },
+  "natore": {
+    "name": "Natore",
+    "bn": "নাটোর",
+    "division": "Rajshahi",
+    "official": "https://natore.gov.bd/"
+  },
+  "chapainawabganj": {
+    "name": "Chapainawabganj",
+    "bn": "চাঁপাইনবাবগঞ্জ",
+    "division": "Rajshahi",
+    "official": "https://chapainawabganj.gov.bd/"
+  },
+  "pabna": {
+    "name": "Pabna",
+    "bn": "পাবনা",
+    "division": "Rajshahi",
+    "official": "https://pabna.gov.bd/"
+  },
+  "rajshahi": {
+    "name": "Rajshahi",
+    "bn": "রাজশাহী",
+    "division": "Rajshahi",
+    "official": "https://rajshahi.gov.bd/"
+  },
+  "sirajganj": {
+    "name": "Sirajganj",
+    "bn": "সিরাজগঞ্জ",
+    "division": "Rajshahi",
+    "official": "https://sirajganj.gov.bd/"
+  },
+  "habiganj": {
+    "name": "Habiganj",
+    "bn": "হবিগঞ্জ",
+    "division": "Sylhet",
+    "official": "https://habiganj.gov.bd/"
+  },
+  "moulvibazar": {
+    "name": "Moulvibazar",
+    "bn": "মৌলভীবাজার",
+    "division": "Sylhet",
+    "official": "https://moulvibazar.gov.bd/"
+  },
+  "sunamganj": {
+    "name": "Sunamganj",
+    "bn": "সুনামগঞ্জ",
+    "division": "Sylhet",
+    "official": "https://sunamganj.gov.bd/"
+  },
+  "sylhet": {
+    "name": "Sylhet",
+    "bn": "সিলেট",
+    "division": "Sylhet",
+    "official": "https://sylhet.gov.bd/"
+  },
+  "dinajpur": {
+    "name": "Dinajpur",
+    "bn": "দিনাজপুর",
+    "division": "Rangpur",
+    "official": "https://dinajpur.gov.bd/"
+  },
+  "gaibandha": {
+    "name": "Gaibandha",
+    "bn": "গাইবান্ধা",
+    "division": "Rangpur",
+    "official": "https://gaibandha.gov.bd/"
+  },
+  "kurigram": {
+    "name": "Kurigram",
+    "bn": "কুড়িগ্রাম",
+    "division": "Rangpur",
+    "official": "https://kurigram.gov.bd/"
+  },
+  "lalmonirhat": {
+    "name": "Lalmonirhat",
+    "bn": "লালমনিরহাট",
+    "division": "Rangpur",
+    "official": "https://lalmonirhat.gov.bd/"
+  },
+  "nilphamari": {
+    "name": "Nilphamari",
+    "bn": "নীলফামারী",
+    "division": "Rangpur",
+    "official": "https://nilphamari.gov.bd/"
+  },
+  "panchagarh": {
+    "name": "Panchagarh",
+    "bn": "পঞ্চগড়",
+    "division": "Rangpur",
+    "official": "https://panchagarh.gov.bd/"
+  },
+  "rangpur": {
+    "name": "Rangpur",
+    "bn": "রংপুর",
+    "division": "Rangpur",
+    "official": "https://rangpur.gov.bd/"
+  },
+  "thakurgaon": {
+    "name": "Thakurgaon",
+    "bn": "ঠাকুরগাঁও",
+    "division": "Rangpur",
+    "official": "https://thakurgaon.gov.bd/"
+  },
+  "jamalpur": {
+    "name": "Jamalpur",
+    "bn": "জামালপুর",
+    "division": "Mymensingh",
+    "official": "https://jamalpur.gov.bd/"
+  },
+  "mymensingh": {
+    "name": "Mymensingh",
+    "bn": "ময়মনসিংহ",
+    "division": "Mymensingh",
+    "official": "https://mymensingh.gov.bd/"
+  },
+  "netrokona": {
+    "name": "Netrokona",
+    "bn": "নেত্রকোণা",
+    "division": "Mymensingh",
+    "official": "https://netrokona.gov.bd/"
+  },
+  "sherpur": {
+    "name": "Sherpur",
+    "bn": "শেরপুর",
+    "division": "Mymensingh",
+    "official": "https://sherpur.gov.bd/"
+  },
+  "barguna": {
+    "name": "Barguna",
+    "bn": "বরগুনা",
+    "division": "Barishal",
+    "official": "https://barguna.gov.bd/"
+  },
+  "barishal": {
+    "name": "Barishal",
+    "bn": "বরিশাল",
+    "division": "Barishal",
+    "official": "https://barisal.gov.bd/"
+  },
+  "bhola": {
+    "name": "Bhola",
+    "bn": "ভোলা",
+    "division": "Barishal",
+    "official": "https://bhola.gov.bd/"
+  },
+  "jhalakathi": {
+    "name": "Jhalakathi",
+    "bn": "ঝালকাঠি",
+    "division": "Barishal",
+    "official": "https://jhalakathi.gov.bd/"
+  },
+  "patuakhali": {
+    "name": "Patuakhali",
+    "bn": "পটুয়াখালী",
+    "division": "Barishal",
+    "official": "https://patuakhali.gov.bd/"
+  },
+  "pirojpur": {
+    "name": "Pirojpur",
+    "bn": "পিরোজপুর",
+    "division": "Barishal",
+    "official": "https://pirojpur.gov.bd/"
+  }
+}
