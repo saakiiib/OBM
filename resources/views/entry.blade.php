@@ -20,6 +20,12 @@
 @if($entry->event_start)
 <p>Event: {{ $entry->event_start->format('d M Y H:i T') }}</p>
 @endif
+@if($entry->type === 'job' && !empty($entry->details['company']))
+<p><strong>Employer:</strong> {{ $entry->details['company'] }}</p>
+@endif
+@if($entry->type === 'event' && !empty($entry->details['venue']))
+<p><strong>Venue:</strong> {{ $entry->details['venue'] }}</p>
+@endif
 @if($entry->type === 'directory')
 @if($entry->verified_at)
 @foreach(['subcategory'=>'Category','address'=>'Address','phone'=>'Telephone','contact_email'=>'Email'] as $field=>$label)

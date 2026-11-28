@@ -1,0 +1,1842 @@
+[
+  {
+    "id": "resource-daily-azadi",
+    "name": "Daily Azadi",
+    "website": "https://dainikazadi.net",
+    "category": "Regional News",
+    "subcategory": "Regional newspaper",
+    "country": "Bangladesh",
+    "district": "Chattogram",
+    "description": "Regional newspaper resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-daily-purbokone",
+    "name": "Daily Purbokone",
+    "website": "https://dainikpurbokone.net",
+    "category": "Regional News",
+    "subcategory": "Regional newspaper",
+    "country": "Bangladesh",
+    "district": "Chattogram",
+    "description": "Regional newspaper resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-suprobhat-bangladesh",
+    "name": "Suprobhat Bangladesh",
+    "website": "https://suprobhat.com",
+    "category": "Regional News",
+    "subcategory": "Regional newspaper",
+    "country": "Bangladesh",
+    "district": "Chattogram",
+    "description": "Regional newspaper resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-chattogram-pratidin",
+    "name": "Chattogram Pratidin",
+    "website": "https://ctgpratidin.com",
+    "category": "Regional News",
+    "subcategory": "Regional newspaper",
+    "country": "Bangladesh",
+    "district": "Chattogram",
+    "description": "Regional newspaper resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-sylhet-view",
+    "name": "Sylhet View",
+    "website": "https://sylhetview24.news",
+    "category": "Regional News",
+    "subcategory": "Regional newspaper",
+    "country": "Bangladesh",
+    "district": "Sylhet",
+    "description": "Regional newspaper resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-sylheter-dak",
+    "name": "Sylheter Dak",
+    "website": "https://sylheterdak.com.bd",
+    "category": "Regional News",
+    "subcategory": "Regional newspaper",
+    "country": "Bangladesh",
+    "district": "Sylhet",
+    "description": "Regional newspaper resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-daily-karatoa",
+    "name": "Daily Karatoa",
+    "website": "https://karatoa.com.bd",
+    "category": "Regional News",
+    "subcategory": "Regional newspaper",
+    "country": "Bangladesh",
+    "district": "Bogura",
+    "description": "Regional newspaper resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-gramer-kagoj",
+    "name": "Gramer Kagoj",
+    "website": "https://gramerkagoj.com",
+    "category": "Regional News",
+    "subcategory": "Regional newspaper",
+    "country": "Bangladesh",
+    "district": "Jashore",
+    "description": "Regional newspaper resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-amader-barisal",
+    "name": "Amader Barisal",
+    "website": "https://amaderbarisal.com",
+    "category": "Regional News",
+    "subcategory": "Regional newspaper",
+    "country": "Bangladesh",
+    "district": "Barishal",
+    "description": "Regional newspaper resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-comillar-kagoj",
+    "name": "Comillar Kagoj",
+    "website": "https://comillarkagoj.com",
+    "category": "Regional News",
+    "subcategory": "Regional newspaper",
+    "country": "Bangladesh",
+    "district": "Cumilla",
+    "description": "Regional newspaper resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-daily-cox-s-bazar",
+    "name": "Daily Cox's Bazar",
+    "website": "https://dailycoxsbazar.com",
+    "category": "Regional News",
+    "subcategory": "Regional newspaper",
+    "country": "Bangladesh",
+    "district": "Cox's Bazar",
+    "description": "Regional newspaper resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-cox-s-bazar-journal",
+    "name": "Cox's Bazar Journal",
+    "website": "https://coxsbazarjournal.com",
+    "category": "Regional News",
+    "subcategory": "Regional newspaper",
+    "country": "Bangladesh",
+    "district": "Cox's Bazar",
+    "description": "Regional newspaper resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-teknaf-today",
+    "name": "Teknaf Today",
+    "website": "https://teknaftoday.com",
+    "category": "Regional News",
+    "subcategory": "Regional newspaper",
+    "country": "Bangladesh",
+    "district": "Cox's Bazar",
+    "description": "Regional newspaper resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-purbanchal",
+    "name": "Purbanchal",
+    "website": "https://purbanchal.com",
+    "category": "Regional News",
+    "subcategory": "Regional newspaper",
+    "country": "Bangladesh",
+    "district": "Khulna",
+    "description": "Regional newspaper resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-rajshahi-news24",
+    "name": "Rajshahi News24",
+    "website": "https://rajshahinews24.com",
+    "category": "Regional News",
+    "subcategory": "Regional newspaper",
+    "country": "Bangladesh",
+    "district": "Rajshahi",
+    "description": "Regional newspaper resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-abp-ananda",
+    "name": "ABP Ananda",
+    "website": "https://bengali.abplive.com",
+    "category": "Indian Bengali Media",
+    "subcategory": "Bengali media",
+    "country": "India",
+    "district": "",
+    "description": "Bengali media resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-news18-bangla",
+    "name": "News18 Bangla",
+    "website": "https://bengali.news18.com",
+    "category": "Indian Bengali Media",
+    "subcategory": "Bengali media",
+    "country": "India",
+    "district": "",
+    "description": "Bengali media resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-tv9-bangla",
+    "name": "TV9 Bangla",
+    "website": "https://tv9bangla.com",
+    "category": "Indian Bengali Media",
+    "subcategory": "Bengali media",
+    "country": "India",
+    "district": "",
+    "description": "Bengali media resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-zee-24-ghanta",
+    "name": "Zee 24 Ghanta",
+    "website": "https://zeenews.india.com/bengali",
+    "category": "Indian Bengali Media",
+    "subcategory": "Bengali media",
+    "country": "India",
+    "district": "",
+    "description": "Bengali media resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-uttarbanga-sambad",
+    "name": "Uttarbanga Sambad",
+    "website": "https://uttarbangasambad.com",
+    "category": "Indian Bengali Media",
+    "subcategory": "Bengali media",
+    "country": "India",
+    "district": "",
+    "description": "Bengali media resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-ganashakti",
+    "name": "Ganashakti",
+    "website": "https://ganashakti.com",
+    "category": "Indian Bengali Media",
+    "subcategory": "Bengali media",
+    "country": "India",
+    "district": "",
+    "description": "Bengali media resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-janomot",
+    "name": "Janomot",
+    "website": "https://janomot.com",
+    "category": "Probashi Media",
+    "subcategory": "Diaspora publisher",
+    "country": "United Kingdom",
+    "district": "",
+    "description": "Diaspora publisher resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-potrika",
+    "name": "Potrika",
+    "website": "https://potrika.com",
+    "category": "Probashi Media",
+    "subcategory": "Diaspora publisher",
+    "country": "United Kingdom",
+    "district": "",
+    "description": "Diaspora publisher resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-bangla-mirror",
+    "name": "Bangla Mirror",
+    "website": "https://banglamirrornews.com",
+    "category": "Probashi Media",
+    "subcategory": "Diaspora publisher",
+    "country": "United Kingdom",
+    "district": "",
+    "description": "Diaspora publisher resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-ajker-saradin",
+    "name": "Ajker Saradin",
+    "website": "https://www.ajkersaradin.com",
+    "category": "Probashi Media",
+    "subcategory": "Diaspora publisher",
+    "country": "United Kingdom",
+    "district": "",
+    "description": "Diaspora publisher resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-london-bangla-news",
+    "name": "London Bangla News",
+    "website": "https://londonbanglanews.com",
+    "category": "Probashi Media",
+    "subcategory": "Diaspora publisher",
+    "country": "United Kingdom",
+    "district": "",
+    "description": "Diaspora publisher resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-thikana",
+    "name": "Thikana",
+    "website": "https://thikana.us",
+    "category": "Probashi Media",
+    "subcategory": "Diaspora publisher",
+    "country": "United States",
+    "district": "",
+    "description": "Diaspora publisher resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-weekly-bangalee",
+    "name": "Weekly Bangalee",
+    "website": "https://weeklybangalee.com",
+    "category": "Probashi Media",
+    "subcategory": "Diaspora publisher",
+    "country": "United States",
+    "district": "",
+    "description": "Diaspora publisher resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-bangla-sydney",
+    "name": "Bangla Sydney",
+    "website": "https://bangla-sydney.com",
+    "category": "Probashi Media",
+    "subcategory": "Diaspora publisher",
+    "country": "Australia",
+    "district": "",
+    "description": "Diaspora publisher resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-dhaka-post",
+    "name": "Dhaka Post",
+    "website": "https://dhakapost.com",
+    "category": "News & Media",
+    "subcategory": "Bangla news",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bangla news resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-news-bangla-24",
+    "name": "News Bangla 24",
+    "website": "https://newsbangla24.com",
+    "category": "News & Media",
+    "subcategory": "Bangla news",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bangla news resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-kalbela",
+    "name": "Kalbela",
+    "website": "https://kalbela.com",
+    "category": "News & Media",
+    "subcategory": "Bangla news",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bangla news resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-desh-rupantor",
+    "name": "Desh Rupantor",
+    "website": "https://deshrupantor.com",
+    "category": "News & Media",
+    "subcategory": "Bangla news",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bangla news resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-ajker-patrika",
+    "name": "Ajker Patrika",
+    "website": "https://ajkerpatrika.com",
+    "category": "News & Media",
+    "subcategory": "Bangla news",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bangla news resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-daily-inqilab",
+    "name": "Daily Inqilab",
+    "website": "https://dailyinqilab.com",
+    "category": "News & Media",
+    "subcategory": "Bangla news",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bangla news resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-naya-diganta",
+    "name": "Naya Diganta",
+    "website": "https://dailynayadiganta.com",
+    "category": "News & Media",
+    "subcategory": "Bangla news",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bangla news resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-daily-sangram",
+    "name": "Daily Sangram",
+    "website": "https://dailysangram.com",
+    "category": "News & Media",
+    "subcategory": "Bangla news",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bangla news resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-banglanews24",
+    "name": "Banglanews24",
+    "website": "https://banglanews24.com",
+    "category": "News & Media",
+    "subcategory": "Bangla news",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bangla news resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-dhaka-times",
+    "name": "Dhaka Times",
+    "website": "https://dhakatimes24.com",
+    "category": "News & Media",
+    "subcategory": "Bangla news",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bangla news resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-sarabangla",
+    "name": "Sarabangla",
+    "website": "https://sarabangla.net",
+    "category": "News & Media",
+    "subcategory": "Bangla news",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bangla news resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-barta24",
+    "name": "Barta24",
+    "website": "https://barta24.com",
+    "category": "News & Media",
+    "subcategory": "Bangla news",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bangla news resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-dhaka-mail",
+    "name": "Dhaka Mail",
+    "website": "https://dhakamail.com",
+    "category": "News & Media",
+    "subcategory": "Bangla news",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bangla news resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-bangladesh-sangbad-sangstha",
+    "name": "Bangladesh Sangbad Sangstha",
+    "website": "https://bssnews.net",
+    "category": "News & Media",
+    "subcategory": "Bangla news",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bangla news resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-the-business-post",
+    "name": "The Business Post",
+    "website": "https://businesspostbd.com",
+    "category": "English News",
+    "subcategory": "English newspaper",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "English newspaper resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-the-daily-observer",
+    "name": "The Daily Observer",
+    "website": "https://observerbd.com",
+    "category": "English News",
+    "subcategory": "English newspaper",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "English newspaper resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-the-independent-bangladesh",
+    "name": "The Independent Bangladesh",
+    "website": "https://theindependentbd.com",
+    "category": "English News",
+    "subcategory": "English newspaper",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "English newspaper resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-unb",
+    "name": "UNB",
+    "website": "https://unb.com.bd",
+    "category": "English News",
+    "subcategory": "English newspaper",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "English newspaper resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-reuters",
+    "name": "Reuters",
+    "website": "https://reuters.com",
+    "category": "International News",
+    "subcategory": "International media",
+    "country": "International",
+    "district": "",
+    "description": "International media resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-associated-press",
+    "name": "Associated Press",
+    "website": "https://apnews.com",
+    "category": "International News",
+    "subcategory": "International media",
+    "country": "International",
+    "district": "",
+    "description": "International media resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-al-jazeera",
+    "name": "Al Jazeera",
+    "website": "https://aljazeera.com",
+    "category": "International News",
+    "subcategory": "International media",
+    "country": "International",
+    "district": "",
+    "description": "International media resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-bbc-news",
+    "name": "BBC News",
+    "website": "https://bbc.com/news",
+    "category": "International News",
+    "subcategory": "International media",
+    "country": "International",
+    "district": "",
+    "description": "International media resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-france-24",
+    "name": "France 24",
+    "website": "https://france24.com/en/",
+    "category": "International News",
+    "subcategory": "International media",
+    "country": "International",
+    "district": "",
+    "description": "International media resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-radio-france-internationale",
+    "name": "Radio France Internationale",
+    "website": "https://rfi.fr/en/",
+    "category": "International News",
+    "subcategory": "International media",
+    "country": "International",
+    "district": "",
+    "description": "International media resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-jamuna-tv",
+    "name": "Jamuna TV",
+    "website": "https://jamuna.tv",
+    "category": "News & Media",
+    "subcategory": "TV channel",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "TV channel resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-ntv",
+    "name": "NTV",
+    "website": "https://ntvbd.com",
+    "category": "News & Media",
+    "subcategory": "TV channel",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "TV channel resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-ekattor-tv",
+    "name": "Ekattor TV",
+    "website": "https://ekattor.tv",
+    "category": "News & Media",
+    "subcategory": "TV channel",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "TV channel resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-dbc-news",
+    "name": "DBC News",
+    "website": "https://dbcnews.tv",
+    "category": "News & Media",
+    "subcategory": "TV channel",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "TV channel resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-channel-24",
+    "name": "Channel 24",
+    "website": "https://channel24bd.tv",
+    "category": "News & Media",
+    "subcategory": "TV channel",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "TV channel resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-rtv",
+    "name": "RTV",
+    "website": "https://rtvonline.com",
+    "category": "News & Media",
+    "subcategory": "TV channel",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "TV channel resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-banglavision",
+    "name": "Banglavision",
+    "website": "https://banglavision.tv",
+    "category": "News & Media",
+    "subcategory": "TV channel",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "TV channel resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-desh-tv",
+    "name": "Desh TV",
+    "website": "https://desh.tv",
+    "category": "News & Media",
+    "subcategory": "TV channel",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "TV channel resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-bangladesh-television",
+    "name": "Bangladesh Television",
+    "website": "https://btv.gov.bd",
+    "category": "News & Media",
+    "subcategory": "TV channel",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "TV channel resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-khulna-university",
+    "name": "Khulna University",
+    "website": "https://ku.ac.bd",
+    "category": "Education",
+    "subcategory": "University",
+    "country": "Bangladesh",
+    "district": "Khulna",
+    "description": "University resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-islamic-university",
+    "name": "Islamic University",
+    "website": "https://iu.ac.bd",
+    "category": "Education",
+    "subcategory": "University",
+    "country": "Bangladesh",
+    "district": "Kushtia",
+    "description": "University resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-jagannath-university",
+    "name": "Jagannath University",
+    "website": "https://jnu.ac.bd",
+    "category": "Education",
+    "subcategory": "University",
+    "country": "Bangladesh",
+    "district": "Dhaka",
+    "description": "University resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-comilla-university",
+    "name": "Comilla University",
+    "website": "https://cou.ac.bd",
+    "category": "Education",
+    "subcategory": "University",
+    "country": "Bangladesh",
+    "district": "Cumilla",
+    "description": "University resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-begum-rokeya-university",
+    "name": "Begum Rokeya University",
+    "website": "https://brur.ac.bd",
+    "category": "Education",
+    "subcategory": "University",
+    "country": "Bangladesh",
+    "district": "Rangpur",
+    "description": "University resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-university-of-barishal",
+    "name": "University of Barishal",
+    "website": "https://bu.ac.bd",
+    "category": "Education",
+    "subcategory": "University",
+    "country": "Bangladesh",
+    "district": "Barishal",
+    "description": "University resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-noakhali-science-and-technology-university",
+    "name": "Noakhali Science and Technology University",
+    "website": "https://nstu.edu.bd",
+    "category": "Education",
+    "subcategory": "University",
+    "country": "Bangladesh",
+    "district": "Noakhali",
+    "description": "University resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-hajee-mohammad-danesh-science-and-technology-university",
+    "name": "Hajee Mohammad Danesh Science and Technology University",
+    "website": "https://hstu.ac.bd",
+    "category": "Education",
+    "subcategory": "University",
+    "country": "Bangladesh",
+    "district": "Dinajpur",
+    "description": "University resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-pabna-university-of-science-and-technology",
+    "name": "Pabna University of Science and Technology",
+    "website": "https://pust.ac.bd",
+    "category": "Education",
+    "subcategory": "University",
+    "country": "Bangladesh",
+    "district": "Pabna",
+    "description": "University resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-mawlana-bhashani-science-and-technology-university",
+    "name": "Mawlana Bhashani Science and Technology University",
+    "website": "https://mbstu.ac.bd",
+    "category": "Education",
+    "subcategory": "University",
+    "country": "Bangladesh",
+    "district": "Tangail",
+    "description": "University resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-jashore-university-of-science-and-technology",
+    "name": "Jashore University of Science and Technology",
+    "website": "https://just.edu.bd",
+    "category": "Education",
+    "subcategory": "University",
+    "country": "Bangladesh",
+    "district": "Jashore",
+    "description": "University resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-bangladesh-agricultural-university",
+    "name": "Bangladesh Agricultural University",
+    "website": "https://bau.edu.bd",
+    "category": "Education",
+    "subcategory": "University",
+    "country": "Bangladesh",
+    "district": "Mymensingh",
+    "description": "University resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-sher-e-bangla-agricultural-university",
+    "name": "Sher-e-Bangla Agricultural University",
+    "website": "https://sau.edu.bd",
+    "category": "Education",
+    "subcategory": "University",
+    "country": "Bangladesh",
+    "district": "Dhaka",
+    "description": "University resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-sylhet-agricultural-university",
+    "name": "Sylhet Agricultural University",
+    "website": "https://sau.ac.bd",
+    "category": "Education",
+    "subcategory": "University",
+    "country": "Bangladesh",
+    "district": "Sylhet",
+    "description": "University resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-khulna-university-of-engineering-and-technology",
+    "name": "Khulna University of Engineering and Technology",
+    "website": "https://kuet.ac.bd",
+    "category": "Education",
+    "subcategory": "University",
+    "country": "Bangladesh",
+    "district": "Khulna",
+    "description": "University resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-rajshahi-university-of-engineering-and-technology",
+    "name": "Rajshahi University of Engineering and Technology",
+    "website": "https://ruet.ac.bd",
+    "category": "Education",
+    "subcategory": "University",
+    "country": "Bangladesh",
+    "district": "Rajshahi",
+    "description": "University resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-chittagong-university-of-engineering-and-technology",
+    "name": "Chittagong University of Engineering and Technology",
+    "website": "https://cuet.ac.bd",
+    "category": "Education",
+    "subcategory": "University",
+    "country": "Bangladesh",
+    "district": "Chattogram",
+    "description": "University resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-dhaka-university-of-engineering-and-technology",
+    "name": "Dhaka University of Engineering and Technology",
+    "website": "https://duet.ac.bd",
+    "category": "Education",
+    "subcategory": "University",
+    "country": "Bangladesh",
+    "district": "Gazipur",
+    "description": "University resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-bangladesh-university-of-professionals",
+    "name": "Bangladesh University of Professionals",
+    "website": "https://bup.edu.bd",
+    "category": "Education",
+    "subcategory": "University",
+    "country": "Bangladesh",
+    "district": "Dhaka",
+    "description": "University resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-bangladesh-open-university",
+    "name": "Bangladesh Open University",
+    "website": "https://bou.ac.bd",
+    "category": "Education",
+    "subcategory": "University",
+    "country": "Bangladesh",
+    "district": "Gazipur",
+    "description": "University resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-bangladesh-university-of-textiles",
+    "name": "Bangladesh University of Textiles",
+    "website": "https://butex.edu.bd",
+    "category": "Education",
+    "subcategory": "University",
+    "country": "Bangladesh",
+    "district": "Dhaka",
+    "description": "University resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-daffodil-international-university",
+    "name": "Daffodil International University",
+    "website": "https://daffodilvarsity.edu.bd",
+    "category": "Education",
+    "subcategory": "University",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "University resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-east-west-university",
+    "name": "East West University",
+    "website": "https://ewubd.edu",
+    "category": "Education",
+    "subcategory": "University",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "University resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-united-international-university",
+    "name": "United International University",
+    "website": "https://uiu.ac.bd",
+    "category": "Education",
+    "subcategory": "University",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "University resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-ahsanullah-university-of-science-and-technology",
+    "name": "Ahsanullah University of Science and Technology",
+    "website": "https://aust.edu",
+    "category": "Education",
+    "subcategory": "University",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "University resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-university-of-liberal-arts-bangladesh",
+    "name": "University of Liberal Arts Bangladesh",
+    "website": "https://ulab.edu.bd",
+    "category": "Education",
+    "subcategory": "University",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "University resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-university-of-asia-pacific",
+    "name": "University of Asia Pacific",
+    "website": "https://uap-bd.edu",
+    "category": "Education",
+    "subcategory": "University",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "University resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-international-islamic-university-chittagong",
+    "name": "International Islamic University Chittagong",
+    "website": "https://iiuc.ac.bd",
+    "category": "Education",
+    "subcategory": "University",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "University resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-green-university-of-bangladesh",
+    "name": "Green University of Bangladesh",
+    "website": "https://green.edu.bd",
+    "category": "Education",
+    "subcategory": "University",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "University resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-southeast-university",
+    "name": "Southeast University",
+    "website": "https://seu.edu.bd",
+    "category": "Education",
+    "subcategory": "University",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "University resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-stamford-university-bangladesh",
+    "name": "Stamford University Bangladesh",
+    "website": "https://stamforduniversity.edu.bd",
+    "category": "Education",
+    "subcategory": "University",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "University resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-primeasia-university",
+    "name": "Primeasia University",
+    "website": "https://primeasia.edu.bd",
+    "category": "Education",
+    "subcategory": "University",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "University resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-university-of-information-technology-and-sciences",
+    "name": "University of Information Technology and Sciences",
+    "website": "https://uits.edu.bd",
+    "category": "Education",
+    "subcategory": "University",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "University resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-bangladesh-accreditation-council",
+    "name": "Bangladesh Accreditation Council",
+    "website": "https://bac.gov.bd",
+    "category": "Education",
+    "subcategory": "University",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "University resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-dghs-facility-registry",
+    "name": "DGHS Facility Registry",
+    "website": "https://hrm.dghs.gov.bd/public/facility-registry",
+    "category": "Health",
+    "subcategory": "Hospital or health resource",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Hospital or health resource resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-national-institute-of-cancer-research-and-hospital",
+    "name": "National Institute of Cancer Research and Hospital",
+    "website": "https://nicrh.gov.bd",
+    "category": "Health",
+    "subcategory": "Hospital or health resource",
+    "country": "Bangladesh",
+    "district": "Dhaka",
+    "description": "Hospital or health resource resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-national-institute-of-neurosciences-and-hospital",
+    "name": "National Institute of Neurosciences and Hospital",
+    "website": "https://nins.gov.bd",
+    "category": "Health",
+    "subcategory": "Hospital or health resource",
+    "country": "Bangladesh",
+    "district": "Dhaka",
+    "description": "Hospital or health resource resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-national-institute-of-traumatology-and-orthopaedic-rehabilitation",
+    "name": "National Institute of Traumatology and Orthopaedic Rehabilitation",
+    "website": "https://nitor.gov.bd",
+    "category": "Health",
+    "subcategory": "Hospital or health resource",
+    "country": "Bangladesh",
+    "district": "Dhaka",
+    "description": "Hospital or health resource resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-national-institute-of-ophthalmology-and-hospital",
+    "name": "National Institute of Ophthalmology and Hospital",
+    "website": "https://nioh.gov.bd",
+    "category": "Health",
+    "subcategory": "Hospital or health resource",
+    "country": "Bangladesh",
+    "district": "Dhaka",
+    "description": "Hospital or health resource resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-national-institute-of-kidney-diseases-and-urology",
+    "name": "National Institute of Kidney Diseases and Urology",
+    "website": "https://nikdu.org.bd",
+    "category": "Health",
+    "subcategory": "Hospital or health resource",
+    "country": "Bangladesh",
+    "district": "Dhaka",
+    "description": "Hospital or health resource resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-bangladesh-specialized-hospital",
+    "name": "Bangladesh Specialized Hospital",
+    "website": "https://bshl.com.bd",
+    "category": "Health",
+    "subcategory": "Hospital or health resource",
+    "country": "Bangladesh",
+    "district": "Dhaka",
+    "description": "Hospital or health resource resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-anwer-khan-modern-medical-college-hospital",
+    "name": "Anwer Khan Modern Medical College Hospital",
+    "website": "https://akmmch.com",
+    "category": "Health",
+    "subcategory": "Hospital or health resource",
+    "country": "Bangladesh",
+    "district": "Dhaka",
+    "description": "Hospital or health resource resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-ahsania-mission-cancer-and-general-hospital",
+    "name": "Ahsania Mission Cancer and General Hospital",
+    "website": "https://amcghbd.org",
+    "category": "Health",
+    "subcategory": "Hospital or health resource",
+    "country": "Bangladesh",
+    "district": "Dhaka",
+    "description": "Hospital or health resource resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-evercare-hospital-chattogram",
+    "name": "Evercare Hospital Chattogram",
+    "website": "https://evercarebd.com/chattogram",
+    "category": "Health",
+    "subcategory": "Hospital or health resource",
+    "country": "Bangladesh",
+    "district": "Chattogram",
+    "description": "Hospital or health resource resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-chattagram-maa-o-shishu-hospital",
+    "name": "Chattagram Maa-O-Shishu Hospital",
+    "website": "https://cmoshbd.org",
+    "category": "Health",
+    "subcategory": "Hospital or health resource",
+    "country": "Bangladesh",
+    "district": "Chattogram",
+    "description": "Hospital or health resource resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-chattogram-medical-college",
+    "name": "Chattogram Medical College",
+    "website": "https://cmc.edu.bd",
+    "category": "Health",
+    "subcategory": "Hospital or health resource",
+    "country": "Bangladesh",
+    "district": "Chattogram",
+    "description": "Hospital or health resource resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-rajshahi-medical-college",
+    "name": "Rajshahi Medical College",
+    "website": "https://rmc.edu.bd",
+    "category": "Health",
+    "subcategory": "Hospital or health resource",
+    "country": "Bangladesh",
+    "district": "Rajshahi",
+    "description": "Hospital or health resource resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-mymensingh-medical-college",
+    "name": "Mymensingh Medical College",
+    "website": "https://mmc.gov.bd",
+    "category": "Health",
+    "subcategory": "Hospital or health resource",
+    "country": "Bangladesh",
+    "district": "Mymensingh",
+    "description": "Hospital or health resource resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-iedcr",
+    "name": "IEDCR",
+    "website": "https://iedcr.gov.bd",
+    "category": "Health",
+    "subcategory": "Hospital or health resource",
+    "country": "Bangladesh",
+    "district": "Dhaka",
+    "description": "Hospital or health resource resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-bangladesh-medical-and-dental-council",
+    "name": "Bangladesh Medical and Dental Council",
+    "website": "https://bmdc.org.bd",
+    "category": "Health",
+    "subcategory": "Hospital or health resource",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Hospital or health resource resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-rupali-bank",
+    "name": "Rupali Bank",
+    "website": "https://rupalibank.org",
+    "category": "Business",
+    "subcategory": "Bank or financial institution",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bank or financial institution resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-bangladesh-krishi-bank",
+    "name": "Bangladesh Krishi Bank",
+    "website": "https://krishibank.org.bd",
+    "category": "Business",
+    "subcategory": "Bank or financial institution",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bank or financial institution resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-ific-bank",
+    "name": "IFIC Bank",
+    "website": "https://ificbank.com.bd",
+    "category": "Business",
+    "subcategory": "Bank or financial institution",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bank or financial institution resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-islami-bank-bangladesh",
+    "name": "Islami Bank Bangladesh",
+    "website": "https://islamibankbd.com",
+    "category": "Business",
+    "subcategory": "Bank or financial institution",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bank or financial institution resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-jamuna-bank",
+    "name": "Jamuna Bank",
+    "website": "https://jamunabankbd.com",
+    "category": "Business",
+    "subcategory": "Bank or financial institution",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bank or financial institution resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-meghna-bank",
+    "name": "Meghna Bank",
+    "website": "https://meghnabank.com.bd",
+    "category": "Business",
+    "subcategory": "Bank or financial institution",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bank or financial institution resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-mercantile-bank",
+    "name": "Mercantile Bank",
+    "website": "https://mblbd.com",
+    "category": "Business",
+    "subcategory": "Bank or financial institution",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bank or financial institution resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-midland-bank",
+    "name": "Midland Bank",
+    "website": "https://midlandbankbd.net",
+    "category": "Business",
+    "subcategory": "Bank or financial institution",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bank or financial institution resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-mutual-trust-bank",
+    "name": "Mutual Trust Bank",
+    "website": "https://mutualtrustbank.com",
+    "category": "Business",
+    "subcategory": "Bank or financial institution",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bank or financial institution resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-national-bank",
+    "name": "National Bank",
+    "website": "https://nblbd.com",
+    "category": "Business",
+    "subcategory": "Bank or financial institution",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bank or financial institution resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-nrb-bank",
+    "name": "NRB Bank",
+    "website": "https://nrbbankbd.com",
+    "category": "Business",
+    "subcategory": "Bank or financial institution",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bank or financial institution resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-ncc-bank",
+    "name": "NCC Bank",
+    "website": "https://nccbank.com.bd",
+    "category": "Business",
+    "subcategory": "Bank or financial institution",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bank or financial institution resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-nrbc-bank",
+    "name": "NRBC Bank",
+    "website": "https://nrbcommercialbank.com",
+    "category": "Business",
+    "subcategory": "Bank or financial institution",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bank or financial institution resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-one-bank",
+    "name": "ONE Bank",
+    "website": "https://onebank.com.bd",
+    "category": "Business",
+    "subcategory": "Bank or financial institution",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bank or financial institution resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-premier-bank",
+    "name": "Premier Bank",
+    "website": "https://premierbankltd.com",
+    "category": "Business",
+    "subcategory": "Bank or financial institution",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bank or financial institution resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-prime-bank",
+    "name": "Prime Bank",
+    "website": "https://primebank.com.bd",
+    "category": "Business",
+    "subcategory": "Bank or financial institution",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bank or financial institution resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-pubali-bank",
+    "name": "Pubali Bank",
+    "website": "https://pubalibangla.com",
+    "category": "Business",
+    "subcategory": "Bank or financial institution",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bank or financial institution resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-shahjalal-islami-bank",
+    "name": "Shahjalal Islami Bank",
+    "website": "https://sjiblbd.com",
+    "category": "Business",
+    "subcategory": "Bank or financial institution",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bank or financial institution resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-southeast-bank",
+    "name": "Southeast Bank",
+    "website": "https://southeastbank.com.bd",
+    "category": "Business",
+    "subcategory": "Bank or financial institution",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bank or financial institution resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-standard-bank",
+    "name": "Standard Bank",
+    "website": "https://standardbankbd.com",
+    "category": "Business",
+    "subcategory": "Bank or financial institution",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bank or financial institution resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-trust-bank",
+    "name": "Trust Bank",
+    "website": "https://tblbd.com",
+    "category": "Business",
+    "subcategory": "Bank or financial institution",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bank or financial institution resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-united-commercial-bank",
+    "name": "United Commercial Bank",
+    "website": "https://ucb.com.bd",
+    "category": "Business",
+    "subcategory": "Bank or financial institution",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bank or financial institution resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-uttara-bank",
+    "name": "Uttara Bank",
+    "website": "https://uttarabank-bd.com",
+    "category": "Business",
+    "subcategory": "Bank or financial institution",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bank or financial institution resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-standard-chartered-bangladesh",
+    "name": "Standard Chartered Bangladesh",
+    "website": "https://sc.com/bd/",
+    "category": "Business",
+    "subcategory": "Bank or financial institution",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bank or financial institution resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-hsbc-bangladesh",
+    "name": "HSBC Bangladesh",
+    "website": "https://hsbc.com.bd",
+    "category": "Business",
+    "subcategory": "Bank or financial institution",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bank or financial institution resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-commercial-bank-of-ceylon-bangladesh",
+    "name": "Commercial Bank of Ceylon Bangladesh",
+    "website": "https://combank.net.bd/en/",
+    "category": "Business",
+    "subcategory": "Bank or financial institution",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bank or financial institution resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-bank-alfalah-bangladesh",
+    "name": "Bank Alfalah Bangladesh",
+    "website": "https://bankalfalah.com/bd/",
+    "category": "Business",
+    "subcategory": "Bank or financial institution",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bank or financial institution resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-state-bank-of-india-bangladesh",
+    "name": "State Bank of India Bangladesh",
+    "website": "https://sbibd.com",
+    "category": "Business",
+    "subcategory": "Bank or financial institution",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bank or financial institution resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-financial-institutions-division",
+    "name": "Financial Institutions Division",
+    "website": "https://fid.gov.bd",
+    "category": "Business",
+    "subcategory": "Bank or financial institution",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Bank or financial institution resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-islamic-development-bank-scholarships",
+    "name": "Islamic Development Bank Scholarships",
+    "website": "https://isdb.org/scholarships",
+    "category": "Scholarship providers",
+    "subcategory": "Funding provider",
+    "country": "International",
+    "district": "",
+    "description": "Funding provider resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-global-korea-scholarship",
+    "name": "Global Korea Scholarship",
+    "website": "https://studyinkorea.go.kr",
+    "category": "Scholarship providers",
+    "subcategory": "Funding provider",
+    "country": "International",
+    "district": "",
+    "description": "Funding provider resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-swiss-government-excellence-scholarships",
+    "name": "Swiss Government Excellence Scholarships",
+    "website": "https://sbfi.admin.ch",
+    "category": "Scholarship providers",
+    "subcategory": "Funding provider",
+    "country": "International",
+    "district": "",
+    "description": "Funding provider resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-university-of-oxford-funding",
+    "name": "University of Oxford Funding",
+    "website": "https://ox.ac.uk/admissions/graduate/fees-and-funding",
+    "category": "Scholarship providers",
+    "subcategory": "Funding provider",
+    "country": "International",
+    "district": "",
+    "description": "Funding provider resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-gates-cambridge",
+    "name": "Gates Cambridge",
+    "website": "https://gatescambridge.org",
+    "category": "Scholarship providers",
+    "subcategory": "Funding provider",
+    "country": "International",
+    "district": "",
+    "description": "Funding provider resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-rhodes-trust",
+    "name": "Rhodes Trust",
+    "website": "https://rhodeshouse.ox.ac.uk",
+    "category": "Scholarship providers",
+    "subcategory": "Funding provider",
+    "country": "International",
+    "district": "",
+    "description": "Funding provider resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-university-of-cambridge-funding",
+    "name": "University of Cambridge Funding",
+    "website": "https://cambridgetrust.org",
+    "category": "Scholarship providers",
+    "subcategory": "Funding provider",
+    "country": "International",
+    "district": "",
+    "description": "Funding provider resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-study-in-sweden-scholarships",
+    "name": "Study in Sweden Scholarships",
+    "website": "https://studyinsweden.se/scholarships/",
+    "category": "Scholarship providers",
+    "subcategory": "Funding provider",
+    "country": "International",
+    "district": "",
+    "description": "Funding provider resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-study-in-finland",
+    "name": "Study in Finland",
+    "website": "https://studyinfinland.fi",
+    "category": "Scholarship providers",
+    "subcategory": "Funding provider",
+    "country": "International",
+    "district": "",
+    "description": "Funding provider resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-study-in-germany",
+    "name": "Study in Germany",
+    "website": "https://study-in-germany.de",
+    "category": "Scholarship providers",
+    "subcategory": "Funding provider",
+    "country": "International",
+    "district": "",
+    "description": "Funding provider resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-educationusa",
+    "name": "EducationUSA",
+    "website": "https://educationusa.state.gov",
+    "category": "Scholarship providers",
+    "subcategory": "Funding provider",
+    "country": "International",
+    "district": "",
+    "description": "Funding provider resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-campus-france",
+    "name": "Campus France",
+    "website": "https://campusfrance.org",
+    "category": "Scholarship providers",
+    "subcategory": "Funding provider",
+    "country": "International",
+    "district": "",
+    "description": "Funding provider resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-study-in-japan",
+    "name": "Study in Japan",
+    "website": "https://studyinjapan.go.jp",
+    "category": "Scholarship providers",
+    "subcategory": "Funding provider",
+    "country": "International",
+    "district": "",
+    "description": "Funding provider resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-study-in-canada",
+    "name": "Study in Canada",
+    "website": "https://educanada.ca",
+    "category": "Scholarship providers",
+    "subcategory": "Funding provider",
+    "country": "International",
+    "district": "",
+    "description": "Funding provider resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-study-australia",
+    "name": "Study Australia",
+    "website": "https://studyaustralia.gov.au",
+    "category": "Scholarship providers",
+    "subcategory": "Funding provider",
+    "country": "International",
+    "district": "",
+    "description": "Funding provider resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-undp-jobs",
+    "name": "UNDP Jobs",
+    "website": "https://jobs.undp.org",
+    "category": "Jobs",
+    "subcategory": "Official recruitment resource",
+    "country": "International",
+    "district": "",
+    "description": "Official recruitment resource resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-world-bank-careers",
+    "name": "World Bank Careers",
+    "website": "https://worldbank.org/en/about/careers",
+    "category": "Jobs",
+    "subcategory": "Official recruitment resource",
+    "country": "International",
+    "district": "",
+    "description": "Official recruitment resource resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-reliefweb-jobs",
+    "name": "ReliefWeb Jobs",
+    "website": "https://reliefweb.int/jobs",
+    "category": "Jobs",
+    "subcategory": "Official recruitment resource",
+    "country": "International",
+    "district": "",
+    "description": "Official recruitment resource resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-uk-find-a-job",
+    "name": "UK Find a Job",
+    "website": "https://findajob.dwp.gov.uk",
+    "category": "Jobs",
+    "subcategory": "Official recruitment resource",
+    "country": "International",
+    "district": "",
+    "description": "Official recruitment resource resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-civil-service-jobs-uk",
+    "name": "Civil Service Jobs UK",
+    "website": "https://civilservicejobs.service.gov.uk",
+    "category": "Jobs",
+    "subcategory": "Official recruitment resource",
+    "country": "International",
+    "district": "",
+    "description": "Official recruitment resource resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-make-it-in-germany",
+    "name": "Make it in Germany",
+    "website": "https://make-it-in-germany.com",
+    "category": "Jobs",
+    "subcategory": "Official recruitment resource",
+    "country": "International",
+    "district": "",
+    "description": "Official recruitment resource resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-boesl",
+    "name": "BOESL",
+    "website": "https://boesl.gov.bd",
+    "category": "Jobs",
+    "subcategory": "Official recruitment resource",
+    "country": "International",
+    "district": "",
+    "description": "Official recruitment resource resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-bmet",
+    "name": "BMET",
+    "website": "https://bmet.gov.bd",
+    "category": "Jobs",
+    "subcategory": "Official recruitment resource",
+    "country": "International",
+    "district": "",
+    "description": "Official recruitment resource resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-bayt",
+    "name": "Bayt",
+    "website": "https://bayt.com",
+    "category": "Jobs",
+    "subcategory": "Official recruitment resource",
+    "country": "International",
+    "district": "",
+    "description": "Official recruitment resource resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-gulftalent",
+    "name": "GulfTalent",
+    "website": "https://gulftalent.com",
+    "category": "Jobs",
+    "subcategory": "Official recruitment resource",
+    "country": "International",
+    "district": "",
+    "description": "Official recruitment resource resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-bangladesh-centre-london",
+    "name": "Bangladesh Centre London",
+    "website": "https://bangladeshcentre.org.uk",
+    "category": "Community resources",
+    "subcategory": "Community or events resource",
+    "country": "United Kingdom",
+    "district": "",
+    "description": "Community or events resource resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-tower-hamlets-council",
+    "name": "Tower Hamlets Council",
+    "website": "https://towerhamlets.gov.uk",
+    "category": "Community resources",
+    "subcategory": "Community or events resource",
+    "country": "United Kingdom",
+    "district": "",
+    "description": "Community or events resource resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-british-bangladeshi-chamber-of-commerce",
+    "name": "British Bangladeshi Chamber of Commerce",
+    "website": "https://bbcc.org.uk",
+    "category": "Community resources",
+    "subcategory": "Community or events resource",
+    "country": "United Kingdom",
+    "district": "",
+    "description": "Community or events resource resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-ticketmaster-uk",
+    "name": "Ticketmaster UK",
+    "website": "https://ticketmaster.co.uk",
+    "category": "Community resources",
+    "subcategory": "Community or events resource",
+    "country": "United Kingdom",
+    "district": "",
+    "description": "Community or events resource resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-eventbrite-uk",
+    "name": "Eventbrite UK",
+    "website": "https://eventbrite.co.uk",
+    "category": "Community resources",
+    "subcategory": "Community or events resource",
+    "country": "United Kingdom",
+    "district": "",
+    "description": "Community or events resource resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-dubai-calendar",
+    "name": "Dubai Calendar",
+    "website": "https://visitdubai.com/en/whats-on",
+    "category": "Community resources",
+    "subcategory": "Events resource",
+    "country": "United Arab Emirates",
+    "district": "",
+    "description": "Events resource resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-abu-dhabi-calendar",
+    "name": "Abu Dhabi Calendar",
+    "website": "https://abudhabicalendar.ae",
+    "category": "Community resources",
+    "subcategory": "Events resource",
+    "country": "United Arab Emirates",
+    "district": "",
+    "description": "Events resource resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-qatar-calendar",
+    "name": "Qatar Calendar",
+    "website": "https://visitqatar.com/intl-en/events-calendar",
+    "category": "Community resources",
+    "subcategory": "Events resource",
+    "country": "Qatar",
+    "district": "",
+    "description": "Events resource resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-bangladesh-computer-council",
+    "name": "Bangladesh Computer Council",
+    "website": "https://bcc.gov.bd",
+    "category": "Government",
+    "subcategory": "Public services",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Public services resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-ict-division",
+    "name": "ICT Division",
+    "website": "https://ictd.gov.bd",
+    "category": "Government",
+    "subcategory": "Public services",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Public services resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-bangladesh-investment-development-authority",
+    "name": "Bangladesh Investment Development Authority",
+    "website": "https://bida.gov.bd",
+    "category": "Government",
+    "subcategory": "Public services",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Public services resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-department-of-social-services",
+    "name": "Department of Social Services",
+    "website": "https://dss.gov.bd",
+    "category": "Government",
+    "subcategory": "Public services",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Public services resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-department-of-women-affairs",
+    "name": "Department of Women Affairs",
+    "website": "https://dwa.gov.bd",
+    "category": "Government",
+    "subcategory": "Public services",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Public services resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-department-of-agricultural-extension",
+    "name": "Department of Agricultural Extension",
+    "website": "https://dae.gov.bd",
+    "category": "Government",
+    "subcategory": "Public services",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Public services resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-department-of-environment",
+    "name": "Department of Environment",
+    "website": "https://doe.gov.bd",
+    "category": "Government",
+    "subcategory": "Public services",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Public services resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-bangladesh-meteorological-department",
+    "name": "Bangladesh Meteorological Department",
+    "website": "https://bmd.gov.bd",
+    "category": "Government",
+    "subcategory": "Public services",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Public services resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-bangladesh-water-development-board",
+    "name": "Bangladesh Water Development Board",
+    "website": "https://bwdb.gov.bd",
+    "category": "Government",
+    "subcategory": "Public services",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Public services resource. Visit the original website for current information. Editorial review pending."
+  },
+  {
+    "id": "resource-bangladesh-post-office",
+    "name": "Bangladesh Post Office",
+    "website": "https://bdpost.gov.bd",
+    "category": "Government",
+    "subcategory": "Public services",
+    "country": "Bangladesh",
+    "district": "",
+    "description": "Public services resource. Visit the original website for current information. Editorial review pending."
+  }
+]

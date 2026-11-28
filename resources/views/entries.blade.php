@@ -38,7 +38,14 @@
 @endif
 </article>
 @empty
-<p>No published entries available yet. <a href="/submit">Suggest a resource</a>.</p>
+<p>No current published entries match this selection. <a href="/submit">Suggest a resource</a>.</p>
+@if($type==='job')
+<p><a href="/categories/jobs">Browse official recruitment providers →</a></p>
+@elseif($type==='event')
+<p><a href="/categories/community-resources">Browse community and event resources →</a></p>
+@elseif($type==='scholarship')
+<p><a href="/scholarship-sources">Browse official scholarship providers →</a></p>
+@endif
 @endforelse
 </div>{{ $entries->links('admin.pagination') }}
 @if($type==='directory' && !$category)

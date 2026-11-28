@@ -37,6 +37,12 @@
 @empty
 <p class="obm45-sub">No publishers in this group yet. <a href="/submit">Suggest a media source →</a></p>
 @endforelse
+</div><div class="obm7-media-links"><a href="/categories/news-media">All national media →</a>
+@foreach(['regional-news','indian-bengali-media','probashi-media','english-news','international-news'] as $slug)
+@if($availableCategories->has($slug))
+<a href="/categories/{{ $slug }}">{{ $availableCategories->get($slug)->name }} →</a>
+@endif
+@endforeach
 </div></section>
 @endif
 <section class="obm45-section obm45-side"><div class="obm45-heading"><h2>Popular newspapers</h2></div><div class="obm46-popular-papers">
@@ -98,7 +104,11 @@
 @include('home-resource',['e'=>$e,'style'=>'paper'])
 @endforeach
 </div></section>
-<section class="obm46-emergency"><div><small>IMPORTANT INFORMATION</small><h2>Emergency &amp; national helplines</h2><p>Find emergency contacts and public support resources in Bangladesh.</p></div><a href="/emergency.html">View all helplines →</a></section>
+<section class="obm46-emergency obm7-emergency"><div><small>IMPORTANT NUMBERS</small><h2>Emergency &amp; national helplines</h2><p>Bangladesh domestic helplines. Short codes may not work abroad.</p></div><div class="obm7-numbers">
+@foreach(['999'=>'National Emergency','333'=>'Government Information','102'=>'Fire Service','109'=>'Women & Children Support','1098'=>'Child Helpline','106'=>'Anti-Corruption'] as $number=>$label)
+<a href="tel:{{ $number }}"><strong>{{ $number }}</strong><span>{{ $label }}</span></a>
+@endforeach
+</div><a href="/emergency.html">View all helplines →</a></section>
 <section class="obm45-section"><div class="obm45-heading"><h2>Popular services &amp; everyday resources</h2><a href="/categories">Browse everything →</a></div><div class="obm46-services">
 @foreach(['government'=>['🛂','Passport, NID & civil records'],'health'=>['🏥','Hospitals & diagnostics'],'education'=>['🎓','Universities & admission'],'jobs'=>['💼','Jobs in Bangladesh'],'scholarship-providers'=>['📚','Study abroad & scholarships'],'business'=>['🏦','Banks & finance'],'travel'=>['🚆','Travel & transport'],'community-resources'=>['🤝','Community resources']] as $slug=>$service)
 @if($availableCategories->has($slug))

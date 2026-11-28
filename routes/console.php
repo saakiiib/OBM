@@ -5,3 +5,5 @@ Artisan::command('obm:import',function(){foreach(Source::where('enabled',true)->
 Schedule::command('obm:import')->everyFiveMinutes()->withoutOverlapping(30);
 Artisan::command('obm:check-links {--limit=20}',function(){ $limit=max(1,min(50,(int)$this->option('limit')));$rows=\App\Models\Entry::where('type','directory')->where(fn($q)=>$q->whereNull('link_checked_at')->orWhere('link_checked_at','<',now()->subDays(7)))->orderBy('link_checked_at')->limit($limit)->get();foreach($rows as $e){try{$status=app(\App\Services\LinkChecker::class)->check($e->url);}catch(\Throwable $x){$status='check_error';}$e->update(['link_status'=>$status,'link_checked_at'=>now()]);$this->line($e->id.' '.$status);}});
 Schedule::command('obm:check-links --limit=20')->dailyAt('03:15')->withoutOverlapping(30);
+
+Artisan::command('obm:expand-directory {--publish : Publish new unreviewed resource links after operator review}',function(){ $n=app(\App\Services\DirectoryExpansion::class)->run((bool)$this->option('publish'));$this->info("Added $n new directory candidates. Existing records unchanged. Provider sources disabled by default.");});

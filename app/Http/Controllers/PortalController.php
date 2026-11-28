@@ -21,8 +21,13 @@ class PortalController {
   $mediaTabs=['bangla'=>'Bangla News','english'=>'English News','international'=>'International','all'=>'All News','regional'=>'Regional','probashi'=>'Probashi'];
   $selected=$request->query('media','bangla'); if(!is_string($selected)||!isset($mediaTabs[$selected]))$selected='bangla';
   $mediaGroups=['bangla'=>$publisherRows($bangla),'english'=>$publisherRows($english),'international'=>$publisherRows($international),'regional'=>$publisherRows($regional)->concat($resources('regional-news',[],12))->unique('id'),'probashi'=>$resources('probashi-media',[],12)];
+  $mediaGroups['bangla']=$mediaGroups['bangla']->concat($resources('news-media',[],200)->filter(fn($e)=>($e->details['subcategory']??'')==='Bangla news'))->unique('id');
+  $mediaGroups['english']=$mediaGroups['english']->concat($resources('english-news',[],200))->unique('id');
+  $mediaGroups['international']=$mediaGroups['international']->concat($resources('international-news',[],200))->unique('id');
+  $mediaGroups['regional']=$mediaGroups['regional']->concat($resources('regional-news',[],200))->concat($resources('indian-bengali-media',[],200))->unique('id');
+  $mediaGroups['probashi']=$resources('probashi-media',[],200);
   $mediaGroups['all']=collect($mediaGroups)->flatten(1)->unique('id')->values();
-  $papers=$mediaGroups[$selected]->take(12);
+  $papers=$mediaGroups[$selected]->take(48);
   $popular=$mediaGroups['bangla']->take(8);
   $tv=['resource-somoy-tv','resource-channel-i','resource-independent-tv','resource-atn-bangla','resource-bangladesh-betar','resource-radio-foorti'];
   $gov=['bangladesh-national-portal','mygov-bd','passport-bangladesh','nid-bangladesh','birth-registration','resource-e-return','resource-land-services','brta'];
