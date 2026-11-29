@@ -1,0 +1,13 @@
+<?php
+namespace App\Http\Controllers;
+use App\Models\Entry;
+use App\Services\{ContentReview,AdminActivity,PublicationGuard};
+use Illuminate\Http\Request;
+use Illuminate\Support\Facades\DB;
+class ContentReviewController {
+ public function index(Request $r){$v=$r->validate(['condition'=>'nullable|in:unchecked,not_found,placeholder,redirect_review,other']);$q=Entry::query();switch($v['condition']??''){case 'unchecked':$q->whereNull('link_checked_at');break;case 'other':$q->whereNotNull('link_status')->whereNotIn('link_status',['reachable','not_found','placeholder','redirect_review']);break;case '':$q->where(fn($a)=>$a->whereNull('link_status')->orWhere('link_status','!=','reachable'));break;default:$q->where('link_status',$v['condition']);}
+ return view('admin.content-health',['entries'=>$q->orderByDesc('id')->paginate(30)->withQueryString(),'counts'=>Entry::selectRaw('link_status,count(*) as total')->groupBy('link_status')->pluck('total','link_status')]);}
+ public function check(Entry $entry){$status=app(ContentReview::class)->check($entry);AdminActivity::record('check_link','entry',$entry->id,['result'=>$status]);return back()->with('success','Link result: '.$status);}
+ public function bulk(Request $r){$v=$r->validate(['ids'=>'required|array|min:1|max:100','ids.*'=>'required|integer|distinct|exists:entries,id','status'=>'required|in:pending,published,rejected,archived']);$skipped=0;$changed=0;DB::transaction(function()use($v,&$skipped,&$changed){foreach(Entry::whereIn('id',$v['ids'])->lockForUpdate()->get() as $e){if($v['status']==='published'&&(PublicationGuard::invalid($e->url,$e->title)||$e->link_status!=='reachable'||($e->type==='directory'&&!$e->verified_at)||$e->expires_at?->isPast()||$e->deadline?->isPast()||$e->event_start?->isPast())){$skipped++;continue;}$old=$e->status;$e->update(['status'=>$v['status']]);AdminActivity::record('bulk_status','entry',$e->id,['from'=>$old,'to'=>$e->status]);$changed++;}});return back()->with('success',"Updated $changed entries; skipped $skipped requiring review.");}
+ public function export(){return response()->streamDownload(function(){$out=fopen('php://output','w');fputcsv($out,['id','type','title','title_bn','category','country','city','url','status','link_status']);foreach(Entry::orderBy('id')->cursor() as $e){$row=[];foreach(['id','type','title','title_bn','category','country','city','url','status','link_status'] as $f){$value=(string)$e->$f;$row[]=preg_match('/^[\s]*[=+@-]/u',$value)?"'".$value:$value;}fputcsv($out,$row);}fclose($out);},'obm-directory-export.csv',['Content-Type'=>'text/csv; charset=UTF-8']);}
+}

@@ -4,7 +4,7 @@ use App\Services\Seo;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
 class SeoController {
- public function index(){return view('admin.seo',['pages'=>DB::table('seo_pages')->orderBy('path')->paginate(30)]);}
+ public function index(){return view('admin.seo',['pages'=>DB::table('seo_pages')->orderBy('path')->paginate(30),'quality'=>['Published entries'=>PortalController::active()->count(),'Published entries missing summaries'=>PortalController::active()->where(fn($q)=>$q->whereNull('summary')->orWhereRaw("TRIM(summary) = ''"))->count(),'Manual noindex overrides'=>DB::table('seo_pages')->where('noindex',true)->count(),'Published directory entries awaiting verification'=>PortalController::active()->where('type','directory')->whereNull('verified_at')->count()]]);}
  public function save(Request $r){$d=$r->validate(['path'=>['required','string','max:190','regex:~^/(?:[a-z0-9-]+/)*[a-z0-9-]*$~D'],'title'=>'nullable|string|max:180','description'=>'nullable|string|max:320','noindex'=>'nullable|boolean']);abort_if(preg_match('~^/admin(?:/|$)~',$d['path']),422);DB::table('seo_pages')->updateOrInsert(['path'=>$d['path']],['title'=>$d['title']??null,'description'=>$d['description']??null,'noindex'=>$r->boolean('noindex'),'updated_at'=>now()]);return back()->with('success','SEO settings saved.');}
  public function remove(int $id){DB::table('seo_pages')->where('id',$id)->delete();return back()->with('success','Default SEO restored.');}
  public function sitemap(string $section='index'){

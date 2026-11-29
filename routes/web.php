@@ -38,3 +38,10 @@ Route::get('/website',[\App\Http\Controllers\WebsiteController::class,'index']);
 Route::post('/sources/{source}/run',[\App\Http\Controllers\ImportController::class,'run'])->middleware('throttle:3,1');});
 
 Route::middleware(['auth',\App\Http\Middleware\AdminOnly::class])->prefix('admin')->group(function(){Route::get('/guides',[\App\Http\Controllers\WebsiteController::class,'guides']);Route::post('/guides/{slug}/{lang}',[\App\Http\Controllers\WebsiteController::class,'saveGuide'])->where('lang','en|bn');});
+
+Route::middleware(['auth',\App\Http\Middleware\AdminOnly::class])->prefix('admin')->group(function(){
+ Route::get('/content-health',[\App\Http\Controllers\ContentReviewController::class,'index']);
+ Route::post('/entries/{entry}/check-link',[\App\Http\Controllers\ContentReviewController::class,'check'])->middleware('throttle:6,1');
+ Route::post('/entries-bulk',[\App\Http\Controllers\ContentReviewController::class,'bulk']);
+ Route::get('/entries-export',[\App\Http\Controllers\ContentReviewController::class,'export']);
+});

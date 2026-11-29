@@ -1,16 +1,18 @@
 @extends('admin.layout')
 @section('body')
 <div class="heading"><div><p class="eyebrow">CONTENT MANAGEMENT</p><h1>{{ config('obm.types')[$type]??'All entries' }}</h1><p>Review original sources before publishing. Pending and rejected entries are hidden.</p></div><a class="button" href="#new">Add entry</a></div><form class="panel filters" method="get"><label>Search<input name="q" value="{{ request('q') }}" placeholder="English or Bengali title"></label><label>Status<select name="status"><option value="">All statuses</option>
-@foreach(['pending','published','rejected'] as $state)
+@foreach(['pending','published','rejected','archived'] as $state)
 <option @selected(request('status')===$state)>{{ $state }}</option>
 @endforeach
 </select></label><label>Category<select name="category"><option value="">All categories</option>
 @foreach($categories as $c)
 <option value="{{ $c->name }}" @selected(request('category')===$c->name)>{{ $c->name }}</option>
 @endforeach
-</select></label><button>Filter</button></form><div class="panel tablewrap"><table><thead><tr><th>Entry</th><th>Status</th><th>Review / Link</th><th>Actions</th></tr></thead><tbody>
+</select></label><button>Filter</button></form><form id="bulk-review" method="post" action="/admin/entries-bulk" class="panel filters">
+@csrf
+<label>Selected entries<select name="status"><option value="pending">Return to review / unpublish</option><option value="rejected">Reject</option><option value="archived">Archive</option><option value="published">Publish checked entries</option></select></label><button>Apply to selected</button><a href="/admin/entries-export">Export CSV</a></form><div class="panel tablewrap"><table><thead><tr><th>Entry</th><th>Status</th><th>Review / Link</th><th>Actions</th></tr></thead><tbody>
 @forelse($entries as $entry)
-<tr><td><strong>{{ $entry->title }}</strong><small>{{ $entry->type }} · {{ $entry->category }}</small></td><td><span class="state {{ $entry->status }}">{{ $entry->status }}</span></td><td>{{ $entry->verified_at?'Reviewed':'Not reviewed' }}<small>{{ $entry->link_status??'Unchecked' }}</small></td><td><a href="/admin/entries/{{ $entry->id }}">Edit / review</a>
+<tr><td><label><input type="checkbox" name="ids[]" value="{{ $entry->id }}" form="bulk-review"> Select</label><strong>{{ $entry->title }}</strong><small>{{ $entry->type }} · {{ $entry->category }}</small></td><td><span class="state {{ $entry->status }}">{{ $entry->status }}</span></td><td>{{ $entry->verified_at?'Reviewed':'Not reviewed' }}<small>{{ $entry->link_status??'Unchecked' }}</small></td><td><a href="/admin/entries/{{ $entry->id }}">Edit / review</a>
 @if($entry->status==='published')
 <small><a href="/entry/{{ $entry->slug }}" target="_blank" rel="noopener">Public page ↗</a></small>
 @endif

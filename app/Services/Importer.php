@@ -12,6 +12,7 @@ class Importer {
  private function date($value): ?Carbon {if(!is_string($value)||!preg_match('/^\d{4}-\d{2}-\d{2}/',$value))return null;try{return Carbon::parse($value)->utc();}catch(\Throwable $e){return null;}}
  public function run(Source $s): int {
  $items=[];
+ if(in_array($s->type,['job','scholarship','news','event'],true)&&!trim((string)$s->rights_note))throw new \RuntimeException('Provider permission not recorded');
  if($s->type==='news' && ($s->driver!=='rss'||!trim((string)$s->rights_note)))throw new \RuntimeException('News redistribution permission not recorded');
  if($s->driver==='adzuna'){
  if($s->type!=='job'||!config('obm.adzuna_id')||!config('obm.adzuna_key'))throw new \RuntimeException('Invalid Adzuna configuration');
@@ -28,9 +29,9 @@ class Importer {
  foreach($xml->channel->item??$xml->entry??[] as $x){$link=(string)$x->link;if(!$link)$link=(string)$x->link['href']; $published=null;try{$raw=(string)($x->pubDate??$x->published??$x->updated??'');if($raw!=='')$published=Carbon::parse($raw)->utc();}catch(\Throwable $ignored){}
  $items[]=['source_published_at'=>$published,'title'=>(string)$x->title,'url'=>$link,'summary'=>(string)($x->description??$x->summary??''),'deadline'=>$this->date((string)($x->deadline??'')),'event_start'=>$this->date((string)($x->event_start??''))];if(count($items)>=100)break;}
  }else throw new \RuntimeException('Unsupported driver');
- $count=0;$seen=[];foreach($items as $x){if(!filter_var($x['url'],FILTER_VALIDATE_URL)||strlen($x['url'])>2048||!in_array(parse_url($x['url'],PHP_URL_SCHEME),['http','https'],true)||!trim($x['title']))continue;
+ $count=0;$seen=[];foreach($items as $x){if(PublicationGuard::invalid($x['url'],$x['title'])||!filter_var($x['url'],FILTER_VALIDATE_URL)||strlen($x['url'])>2048||!in_array(parse_url($x['url'],PHP_URL_SCHEME),['http','https'],true)||!trim($x['title']))continue;
  if($s->type==='news'&&(!($x['source_published_at']??null)||$x['source_published_at']->isFuture()))continue;
- $fp=hash('sha256',$s->type.'|'.$x['url']);if(isset($seen[$fp]))continue;$seen[$fp]=true;$e=Entry::firstOrNew(['fingerprint'=>$fp]);
+ $fp=hash('sha256',$s->type.'|'.$x['url']);if(isset($seen[$fp]))continue;$seen[$fp]=true;$e=Entry::where('type',$s->type)->where('url',$x['url'])->orderByRaw("CASE WHEN status IN ('rejected','archived') THEN 0 ELSE 1 END")->first()??Entry::firstOrNew(['fingerprint'=>$fp]);
  if(!$e->exists){$e->fill(['source_id'=>$s->id,'type'=>$s->type,'slug'=>Str::limit(Str::slug(strip_tags($x['title'])),150,'').'-'.substr($fp,0,16),'title'=>Str::limit(strip_tags($x['title']),250,''),'source_published_at'=>$x['source_published_at']??null,'summary'=>$s->type==='news'?'':Str::limit(strip_tags((string)($x['summary']??'')),1500,''),'url'=>$x['url'],'country'=>$s->country,'city'=>isset($x['city'])?Str::limit($x['city'],100,''):null,'details'=>$x['details']??null,'status'=>$this->canPublish($s,$x)?'published':'pending','deadline'=>$x['deadline']??null,'event_start'=>$x['event_start']??null,'expires_at'=>$x['expires_at']??($s->type==='job'?now()->addDays(14):null)]);}
  // Preserve editorial decisions and do not silently renew expired vacancies.
  if($s->type==='news'&&$e->source_id===$s->id&&!$e->source_published_at)$e->source_published_at=$x['source_published_at'];

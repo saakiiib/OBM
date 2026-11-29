@@ -73,12 +73,24 @@
 @foreach($groups as $type=>$items)
 <section class="obm45-panel obm45-panel-{{ $type }}"><div class="obm45-panel-head"><h3>{{ config('obm.types')[$type] }}</h3><a href="{{ $type==='news'?'/live-news':'/opportunities/'.$type }}">View all →</a></div><div class="obm45-panel-body">
 @forelse($items as $e)
-<a class="obm45-list-link" href="/entry/{{ $e->slug }}">{{ $e->title }}</a>
+<a class="obm45-list-link" href="{{ $type==='news'?$e->url:'/entry/'.$e->slug }}" @if($type==='news') target="_blank" rel="noopener noreferrer nofollow" @endif>{{ $e->title }}
+<small style="display:block;font-size:12px;margin-top:4px;color:inherit">{{ $opportunitySourceNames[$e->source_id]??($e->details['company']??'') }} {{ $e->city }} {{ $e->country }}
+@if($type==='news' && $e->source_published_at)
+ · {{ $e->source_published_at->format('d M Y H:i T') }}
+@elseif($e->deadline)
+ · Deadline {{ $e->deadline->format('d M Y') }}
+@elseif($e->event_start)
+ · {{ $e->event_start->format('d M Y') }}
+@endif
+</small></a>
 @empty
 <p class="obm45-sub">{{ ['job'=>'Explore recruitment websites','scholarship'=>'Explore official funding providers','event'=>'Explore community resources','news'=>'Browse original publishers'][$type] }}</p>
 @foreach($fallbacks[$type]??[] as $e)
 @include('home-resource',['e'=>$e,'style'=>'list'])
 @endforeach
+@if($type==='job' && $availableCategories->has('jobs'))
+<a class="obm45-list-link" href="/categories/jobs">Recruitment resources →</a>
+@endif
 @if($type==='news' && $availableCategories->has('news-media'))
 <a class="obm45-list-link" href="/categories/news-media">Newspapers and media directory →</a>
 @endif

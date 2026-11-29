@@ -33,10 +33,11 @@ class PortalController {
   $gov=['bangladesh-national-portal','mygov-bd','passport-bangladesh','nid-bangladesh','birth-registration','resource-e-return','resource-land-services','brta'];
   $uni=['university-of-dhaka','buet','jahangirnagar-university','rajshahi-university','chittagong-university','north-south-university'];
   return view('home',['categories'=>$enabled->where('featured',true)->values(),'availableCategories'=>$bySlug,
-   'groups'=>collect(['job','scholarship','event','news'])->mapWithKeys(fn($t)=>[$t=>($t==='news'?NewsController::query()->orderByDesc('source_published_at'):self::active()->where('type',$t)->latest())->limit(4)->get()]),
+   'groups'=>collect(['job','scholarship','event','news'])->mapWithKeys(fn($t)=>[$t=>($t==='news'?NewsController::query()->orderByDesc('source_published_at'):self::active()->where('type',$t)->latest())->limit(6)->get()]),
+   'opportunitySourceNames'=>\App\Models\Source::pluck('name','id'),
    'featured'=>self::active()->where('type','directory')->whereNotNull('verified_at')->latest()->limit(6)->get(),
    'mediaGroups'=>collect($mediaGroups)->map(fn($items)=>collect($items)->take(48)), 'papers'=>$papers,'popularPapers'=>$popular,'mediaTabs'=>$mediaTabs,'selectedMedia'=>$selected,'directoryPreview'=>self::active()->where('type','directory')->whereNotNull('url')->orderBy('title')->limit(8)->get(),'abroadResources'=>$resources('bangladesh-abroad',[],8),'overseasJobs'=>$publisherRows(['resource-uk-jobs','resource-saudi-arabia-jobs','resource-uae-jobs','resource-qatar-jobs','resource-europe-jobs','resource-nhs-jobs','resource-reed','resource-usajobs']),'broadcast'=>$resources('news-media',$tv,6),'universities'=>$resources('education',$uni,6),'government'=>$resources('government',$gov,8),
-   'fallbacks'=>['job'=>$resources('jobs',[],5),'scholarship'=>$resources('scholarship-providers',[],5),'event'=>$resources('community-resources',[],5),'news'=>collect()]]);
+   'fallbacks'=>['job'=>$resources('jobs',[],5),'scholarship'=>$resources('scholarship-providers',[],5),'event'=>$resources('community-resources',[],5),'news'=>$popular->take(5)]]);
  }
  public function categories(){return view('categories',['categories'=>Category::where('enabled',true)->orderBy('sort_order')->get(),'counts'=>self::active()->where('type','directory')->selectRaw('category,count(*) as total')->groupBy('category')->pluck('total','category')]);}
  public function category(Request $r,string $slug){$category=Category::where('slug',$slug)->where('enabled',true)->firstOrFail();return $this->index($r,'directory',$category);}
