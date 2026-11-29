@@ -1,0 +1,7 @@
+<?php namespace App\Http\Controllers;
+use Illuminate\Http\Request;use Illuminate\Support\Facades\DB;use Illuminate\Support\Str;
+class MissionController {
+ public function index(Request $r){$v=$r->validate(['q'=>'nullable|string|max:100','region'=>'nullable|string|max:100']);$q=DB::table('missions')->where('enabled',true);$regions=(clone $q)->distinct()->orderBy('region')->pluck('region');if(!empty($v['q']))$q->where(fn($x)=>$x->where('country','like','%'.$v['q'].'%')->orWhere('city','like','%'.$v['q'].'%'));if(!empty($v['region']))$q->where('region',$v['region']);return view('missions',['missions'=>$q->orderBy('country')->orderBy('city')->paginate(24)->withQueryString(),'regions'=>$regions]);}
+ public function admin(){return view('admin.missions',['missions'=>DB::table('missions')->orderBy('country')->orderBy('city')->paginate(20)]);}
+ public function save(Request $r,?int $id=null){$v=$r->validate(['country'=>'required|string|max:100','city'=>'required|string|max:100','region'=>'required|string|max:100','kind'=>'required|string|max:100','url'=>'required|url:https|max:2048','source_url'=>'required|url:https|max:2048','notes'=>'nullable|string|max:2000']);$v['enabled']=$r->boolean('enabled');$v['updated_at']=now();if($id){abort_unless(DB::table('missions')->where('id',$id)->exists(),404);DB::table('missions')->where('id',$id)->update($v);}else DB::table('missions')->insert($v+['code'=>Str::uuid()->toString(),'created_at'=>now()]);return back()->with('success','Mission saved.');}
+}

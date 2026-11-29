@@ -3,7 +3,7 @@
 @section('description', \Illuminate\Support\Str::limit((string) $entry->summary, 150))
 @section('robots', ($entry->type === 'news' || !trim((string)$entry->summary) || ($entry->type === 'directory' && !$entry->verified_at)) ? 'noindex,follow' : 'index,follow')
 @push('structured')
-<script type="application/ld+json">{!! json_encode(['@context'=>'https://schema.org','@type'=>'BreadcrumbList','itemListElement'=>[['@type'=>'ListItem','position'=>1,'name'=>'Home','item'=>url('/')],['@type'=>'ListItem','position'=>2,'name'=>config('obm.types')[$entry->type],'item'=>url('/opportunities/'.$entry->type)],['@type'=>'ListItem','position'=>3,'name'=>$entry->title,'item'=>url('/entry/'.$entry->slug)]]],JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT|JSON_UNESCAPED_SLASHES) !!}</script>
+<script type="application/ld+json">{!! json_encode(['@context'=>'https://schema.org','@type'=>'BreadcrumbList','itemListElement'=>[['@type'=>'ListItem','position'=>1,'name'=>'Home','item'=>\App\Services\Seo::url('/')],['@type'=>'ListItem','position'=>2,'name'=>config('obm.types')[$entry->type],'item'=>\App\Services\Seo::url('/opportunities/'.$entry->type)],['@type'=>'ListItem','position'=>3,'name'=>$entry->title,'item'=>\App\Services\Seo::url('/entry/'.$entry->slug)]]],JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT|JSON_UNESCAPED_SLASHES) !!}</script>
 @endpush
 @section('body')
 <p class="small"><a href="/opportunities/{{ $entry->type }}">{{ config('obm.types')[$entry->type] }}</a> / {{ $entry->title }}</p>
@@ -13,6 +13,7 @@
 <h2 lang="bn">{{ $entry->title_bn }}</h2>
 @endif
 <p>{{ $entry->country }} {{ $entry->city }} · {{ $entry->category }}</p>
+@if($entry->source_id)<p class="small">Source: {{ \App\Models\Source::find($entry->source_id)?->name??'External provider' }} · Confirm current availability and eligibility with the original provider.</p>@endif
 <p style="white-space:pre-wrap">{{ $entry->summary }}</p>
 @if($entry->deadline)
 <p>Deadline: {{ $entry->deadline->format('d M Y H:i T') }}</p>

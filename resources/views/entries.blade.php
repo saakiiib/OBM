@@ -25,7 +25,7 @@
 @if($e->title_bn)
 <p lang="bn">{{ $e->title_bn }}</p>
 @endif
-<p class="small">{{ $e->country }} {{ $e->city }} · {{ $e->category }}</p><p>{{ \Illuminate\Support\Str::limit((string)$e->summary,220) }}</p>
+<p class="small">{{ $e->country }} {{ $e->city }} · {{ $e->category }}</p>@if($e->source_id)<p class="small">Source: {{ $sourceNames[$e->source_id]??'External provider' }} · Confirm availability and eligibility at the original website.</p>@endif<p>{{ \Illuminate\Support\Str::limit((string)$e->summary,220) }}</p>
 @if($e->deadline)
 <p>Deadline: {{ $e->deadline->format('d M Y') }}</p>
 @endif

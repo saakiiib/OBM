@@ -1,0 +1,4 @@
+<?php
+$rows=json_decode(file_get_contents(__DIR__.'/../database/missions-v13.json'),true,512,JSON_THROW_ON_ERROR);
+$codes=[];$regions=[];foreach($rows as $row){foreach(['code','country','city','region','kind','url','source_url'] as $f)if(empty($row[$f]))throw new RuntimeException('Missing '.$f);if(isset($codes[$row['code']]))throw new RuntimeException('Duplicate mission');$codes[$row['code']]=1;if($row['url']!=='https://'.$row['code'].'.mofa.gov.bd'||!str_starts_with($row['source_url'],'https://mofa.gov.bd/pages/static-pages/'))throw new RuntimeException('Invalid mission source');$regions[$row['region']]=($regions[$row['region']]??0)+1;}
+if(count($rows)!==83||count($regions)!==8)throw new RuntimeException('Unexpected regional coverage');foreach($regions as $name=>$n)echo "$name: $n\n";echo "83 unique mission records passed.\n";

@@ -1,0 +1,5 @@
+<?php namespace App\Services;
+use App\Models\{Source,ImportRun};use Illuminate\Support\Facades\Cache;
+class ImportRunner {
+ public function run(Source $s):?int { $lock=Cache::lock('obm-import-source-'.$s->id,600);if(!$lock->get())return null;try{$s->refresh();if(!$s->enabled)return null;$s->update(['last_attempt'=>now()]);$run=ImportRun::create(['source_id'=>$s->id,'status'=>'running']);try{$count=app(Importer::class)->run($s);$run->update(['status'=>'success','count'=>$count]);$s->update(['last_success'=>now()]);return $count;}catch(\Throwable $e){$run->update(['status'=>'failed','error'=>'Import failed; check provider access, feed host, credentials and server extensions']);throw new \RuntimeException('Import failed. Check source configuration and import history.');}}finally{$lock->release();}}
+}

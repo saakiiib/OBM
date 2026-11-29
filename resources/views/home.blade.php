@@ -4,10 +4,11 @@
 @section('robots',request()->getQueryString()?'noindex,follow':'index,follow')
 @section('mainClass','obm-home-main')
 @section('body')
+@php($website=\App\Services\Website::settings())
 <div class="obm45-home">
 <section class="obm45-hero">
  <div class="obm45-hero-art" aria-hidden="true"><svg viewBox="0 0 900 300" preserveAspectRatio="xMidYMax slice"><circle cx="725" cy="98" r="65" fill="#e83b4c" opacity=".85"/><path d="M0 230 Q180 130 330 235 T670 212 T900 178 V300 H0Z" fill="#80b99b" opacity=".24"/><path d="M0 265 Q180 195 360 255 T720 240 T900 225 V300 H0Z" fill="#b7d8b4" opacity=".24"/><path d="M680 280 L752 104 L824 280 M704 280 L752 154 L800 280 M728 280 L752 204 L776 280" fill="none" stroke="#e0eee6" stroke-width="7" opacity=".4"/></svg></div>
- <div class="obm45-hero-copy"><span class="obm45-eyebrow" lang="bn">বিশ্বজুড়ে বাঙালির তথ্যসঙ্গী</span><h1>Bangla News, Jobs, Scholarships<br> &amp; Bangladesh Resources</h1><p>News, education, careers, scholarships, public services and Bengali communities worldwide.</p>
+ <div class="obm45-hero-copy"><span class="obm45-eyebrow" lang="bn">বিশ্বজুড়ে বাঙালির তথ্যসঙ্গী</span><h1>{{ $website['hero_title'] }}</h1><p>{{ $website['hero_description'] }}</p>
  <form action="/opportunities/directory" method="get" class="obm45-search"><label class="obm45-sr" for="home-query">Search the directory</label><input id="home-query" name="q" placeholder="Search newspapers, universities, services… / বাংলায় খুঁজুন"><button>Search</button></form>
  <div class="obm45-popular"><span>Popular:</span>
  @foreach(['news-media'=>'Newspapers','education'=>'Universities','government'=>'Government services','jobs'=>'Job resources','scholarship-providers'=>'Scholarships','bangladesh-abroad'=>'Probashi'] as $slug=>$label)
@@ -18,7 +19,7 @@
  </div></div>
 </section>
 <div class="obm-home-content">
-@if(config('seo.relaunch_banner'))
+@if($website['relaunch'])
 <section class="obm12-launch"><div><strong>Online Bangla Media is back with a new look!</strong><span lang="bn">নতুন রূপে ফিরে এসেছে অনলাইন বাংলা মিডিয়া</span></div><a href="/about">Discover what's new →</a><a href="/bn/about" lang="bn">বাংলায় পড়ুন</a> @include('guides.share')</section>
 @endif
 <section class="obm45-section"><div class="obm45-heading"><h2>Practical guides for Bengali communities</h2><a href="/guides">All guides →</a></div><div class="obm12-grid">@foreach(\App\Http\Controllers\GuideController::guides() as $slug=>$guide)<article><h3><a href="/guides/{{ $slug }}">{{ $guide['en']['title'] }}</a></h3><p>{{ $guide['en']['description'] }}</p><a lang="bn" href="/bn/guides/{{ $slug }}">বাংলায় পড়ুন</a></article>@endforeach</div></section>
@@ -138,10 +139,11 @@
 @foreach($abroadResources as $e)
 <a href="/entry/{{ $e->slug }}">{{ $e->title }}</a>
 @endforeach
-</div></div><a href="/categories/bangladesh-abroad">Explore Probashi resources →</a></section>
+</div></div><a href="/embassies">Find Bangladesh embassies →</a></section>
 @endif
 <section class="obm46-campaign"><div><h2>A Greener, Smarter, Stronger Bangladesh.</h2><p>People · Progress · Possibilities</p></div><a href="/categories">Explore more →</a></section>
 <section class="obm45-section"><div class="obm45-heading"><h2>Explore Bangladesh &amp; worldwide communities</h2></div><div class="obm46-shortcuts"><a href="/districts"><strong>64 Districts</strong><span>Browse all eight divisions</span><b>Find local resources →</b></a><a href="/probashi"><strong>Probashi Centre</strong><span>Resources by country</span><b>Explore countries →</b></a><a href="/live-news"><strong>Latest headlines</strong><span>Approved publisher updates</span><b>Browse news →</b></a></div></section>
+<section class="obm45-section"><div class="obm45-heading"><h2>Bangladesh missions worldwide</h2><a href="/embassies">Find your embassy or consulate →</a></div></section>
 @include('promotion')
 @include('ad-slot',['slot'=>'home_bottom'])
 <section class="obm45-contribute obm9-contribute">

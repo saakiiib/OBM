@@ -1,0 +1,832 @@
+[
+  {
+    "code": "algiers",
+    "country": "Algeria",
+    "city": "Algiers",
+    "region": "Africa",
+    "kind": "Embassy",
+    "url": "https://algiers.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032d335ce18e1c0563050",
+    "enabled": true
+  },
+  {
+    "code": "cairo",
+    "country": "Egypt",
+    "city": "Cairo",
+    "region": "Africa",
+    "kind": "Embassy",
+    "url": "https://cairo.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032d335ce18e1c0563050",
+    "enabled": true
+  },
+  {
+    "code": "addisababa",
+    "country": "Ethiopia",
+    "city": "Addis Ababa",
+    "region": "Africa",
+    "kind": "Embassy",
+    "url": "https://addisababa.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032d335ce18e1c0563050",
+    "enabled": true
+  },
+  {
+    "code": "nairobi",
+    "country": "Kenya",
+    "city": "Nairobi",
+    "region": "Africa",
+    "kind": "High Commission",
+    "url": "https://nairobi.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032d335ce18e1c0563050",
+    "enabled": true
+  },
+  {
+    "code": "tripoli",
+    "country": "Libya",
+    "city": "Tripoli",
+    "region": "Africa",
+    "kind": "Embassy",
+    "url": "https://tripoli.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032d335ce18e1c0563050",
+    "enabled": true
+  },
+  {
+    "code": "portlouis",
+    "country": "Mauritius",
+    "city": "Port Louis",
+    "region": "Africa",
+    "kind": "High Commission",
+    "url": "https://portlouis.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032d335ce18e1c0563050",
+    "enabled": true
+  },
+  {
+    "code": "rabat",
+    "country": "Morocco",
+    "city": "Rabat",
+    "region": "Africa",
+    "kind": "Embassy",
+    "url": "https://rabat.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032d335ce18e1c0563050",
+    "enabled": true
+  },
+  {
+    "code": "abuja",
+    "country": "Nigeria",
+    "city": "Abuja",
+    "region": "Africa",
+    "kind": "High Commission",
+    "url": "https://abuja.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032d335ce18e1c0563050",
+    "enabled": true
+  },
+  {
+    "code": "pretoria",
+    "country": "South Africa",
+    "city": "Pretoria",
+    "region": "Africa",
+    "kind": "High Commission",
+    "url": "https://pretoria.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032d335ce18e1c0563050",
+    "enabled": true
+  },
+  {
+    "code": "freetown",
+    "country": "Sierra Leone",
+    "city": "Freetown",
+    "region": "Africa",
+    "kind": "High Commission",
+    "url": "https://freetown.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032d335ce18e1c0563050",
+    "enabled": true
+  },
+  {
+    "code": "brasilia",
+    "country": "Brazil",
+    "city": "Brasilia",
+    "region": "Americas",
+    "kind": "Embassy",
+    "url": "https://brasilia.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032aa35ce18e1c05602c1",
+    "enabled": true
+  },
+  {
+    "code": "ottawa",
+    "country": "Canada",
+    "city": "Ottawa",
+    "region": "Americas",
+    "kind": "High Commission",
+    "url": "https://ottawa.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032aa35ce18e1c05602c1",
+    "enabled": true
+  },
+  {
+    "code": "toronto",
+    "country": "Canada",
+    "city": "Toronto",
+    "region": "Americas",
+    "kind": "Consulate General",
+    "url": "https://toronto.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032aa35ce18e1c05602c1",
+    "enabled": true
+  },
+  {
+    "code": "mexico",
+    "country": "Mexico",
+    "city": "Mexico City",
+    "region": "Americas",
+    "kind": "Embassy",
+    "url": "https://mexico.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032aa35ce18e1c05602c1",
+    "enabled": true
+  },
+  {
+    "code": "losangeles",
+    "country": "United States",
+    "city": "Los Angeles",
+    "region": "Americas",
+    "kind": "Consulate General",
+    "url": "https://losangeles.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032aa35ce18e1c05602c1",
+    "enabled": true
+  },
+  {
+    "code": "nycg",
+    "country": "United States",
+    "city": "New York",
+    "region": "Americas",
+    "kind": "Consulate General",
+    "url": "https://nycg.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032aa35ce18e1c05602c1",
+    "enabled": true
+  },
+  {
+    "code": "nypm",
+    "country": "United States",
+    "city": "New York",
+    "region": "Americas",
+    "kind": "Permanent Mission",
+    "url": "https://nypm.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032aa35ce18e1c05602c1",
+    "enabled": true
+  },
+  {
+    "code": "florida",
+    "country": "United States",
+    "city": "Miami",
+    "region": "Americas",
+    "kind": "Consulate General",
+    "url": "https://florida.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032aa35ce18e1c05602c1",
+    "enabled": true
+  },
+  {
+    "code": "washington",
+    "country": "United States",
+    "city": "Washington DC",
+    "region": "Americas",
+    "kind": "Embassy",
+    "url": "https://washington.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032aa35ce18e1c05602c1",
+    "enabled": true
+  },
+  {
+    "code": "canberra",
+    "country": "Australia",
+    "city": "Canberra",
+    "region": "East Asia and Pacific",
+    "kind": "High Commission",
+    "url": "https://canberra.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032b535ce18e1c0560f97",
+    "enabled": true
+  },
+  {
+    "code": "sydney",
+    "country": "Australia",
+    "city": "Sydney",
+    "region": "East Asia and Pacific",
+    "kind": "Consulate General",
+    "url": "https://sydney.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032b535ce18e1c0560f97",
+    "enabled": true
+  },
+  {
+    "code": "beijing",
+    "country": "China",
+    "city": "Beijing",
+    "region": "East Asia and Pacific",
+    "kind": "Embassy",
+    "url": "https://beijing.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032b535ce18e1c0560f97",
+    "enabled": true
+  },
+  {
+    "code": "hongkong",
+    "country": "China",
+    "city": "Hong Kong",
+    "region": "East Asia and Pacific",
+    "kind": "Consulate General",
+    "url": "https://hongkong.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032b535ce18e1c0560f97",
+    "enabled": true
+  },
+  {
+    "code": "kunming",
+    "country": "China",
+    "city": "Kunming",
+    "region": "East Asia and Pacific",
+    "kind": "Consulate General",
+    "url": "https://kunming.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032b535ce18e1c0560f97",
+    "enabled": true
+  },
+  {
+    "code": "tokyo",
+    "country": "Japan",
+    "city": "Tokyo",
+    "region": "East Asia and Pacific",
+    "kind": "Embassy",
+    "url": "https://tokyo.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032b535ce18e1c0560f97",
+    "enabled": true
+  },
+  {
+    "code": "seoul",
+    "country": "South Korea",
+    "city": "Seoul",
+    "region": "East Asia and Pacific",
+    "kind": "Embassy",
+    "url": "https://seoul.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032b535ce18e1c0560f97",
+    "enabled": true
+  },
+  {
+    "code": "wellington",
+    "country": "New Zealand",
+    "city": "Wellington",
+    "region": "East Asia and Pacific",
+    "kind": "Embassy",
+    "url": "https://wellington.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032b535ce18e1c0560f97",
+    "enabled": true
+  },
+  {
+    "code": "warsaw",
+    "country": "Poland",
+    "city": "Warsaw",
+    "region": "Eastern Europe and CIS",
+    "kind": "Embassy",
+    "url": "https://warsaw.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032da35ce18e1c0563708",
+    "enabled": true
+  },
+  {
+    "code": "bucharest",
+    "country": "Romania",
+    "city": "Bucharest",
+    "region": "Eastern Europe and CIS",
+    "kind": "Embassy",
+    "url": "https://bucharest.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032da35ce18e1c0563708",
+    "enabled": true
+  },
+  {
+    "code": "moscow",
+    "country": "Russia",
+    "city": "Moscow",
+    "region": "Eastern Europe and CIS",
+    "kind": "Embassy",
+    "url": "https://moscow.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032da35ce18e1c0563708",
+    "enabled": true
+  },
+  {
+    "code": "ankara",
+    "country": "Türkiye",
+    "city": "Ankara",
+    "region": "Eastern Europe and CIS",
+    "kind": "Embassy",
+    "url": "https://ankara.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032da35ce18e1c0563708",
+    "enabled": true
+  },
+  {
+    "code": "istanbul",
+    "country": "Türkiye",
+    "city": "Istanbul",
+    "region": "Eastern Europe and CIS",
+    "kind": "Consulate General",
+    "url": "https://istanbul.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032da35ce18e1c0563708",
+    "enabled": true
+  },
+  {
+    "code": "tashkent",
+    "country": "Uzbekistan",
+    "city": "Tashkent",
+    "region": "Eastern Europe and CIS",
+    "kind": "Embassy",
+    "url": "https://tashkent.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032da35ce18e1c0563708",
+    "enabled": true
+  },
+  {
+    "code": "thimphu",
+    "country": "Bhutan",
+    "city": "Thimphu",
+    "region": "South Asia",
+    "kind": "Embassy",
+    "url": "https://thimphu.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032af35ce18e1c056083b",
+    "enabled": true
+  },
+  {
+    "code": "agartala",
+    "country": "India",
+    "city": "Agartala",
+    "region": "South Asia",
+    "kind": "Assistant High Commission",
+    "url": "https://agartala.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032af35ce18e1c056083b",
+    "enabled": true
+  },
+  {
+    "code": "chennai",
+    "country": "India",
+    "city": "Chennai",
+    "region": "South Asia",
+    "kind": "Deputy High Commission",
+    "url": "https://chennai.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032af35ce18e1c056083b",
+    "enabled": true
+  },
+  {
+    "code": "guwahati",
+    "country": "India",
+    "city": "Guwahati",
+    "region": "South Asia",
+    "kind": "Assistant High Commission",
+    "url": "https://guwahati.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032af35ce18e1c056083b",
+    "enabled": true
+  },
+  {
+    "code": "kolkata",
+    "country": "India",
+    "city": "Kolkata",
+    "region": "South Asia",
+    "kind": "Deputy High Commission",
+    "url": "https://kolkata.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032af35ce18e1c056083b",
+    "enabled": true
+  },
+  {
+    "code": "mumbai",
+    "country": "India",
+    "city": "Mumbai",
+    "region": "South Asia",
+    "kind": "Deputy High Commission",
+    "url": "https://mumbai.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032af35ce18e1c056083b",
+    "enabled": true
+  },
+  {
+    "code": "newdelhi",
+    "country": "India",
+    "city": "New Delhi",
+    "region": "South Asia",
+    "kind": "High Commission",
+    "url": "https://newdelhi.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032af35ce18e1c056083b",
+    "enabled": true
+  },
+  {
+    "code": "male",
+    "country": "Maldives",
+    "city": "Male",
+    "region": "South Asia",
+    "kind": "Embassy",
+    "url": "https://male.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032af35ce18e1c056083b",
+    "enabled": true
+  },
+  {
+    "code": "kathmandu",
+    "country": "Nepal",
+    "city": "Kathmandu",
+    "region": "South Asia",
+    "kind": "Embassy",
+    "url": "https://kathmandu.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032af35ce18e1c056083b",
+    "enabled": true
+  },
+  {
+    "code": "islamabad",
+    "country": "Pakistan",
+    "city": "Islamabad",
+    "region": "South Asia",
+    "kind": "High Commission",
+    "url": "https://islamabad.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032af35ce18e1c056083b",
+    "enabled": true
+  },
+  {
+    "code": "karachi",
+    "country": "Pakistan",
+    "city": "Karachi",
+    "region": "South Asia",
+    "kind": "Deputy High Commission",
+    "url": "https://karachi.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032af35ce18e1c056083b",
+    "enabled": true
+  },
+  {
+    "code": "colombo",
+    "country": "Sri Lanka",
+    "city": "Colombo",
+    "region": "South Asia",
+    "kind": "High Commission",
+    "url": "https://colombo.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032af35ce18e1c056083b",
+    "enabled": true
+  },
+  {
+    "code": "bandarseribegawan",
+    "country": "Brunei",
+    "city": "Bandar Seri Begawan",
+    "region": "Southeast Asia",
+    "kind": "High Commission",
+    "url": "https://bandarseribegawan.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/6940329835ce18e1c055f0f8",
+    "enabled": true
+  },
+  {
+    "code": "jakarta",
+    "country": "Indonesia",
+    "city": "Jakarta",
+    "region": "Southeast Asia",
+    "kind": "Embassy",
+    "url": "https://jakarta.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/6940329835ce18e1c055f0f8",
+    "enabled": true
+  },
+  {
+    "code": "kualalumpur",
+    "country": "Malaysia",
+    "city": "Kuala Lumpur",
+    "region": "Southeast Asia",
+    "kind": "High Commission",
+    "url": "https://kualalumpur.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/6940329835ce18e1c055f0f8",
+    "enabled": true
+  },
+  {
+    "code": "sittwe",
+    "country": "Myanmar",
+    "city": "Sittwe",
+    "region": "Southeast Asia",
+    "kind": "Consulate",
+    "url": "https://sittwe.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/6940329835ce18e1c055f0f8",
+    "enabled": true
+  },
+  {
+    "code": "yangon",
+    "country": "Myanmar",
+    "city": "Yangon",
+    "region": "Southeast Asia",
+    "kind": "Embassy",
+    "url": "https://yangon.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/6940329835ce18e1c055f0f8",
+    "enabled": true
+  },
+  {
+    "code": "manila",
+    "country": "Philippines",
+    "city": "Manila",
+    "region": "Southeast Asia",
+    "kind": "Embassy",
+    "url": "https://manila.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/6940329835ce18e1c055f0f8",
+    "enabled": true
+  },
+  {
+    "code": "singapore",
+    "country": "Singapore",
+    "city": "Singapore",
+    "region": "Southeast Asia",
+    "kind": "High Commission",
+    "url": "https://singapore.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/6940329835ce18e1c055f0f8",
+    "enabled": true
+  },
+  {
+    "code": "bangkok",
+    "country": "Thailand",
+    "city": "Bangkok",
+    "region": "Southeast Asia",
+    "kind": "Embassy",
+    "url": "https://bangkok.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/6940329835ce18e1c055f0f8",
+    "enabled": true
+  },
+  {
+    "code": "hanoi",
+    "country": "Vietnam",
+    "city": "Hanoi",
+    "region": "Southeast Asia",
+    "kind": "Embassy",
+    "url": "https://hanoi.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/6940329835ce18e1c055f0f8",
+    "enabled": true
+  },
+  {
+    "code": "manama",
+    "country": "Bahrain",
+    "city": "Manama",
+    "region": "Middle East",
+    "kind": "Embassy",
+    "url": "https://manama.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032bc35ce18e1c05617e8",
+    "enabled": true
+  },
+  {
+    "code": "tehran",
+    "country": "Iran",
+    "city": "Tehran",
+    "region": "Middle East",
+    "kind": "Embassy",
+    "url": "https://tehran.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032bc35ce18e1c05617e8",
+    "enabled": true
+  },
+  {
+    "code": "baghdad",
+    "country": "Iraq",
+    "city": "Baghdad",
+    "region": "Middle East",
+    "kind": "Embassy",
+    "url": "https://baghdad.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032bc35ce18e1c05617e8",
+    "enabled": true
+  },
+  {
+    "code": "amman",
+    "country": "Jordan",
+    "city": "Amman",
+    "region": "Middle East",
+    "kind": "Embassy",
+    "url": "https://amman.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032bc35ce18e1c05617e8",
+    "enabled": true
+  },
+  {
+    "code": "kuwait",
+    "country": "Kuwait",
+    "city": "Kuwait City",
+    "region": "Middle East",
+    "kind": "Embassy",
+    "url": "https://kuwait.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032bc35ce18e1c05617e8",
+    "enabled": true
+  },
+  {
+    "code": "beirut",
+    "country": "Lebanon",
+    "city": "Beirut",
+    "region": "Middle East",
+    "kind": "Embassy",
+    "url": "https://beirut.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032bc35ce18e1c05617e8",
+    "enabled": true
+  },
+  {
+    "code": "muscat",
+    "country": "Oman",
+    "city": "Muscat",
+    "region": "Middle East",
+    "kind": "Embassy",
+    "url": "https://muscat.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032bc35ce18e1c05617e8",
+    "enabled": true
+  },
+  {
+    "code": "doha",
+    "country": "Qatar",
+    "city": "Doha",
+    "region": "Middle East",
+    "kind": "Embassy",
+    "url": "https://doha.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032bc35ce18e1c05617e8",
+    "enabled": true
+  },
+  {
+    "code": "jeddah",
+    "country": "Saudi Arabia",
+    "city": "Jeddah",
+    "region": "Middle East",
+    "kind": "Consulate General",
+    "url": "https://jeddah.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032bc35ce18e1c05617e8",
+    "enabled": true
+  },
+  {
+    "code": "oicpm",
+    "country": "Saudi Arabia",
+    "city": "Jeddah",
+    "region": "Middle East",
+    "kind": "Permanent Mission",
+    "url": "https://oicpm.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032bc35ce18e1c05617e8",
+    "enabled": true
+  },
+  {
+    "code": "riyadh",
+    "country": "Saudi Arabia",
+    "city": "Riyadh",
+    "region": "Middle East",
+    "kind": "Embassy",
+    "url": "https://riyadh.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032bc35ce18e1c05617e8",
+    "enabled": true
+  },
+  {
+    "code": "abudhabi",
+    "country": "United Arab Emirates",
+    "city": "Abu Dhabi",
+    "region": "Middle East",
+    "kind": "Embassy",
+    "url": "https://abudhabi.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032bc35ce18e1c05617e8",
+    "enabled": true
+  },
+  {
+    "code": "dubai",
+    "country": "United Arab Emirates",
+    "city": "Dubai",
+    "region": "Middle East",
+    "kind": "Consulate General",
+    "url": "https://dubai.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/694032bc35ce18e1c05617e8",
+    "enabled": true
+  },
+  {
+    "code": "vienna",
+    "country": "Austria",
+    "city": "Vienna",
+    "region": "Western Europe",
+    "kind": "Embassy and Permanent Mission",
+    "url": "https://vienna.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/6940329a35ce18e1c055f343",
+    "enabled": true
+  },
+  {
+    "code": "brussels",
+    "country": "Belgium",
+    "city": "Brussels",
+    "region": "Western Europe",
+    "kind": "Embassy",
+    "url": "https://brussels.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/6940329a35ce18e1c055f343",
+    "enabled": true
+  },
+  {
+    "code": "copenhagen",
+    "country": "Denmark",
+    "city": "Copenhagen",
+    "region": "Western Europe",
+    "kind": "Embassy",
+    "url": "https://copenhagen.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/6940329a35ce18e1c055f343",
+    "enabled": true
+  },
+  {
+    "code": "paris",
+    "country": "France",
+    "city": "Paris",
+    "region": "Western Europe",
+    "kind": "Embassy",
+    "url": "https://paris.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/6940329a35ce18e1c055f343",
+    "enabled": true
+  },
+  {
+    "code": "berlin",
+    "country": "Germany",
+    "city": "Berlin",
+    "region": "Western Europe",
+    "kind": "Embassy",
+    "url": "https://berlin.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/6940329a35ce18e1c055f343",
+    "enabled": true
+  },
+  {
+    "code": "athens",
+    "country": "Greece",
+    "city": "Athens",
+    "region": "Western Europe",
+    "kind": "Embassy",
+    "url": "https://athens.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/6940329a35ce18e1c055f343",
+    "enabled": true
+  },
+  {
+    "code": "milan",
+    "country": "Italy",
+    "city": "Milan",
+    "region": "Western Europe",
+    "kind": "Consulate General",
+    "url": "https://milan.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/6940329a35ce18e1c055f343",
+    "enabled": true
+  },
+  {
+    "code": "rome",
+    "country": "Italy",
+    "city": "Rome",
+    "region": "Western Europe",
+    "kind": "Embassy",
+    "url": "https://rome.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/6940329a35ce18e1c055f343",
+    "enabled": true
+  },
+  {
+    "code": "hague",
+    "country": "Netherlands",
+    "city": "The Hague",
+    "region": "Western Europe",
+    "kind": "Embassy",
+    "url": "https://hague.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/6940329a35ce18e1c055f343",
+    "enabled": true
+  },
+  {
+    "code": "lisbon",
+    "country": "Portugal",
+    "city": "Lisbon",
+    "region": "Western Europe",
+    "kind": "Embassy",
+    "url": "https://lisbon.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/6940329a35ce18e1c055f343",
+    "enabled": true
+  },
+  {
+    "code": "madrid",
+    "country": "Spain",
+    "city": "Madrid",
+    "region": "Western Europe",
+    "kind": "Embassy",
+    "url": "https://madrid.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/6940329a35ce18e1c055f343",
+    "enabled": true
+  },
+  {
+    "code": "stockholm",
+    "country": "Sweden",
+    "city": "Stockholm",
+    "region": "Western Europe",
+    "kind": "Embassy",
+    "url": "https://stockholm.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/6940329a35ce18e1c055f343",
+    "enabled": true
+  },
+  {
+    "code": "geneva",
+    "country": "Switzerland",
+    "city": "Geneva",
+    "region": "Western Europe",
+    "kind": "Permanent Mission",
+    "url": "https://geneva.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/6940329a35ce18e1c055f343",
+    "enabled": true
+  },
+  {
+    "code": "birmingham",
+    "country": "United Kingdom",
+    "city": "Birmingham",
+    "region": "Western Europe",
+    "kind": "Assistant High Commission",
+    "url": "https://birmingham.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/6940329a35ce18e1c055f343",
+    "enabled": true
+  },
+  {
+    "code": "london",
+    "country": "United Kingdom",
+    "city": "London",
+    "region": "Western Europe",
+    "kind": "High Commission",
+    "url": "https://london.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/6940329a35ce18e1c055f343",
+    "enabled": true
+  },
+  {
+    "code": "manchester",
+    "country": "United Kingdom",
+    "city": "Manchester",
+    "region": "Western Europe",
+    "kind": "Assistant High Commission",
+    "url": "https://manchester.mofa.gov.bd",
+    "source_url": "https://mofa.gov.bd/pages/static-pages/6940329a35ce18e1c055f343",
+    "enabled": true
+  }
+]

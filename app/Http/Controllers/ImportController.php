@@ -1,0 +1,3 @@
+<?php namespace App\Http\Controllers;
+use App\Models\Source;use App\Services\ImportRunner;
+class ImportController {public function run(Source $source){abort_unless($source->enabled,422);try{$n=app(ImportRunner::class)->run($source);return back()->with('success',$n===null?'Source busy or disabled.':"Import completed: $n listings processed (including existing records).");}catch(\Throwable $e){return back()->withErrors(['source'=>'Import failed. Check source configuration and import history.']);}}}

@@ -804,7 +804,7 @@
   'advertising' => 
   array (
     'preview' => false,
-    'publisher' => '',
+    'publisher' => 'pub-6244464154064262',
     'slots' => 
     array (
       'home_top' => '',
@@ -821,22 +821,70 @@
         'description' => 'Manage household tasks and renewals in one place.',
         'url' => 'https://householdosapp.com/',
         'initials' => 'H',
+        'logo' => 'assets/products/householdos.png',
       ),
       1 => 
+      array (
+        'name' => 'HouseholdApp',
+        'label' => 'Family app',
+        'description' => 'Use the Household app to manage family routines, tasks and renewals on the go.',
+        'url' => 'https://householdosapp.com/',
+        'initials' => 'HA',
+        'logo' => 'assets/products/householdapp.png',
+      ),
+      2 => 
       array (
         'name' => 'MentoClock',
         'label' => 'Business attendance',
         'description' => 'Staff clock-in and clock-out, attendance and reporting.',
         'url' => 'https://mentoclock.com/',
         'initials' => 'MC',
+        'logo' => 'assets/products/mentoclock.webp',
       ),
-      2 => 
+      3 => 
+      array (
+        'name' => 'MentoClock App',
+        'label' => 'Mobile app',
+        'description' => 'The MentoClock app helps employees clock in and out and track attendance from their phones.',
+        'url' => 'https://mentoclock.com/',
+        'initials' => 'MCA',
+        'logo' => 'assets/products/mentoclock.webp',
+      ),
+      4 => 
       array (
         'name' => 'MentoAcc',
         'label' => 'Accounting software',
-        'description' => 'Explore accounting software from Mento Software.',
+        'description' => 'Explore accounting software solutions from Mento Software.',
         'url' => 'https://mentoac.co.uk/',
         'initials' => 'MA',
+        'logo' => 'assets/products/mentosoftware.webp',
+      ),
+    ),
+    'commercial_slots' => 
+    array (
+      0 => 
+      array (
+        'badge' => 'Commercial space',
+        'title' => 'Advertise on OBM',
+        'description' => 'Promote your business, service or event to Bangla audiences in Bangladesh and abroad.',
+        'url' => 'mailto:info@mentosoftware.co.uk?subject=OBM%20Advertising%20Enquiry',
+        'cta' => 'Book this space',
+      ),
+      1 => 
+      array (
+        'badge' => 'Sponsor highlight',
+        'title' => 'Featured partner slot',
+        'description' => 'Ideal for universities, travel services, recruitment, banks, healthcare or trusted community brands.',
+        'url' => 'mailto:info@mentosoftware.co.uk?subject=OBM%20Sponsor%20Enquiry',
+        'cta' => 'Become a sponsor',
+      ),
+      2 => 
+      array (
+        'badge' => 'Campaign space',
+        'title' => 'Promote an offer or launch',
+        'description' => 'Use this area for app launches, campaigns, seasonal promotions or diaspora community outreach.',
+        'url' => 'mailto:info@mentosoftware.co.uk?subject=OBM%20Campaign%20Enquiry',
+        'cta' => 'Advertise with OBM',
       ),
     ),
   ),
@@ -848,6 +896,7 @@
     'recipient' => 'info@mentosoftware.co.uk',
     'adzuna_id' => NULL,
     'adzuna_key' => NULL,
+    'ticketmaster_key' => NULL,
     'types' => 
     array (
       'job' => 'Jobs',
@@ -856,5 +905,10 @@
       'news' => 'News',
       'directory' => 'Directory',
     ),
+  ),
+  'seo' => 
+  array (
+    'relaunch_banner' => true,
+    'google_verification' => '',
   ),
 );

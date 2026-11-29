@@ -31,3 +31,10 @@ Route::get('/bn/guides',[\App\Http\Controllers\GuideController::class,'index']);
 Route::get('/bn/guides/{slug}',[\App\Http\Controllers\GuideController::class,'show'])->where('slug','[a-z0-9-]+');
 Route::get('/about',[\App\Http\Controllers\GuideController::class,'about']);
 Route::get('/bn/about',[\App\Http\Controllers\GuideController::class,'about']);
+
+Route::get('/embassies',[\App\Http\Controllers\MissionController::class,'index']);
+Route::middleware(['auth',\App\Http\Middleware\AdminOnly::class])->prefix('admin')->group(function(){
+Route::get('/website',[\App\Http\Controllers\WebsiteController::class,'index']);Route::post('/website',[\App\Http\Controllers\WebsiteController::class,'save']);Route::get('/health',[\App\Http\Controllers\WebsiteController::class,'health']);Route::get('/missions',[\App\Http\Controllers\MissionController::class,'admin']);Route::post('/missions/{id?}',[\App\Http\Controllers\MissionController::class,'save'])->whereNumber('id');
+Route::post('/sources/{source}/run',[\App\Http\Controllers\ImportController::class,'run'])->middleware('throttle:3,1');});
+
+Route::middleware(['auth',\App\Http\Middleware\AdminOnly::class])->prefix('admin')->group(function(){Route::get('/guides',[\App\Http\Controllers\WebsiteController::class,'guides']);Route::post('/guides/{slug}/{lang}',[\App\Http\Controllers\WebsiteController::class,'saveGuide'])->where('lang','en|bn');});
