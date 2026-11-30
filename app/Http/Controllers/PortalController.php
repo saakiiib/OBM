@@ -41,7 +41,34 @@ class PortalController {
  }
  public function categories(){return view('categories',['categories'=>Category::where('enabled',true)->orderBy('sort_order')->get(),'counts'=>self::active()->where('type','directory')->selectRaw('category,count(*) as total')->groupBy('category')->pluck('total','category')]);}
  public function category(Request $r,string $slug){$category=Category::where('slug',$slug)->where('enabled',true)->firstOrFail();return $this->index($r,'directory',$category);}
- public function index(Request $r,string $type,?Category $category=null){abort_unless(array_key_exists($type,config('obm.types')),404);$q=$this->active()->where('type',$type);if($category)$q->where('category',$category->name);$r->validate(['q'=>'nullable|string|max:100','country'=>'nullable|string|max:100','category'=>'nullable|string|max:120']);if(!$category&&$type==='directory'&&$r->filled('category')){$selected=Category::where('slug',$r->input('category'))->where('enabled',true)->first();if($selected)$q->where('category',$selected->name);else $q->whereRaw('1=0');}if($r->filled('q')){$s=mb_substr((string)$r->input('q'),0,100);$q->where(fn($a)=>$a->where('title','like','%'.$s.'%')->orWhere('title_bn','like','%'.$s.'%')->orWhere('summary','like','%'.$s.'%'));}if($r->filled('country'))$q->where('country',mb_substr((string)$r->input('country'),0,100));return view('entries',['category'=>$category,'directoryCategories'=>Category::where('enabled',true)->orderBy('sort_order')->get(),'type'=>$type,'sourceNames'=>\App\Models\Source::pluck('name','id'),'entries'=>$q->latest()->paginate(24)->withQueryString(),'countries'=>$this->active()->where('type',$type)->whereNotNull('country')->distinct()->orderBy('country')->pluck('country')]);}
+ public function index(Request $r,string $type,?Category $category=null){
+  abort_unless(array_key_exists($type,config('obm.types')),404);
+  $q=$type==='news'?NewsController::query():$this->active()->where('type',$type);
+  if($category)$q->where('category',$category->name);
+  $r->validate(['q'=>'nullable|string|max:100','country'=>'nullable|string|max:100','category'=>'nullable|string|max:120']);
+  if(!$category&&$type==='directory'&&$r->filled('category')){
+   $selected=Category::where('slug',$r->input('category'))->where('enabled',true)->first();
+   if($selected)$q->where('category',$selected->name);else $q->whereRaw('1=0');
+  }
+  if($r->filled('q')){
+   $s=mb_substr((string)$r->input('q'),0,100);
+   $q->where(fn($a)=>$a->where('title','like','%'.$s.'%')->orWhere('title_bn','like','%'.$s.'%')->orWhere('summary','like','%'.$s.'%'));
+  }
+  if($r->filled('country'))$q->where('country',mb_substr((string)$r->input('country'),0,100));
+  $entries=$q->latest()->paginate(24)->withQueryString();
+  if($entries->isEmpty()&&(int)$r->input('page',1)>1)abort(404);
+
+  // Empty opportunity hubs still need useful, indexable content instead of a soft 404.
+  $fallback=collect();
+  $fallbackCategory=['job'=>'jobs','scholarship'=>'scholarship-providers','event'=>'community-resources','news'=>'news-media'][$type]??null;
+  $hasFilters=$r->filled('q')||$r->filled('country')||$r->filled('category')||(int)$r->input('page',1)>1;
+  if($entries->isEmpty()&&!$hasFilters&&$fallbackCategory){
+   $cat=Category::where('slug',$fallbackCategory)->where('enabled',true)->first();
+   if($cat)$fallback=$this->active()->where('type','directory')->where('category',$cat->name)->whereNotNull('url')->whereNotNull('summary')->whereRaw("CHAR_LENGTH(TRIM(summary)) >= 20")->orderBy('title')->limit(12)->get();
+  }
+
+  return view('entries',['category'=>$category,'directoryCategories'=>Category::where('enabled',true)->orderBy('sort_order')->get(),'type'=>$type,'sourceNames'=>\App\Models\Source::pluck('name','id'),'entries'=>$entries,'fallback'=>$fallback,'countries'=>$this->active()->where('type',$type)->whereNotNull('country')->distinct()->orderBy('country')->pluck('country')]);
+ }
  public function show(string $slug){return view('entry',['entry'=>$this->active()->where('slug',$slug)->firstOrFail()]);}
  public function legacy(string $page='index'){ $map=['news-media'=>'news-media','education'=>'education','health'=>'health','government'=>'government','business'=>'business','travel'=>'travel','jobs'=>'jobs','abroad'=>'bangladesh-abroad','community'=>'community-resources'];if(isset($map[$page]))return redirect('/categories/'.$map[$page],301);if($page==='categories')return redirect('/categories',301);abort_unless(preg_match('/^[a-z0-9-]+$/D',$page),404);$file=resource_path('views/legacy/'.$page.'.html');abort_unless(is_file($file),404);$html=file_get_contents($file);$html=str_replace('href="styles.css"','href="/styles.css?v=4.4"',$html);$html=str_replace('https://www.onlinebanglamedia.com',rtrim(\App\Services\Seo::url(),'/'),$html);$html=preg_replace('~<nav\b[^>]*>.*?</nav>~is','',$html,1);$nav=view('public-nav')->render();$html=preg_replace_callback('~</header>~i',fn($m)=>$m[0].$nav,$html,1);$html=str_replace('</head>','<link rel="stylesheet" href="/portal-v44.css"></head>',$html);if($page==='index'){$html=preg_replace('/<main\b[^>]*>/i','$0'.view('ad-slot',['slot'=>'home_top'])->render(),$html,1);$html=str_replace('</main>',view('promotion')->render().view('ad-slot',['slot'=>'home_bottom'])->render().'</main>',$html);}elseif(in_array($page,['news-media','education','jobs','business','travel','categories','community','abroad'])){$html=str_replace('</main>',view('ad-slot',['slot'=>'category_bottom'])->render().'</main>',$html);}return response($html);}
  public function submit(Request $r){abort_if($r->filled('company_fax'),422);$data=$r->validate(['name'=>'required|string|max:150','email'=>'required|email:rfc|max:254','type'=>'required|in:new,correction,broken,job,scholarship,event,general','listing'=>'required|string|max:200','category'=>'nullable|string|max:100','region'=>'nullable|string|max:100','website'=>'nullable|url:http,https|max:2048','message'=>'required|string|max:4000','consent'=>'accepted']);unset($data['consent']);$s=Submission::create($data+['reference'=>strtoupper(Str::random(12)),'consented_at'=>now()]);try{Mail::raw("Reference: {$s->reference}\n".json_encode($data,JSON_PRETTY_PRINT|JSON_UNESCAPED_UNICODE),fn($m)=>$m->to(config('obm.recipient'))->replyTo($s->email)->subject('OBM submission '.$s->reference));$s->update(['emailed_at'=>now()]);}catch(\Throwable $e){Log::warning('Submission email failed',['id'=>$s->id]);}return back()->with('success','Submission saved for review. Reference: '.$s->reference);}

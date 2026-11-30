@@ -2,7 +2,7 @@
 @section('title',$guide['title'].' | Online Bangla Media')
 @section('description',$guide['description'])
 @push('structured')
-<script type="application/ld+json">{!! json_encode(['@context'=>'https://schema.org','@type'=>'Article','headline'=>$guide['title'],'description'=>$guide['description'],'inLanguage'=>$lang,'author'=>['@type'=>'Organization','name'=>'Online Bangla Media','url'=>\App\Services\Seo::url('/about')],'mainEntityOfPage'=>\App\Services\Seo::url(request()->getPathInfo())],JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT|JSON_UNESCAPED_SLASHES|JSON_UNESCAPED_UNICODE) !!}</script>
+<script type="application/ld+json">{!! \App\Services\Seo::json(\App\Services\Seo::articleSchema($guide,$lang,$slug)) !!}</script>
 @endpush
 @section('body')
 @include('guides.languages')

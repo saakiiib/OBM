@@ -1,7 +1,7 @@
 @extends('layout')
 @section('title',$name.' resources and directory | OBM')
 @section('description','Find published local resources and official information for '.$name.'.')
-@section('robots',$entries->isEmpty()||count(array_diff(array_keys(request()->query()),['page']))?'noindex,follow':'index,follow')
+@section('robots',$entries->isEmpty()||\App\Services\Seo::filteredQuery()?'noindex,follow':'index,follow')
 @section('body')
 <p><a href="/{{ $kind }}">Browse all {{ $kind }}</a></p><section class="portal-hero"><p>{{ $subtitle }}</p><h1>{{ $name }} <span lang="bn">{{ $bn }}</span></h1><p>Local organisations and useful services.</p><a href="{{ $official }}" style="color:white" rel="noopener" target="_blank">Official government directory ↗</a></section>
 <div class="portal-grid">

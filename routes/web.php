@@ -6,8 +6,22 @@ Route::middleware(['auth',\App\Http\Middleware\AdminOnly::class])->prefix('admin
 Route::get('/scholarship-sources',fn()=>redirect('/categories/scholarship-providers',301));
 Route::get('/directory.html',fn(\Illuminate\Http\Request $r)=>redirect('/opportunities/directory'.($r->filled('q')?'?'.http_build_query(['q'=>(string)$r->input('q')]):''),301));
 Route::get('/ads.txt',function(){ $id=config('advertising.publisher');abort_unless(preg_match('/^pub-[0-9]{16}$/D',$id),404);return response('google.com, '.$id.', DIRECT, f08c47fec0942fa0'.PHP_EOL,200,['Content-Type'=>'text/plain']);});
-Route::get('/profile-{slug}.html',fn(string $slug)=>redirect('/entry/'.$slug,301))->where('slug','[a-z0-9-]+');
-Route::get('/listing.html',function(\Illuminate\Http\Request $r){$id=$r->input('id');return redirect(is_string($id)&&preg_match('/^[a-z0-9-]+$/D',$id)?'/entry/'.$id:'/opportunities/directory',301);});
+Route::get('/profile-{slug}.html',function(string $slug){if(\App\Http\Controllers\PortalController::active()->where('slug',$slug)->exists())return redirect('/entry/'.$slug,301);abort(410);})->where('slug','[a-z0-9-]+');
+Route::get('/listing.html',function(\Illuminate\Http\Request $r){$id=$r->input('id');$entry=is_string($id)&&preg_match('/^[a-z0-9-]+$/D',$id)?\App\Http\Controllers\PortalController::active()->where('slug',$id)->first():null;return redirect($entry?'/entry/'.$entry->slug:'/opportunities/directory',301);});
+Route::permanentRedirect('/english-news-paper/thedailystar.html','/entry/resource-the-daily-star');
+// Genuine old section pages with a relevant current hub (from the indexed legacy inventory).
+Route::permanentRedirect('/regional/dailykaratoa.html','/categories/news-media');
+Route::permanentRedirect('/jobs/totaljobs.html','/opportunities/job');
+// Retire obsolete Joomla/K2 paths explicitly. They are not content and must not fall through to a 200.
+Route::any('/component/k2/{path?}',fn()=>abort(410))->where('path','.*');
+Route::any('/index.php/{path?}',fn()=>abort(410))->where('path','.*');
+// Old multi-level Joomla/K2 article URLs: map the final slug to an existing entry, otherwise retire with 410.
+Route::get('/{path}.html',function(string $path){
+  $base=basename($path);
+  $slug=preg_replace('/^\d+-/','',$base);
+  if(\App\Http\Controllers\PortalController::active()->where('slug',$slug)->exists())return redirect('/entry/'.$slug,301);
+  abort(410);
+})->where('path','.+/[^/]+');
 Route::get('/categories',[P::class,'categories']);
 Route::get('/categories/{slug}',[P::class,'category']);
 Route::view('/emergency.html','emergency');

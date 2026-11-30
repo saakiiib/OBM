@@ -1,19 +1,22 @@
 {
   "name": "Online Bangla Media",
   "short_name": "OBM",
+  "description": "Bangla and Bangladeshi newspapers, jobs, scholarships, education, government and community resources.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#006a4e",
   "icons": [
     {
-      "src": "assets/favicon-192.png",
+      "src": "/assets/favicon-192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "assets/favicon-512.png",
+      "src": "/assets/favicon-512.png",
       "sizes": "512x512",
       "type": "image/png"
     }
-  ],
-  "theme_color": "#006a4e",
-  "background_color": "#ffffff",
-  "display": "standalone"
+  ]
 }

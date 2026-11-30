@@ -1,7 +1,6 @@
 @extends('layout')
 @section('title',($category?->name??config('obm.types')[$type]).' | Online Bangla Media')
 @section('description',$category?->description??'Explore '.strtolower(config('obm.types')[$type]).' for Bengali communities worldwide. Confirm details with the original provider.')
-@section('robots',count(array_diff(array_keys(request()->query()),['page']))||$entries->isEmpty()?'noindex,follow':'index,follow')
 @section('body')
 <p class="small"><a href="/">Home</a> / <a href="/categories">Categories</a></p><h1>{{ $category?->name??config('obm.types')[$type] }}</h1>
 @if($category?->name_bn)
@@ -47,7 +46,15 @@
 <p><a href="/scholarship-sources">Browse official scholarship providers →</a></p>
 @endif
 @endforelse
-</div>{{ $entries->links('admin.pagination') }}
+</div>
+@if(($fallback ?? collect())->isNotEmpty())
+<section class="obm45-section" style="margin-top:24px"><div class="obm45-heading"><h2>Official {{ ['job'=>'jobs','scholarship'=>'scholarship','event'=>'community','news'=>'news'][$type] ?? strtolower(config('obm.types')[$type]) }} resources</h2><span>Editorially selected starting points</span></div><div class="portal-grid listing-grid">
+@foreach($fallback as $e)
+<article class="portal-tile"><h2><a href="/entry/{{ $e->slug }}">{{ $e->title }}</a></h2><p class="small">{{ $e->country }} {{ $e->city }} · {{ $e->category }}</p><p>{{ \Illuminate\Support\Str::limit((string)$e->summary,180) }}</p><a href="/entry/{{ $e->slug }}">View details →</a>@if(filter_var($e->url,FILTER_VALIDATE_URL) && in_array(parse_url($e->url,PHP_URL_SCHEME),['http','https'],true)) <a href="{{ $e->url }}" target="_blank" rel="noopener noreferrer nofollow">Official website ↗</a>@endif</article>
+@endforeach
+</div></section>
+@endif
+{{ $entries->links('admin.pagination') }}
 @if($type==='directory' && !$category)
 @include('promotion')
 @include('ad-slot',['slot'=>'directory_bottom'])

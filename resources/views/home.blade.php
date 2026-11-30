@@ -1,7 +1,6 @@
 @extends('layout')
 @section('title','Online Bangla Media | Bangla News, Jobs, Scholarships & Bangladesh Directory')
 @section('description','Discover Bangla newspapers, universities, government services, job and scholarship resources and Bengali communities worldwide.')
-@section('robots',request()->getQueryString()?'noindex,follow':'index,follow')
 @section('mainClass','obm-home-main')
 @section('body')
 @php($website=\App\Services\Website::settings())
