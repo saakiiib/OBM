@@ -169,6 +169,23 @@ check(!str_contains($utm['robots'], 'noindex') && $utm['canonical'] === $base . 
 $filtered = fetch($base . '/?q=dhaka');
 check(str_contains($filtered['robots'], 'noindex'), 'real query filter noindex', $filtered['robots']);
 
+// SEO-11: old K2 user profiles must be a genuine 410, not a 200 homepage.
+foreach ([
+    '/?id=5891&option=com_k2&task=user&view=itemlist',
+    '/?option=com_k2&view=itemlist&task=user&id=9999',
+    '/index.php?option=com_k2&view=itemlist&task=user&id=5891',
+] as $k2Path) {
+    $k2 = fetch($base . $k2Path);
+    check($k2['status'] === 410, 'retired K2 profile 410 ' . $k2Path, (string) $k2['status']);
+    check(str_contains($k2['body'], 'permanently removed'), 'retired K2 profile template ' . $k2Path);
+}
+$k2Item = fetch($base . '/?option=com_k2&view=item&id=1');
+check($k2Item['status'] !== 410, 'non-profile K2 query is not blanket-blocked', (string) $k2Item['status']);
+config(['seo.legacy_profile_redirects' => ['5891' => '/entry/buet']]);
+$mappedK2 = fetch($base . '/?id=5891&option=com_k2&task=user&view=itemlist');
+check($mappedK2['status'] === 301 && str_ends_with($mappedK2['location'], '/entry/buet'), 'verified K2 profile mapping 301', $mappedK2['location']);
+config(['seo.legacy_profile_redirects' => []]);
+
 $schemas = jsonld($home['body']);
 check(count($schemas) >= 2, 'home has WebSite + Organization JSON-LD', (string) count($schemas));
 $schemaTypes = [];
@@ -178,6 +195,7 @@ foreach ($schemas as $schema) {
     $schemaTypes[] = $schema['data']['@type'] ?? '';
 }
 check(in_array('WebSite', $schemaTypes, true) && in_array('Organization', $schemaTypes, true), 'home schema types', implode(',', $schemaTypes));
+check(count($schemaTypes) === 2 && count($schemaTypes) === count(array_unique($schemaTypes)), 'home has exactly two unique schema blocks', implode(',', $schemaTypes));
 check(!str_contains($home['body'], '<?php'), 'home HTML has no compiled PHP');
 
 foreach (['scholarship', 'job', 'event'] as $type) {
@@ -215,6 +233,15 @@ foreach ($profileSlugs as $slug) {
     $legacy = fetch($base . '/profile-' . $slug . '.html');
     check($legacy['status'] === 301 && str_ends_with($legacy['location'], '/entry/' . $slug), 'profile 301 to entry ' . $slug, $legacy['location']);
 }
+// SEO-13: the four profiles named in the noindex report must now resolve to
+// indexable entries with their own canonical, not to a noindex legacy screen.
+foreach (['rajshahi-university', 'shahjalal-university', 'mygov-bd', 'buet'] as $slug) {
+    $legacy = fetch($base . '/profile-' . $slug . '.html');
+    $target = $base . '/entry/' . $slug;
+    check($legacy['status'] === 301 && $legacy['location'] === $target, 'legacy profile 301 ' . $slug, $legacy['location']);
+    $final = fetch($target);
+    check(indexable($final, $target), 'legacy profile destination indexable ' . $slug, "status={$final['status']} robots={$final['robots']} canonical={$final['canonical']}");
+}
 
 $listing = fetch($base . '/listing.html?id=north-south-university');
 check($listing['status'] === 301 && str_ends_with($listing['location'], '/entry/north-south-university'), 'legacy listing 301 to existing entry', $listing['location']);
@@ -231,6 +258,22 @@ foreach (['/regional/dailykaratoa.html' => '/categories/news-media', '/jobs/tota
     $final = fetch($base . $target);
     check(indexable($final, $base . $target), 'old section destination indexable ' . $target, "status={$final['status']} canonical={$final['canonical']}");
 }
+// SEO-12: verified historical newspaper/job URLs from the legacy inventory.
+foreach ([
+    '/bangla-news-paper/prothom-alo.html' => '/entry/resource-prothom-alo',
+    '/bangla-news-paper/jugantor.html' => '/entry/resource-jugantor',
+    '/english-news-paper/daily-sun.html' => '/entry/resource-daily-sun',
+    '/jobs/bdjobs.html' => '/entry/resource-bdjobs',
+] as $path => $target) {
+    $old = fetch($base . $path);
+    check($old['status'] === 301 && in_array($old['location'], [$target, $base . $target], true), 'historical URL 301 ' . $path, $old['location']);
+    $final = fetch($base . $target);
+    check(indexable($final, $base . $target), 'historical destination indexable ' . $target, "status={$final['status']} canonical={$final['canonical']}");
+}
+foreach (['/regional/suprobhat.html', '/cgi-sys/suspendedpage.cgi'] as $path) {
+    $retired = fetch($base . $path);
+    check(in_array($retired['status'], [404, 410], true), 'unmapped historical URL is 404/410 ' . $path, (string) $retired['status']);
+}
 foreach (['/component/k2/itemlist/user/5793/', '/index.php?option=com_k2&view=item&id=1'] as $path) {
     $obsolete = fetch($base . $path);
     check($obsolete['status'] === 410, 'obsolete Joomla/K2 path 410 ' . $path, (string) $obsolete['status']);
@@ -238,6 +281,8 @@ foreach (['/component/k2/itemlist/user/5793/', '/index.php?option=com_k2&view=it
 
 $www = fetch('https://www.onlinebanglamedia.com/guides?x=1');
 check($www['status'] === 301 && $www['location'] === $base . '/guides?x=1', 'www 301 to apex with query', $www['location']);
+$wwwScholarship = fetch('https://www.onlinebanglamedia.com/opportunities/scholarship?utm_source=test');
+check($wwwScholarship['status'] === 301 && $wwwScholarship['location'] === $base . '/opportunities/scholarship?utm_source=test', 'www scholarship 301 preserves path/query', $wwwScholarship['location']);
 
 $publicRoot = fetch($base . '/public/');
 check($publicRoot['status'] === 301 && $publicRoot['location'] === $base . '/', 'public directory URL 301 to root', $publicRoot['location']);

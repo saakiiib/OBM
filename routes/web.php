@@ -9,6 +9,11 @@ Route::get('/ads.txt',function(){ $id=config('advertising.publisher');abort_unle
 Route::get('/profile-{slug}.html',function(string $slug){if(\App\Http\Controllers\PortalController::active()->where('slug',$slug)->exists())return redirect('/entry/'.$slug,301);abort(410);})->where('slug','[a-z0-9-]+');
 Route::get('/listing.html',function(\Illuminate\Http\Request $r){$id=$r->input('id');$entry=is_string($id)&&preg_match('/^[a-z0-9-]+$/D',$id)?\App\Http\Controllers\PortalController::active()->where('slug',$id)->first():null;return redirect($entry?'/entry/'.$entry->slug:'/opportunities/directory',301);});
 Route::permanentRedirect('/english-news-paper/thedailystar.html','/entry/resource-the-daily-star');
+// Verified historical newspaper/job paths from the legacy audit. Each destination is a live entry.
+Route::permanentRedirect('/bangla-news-paper/prothom-alo.html','/entry/resource-prothom-alo');
+Route::permanentRedirect('/bangla-news-paper/jugantor.html','/entry/resource-jugantor');
+Route::permanentRedirect('/english-news-paper/daily-sun.html','/entry/resource-daily-sun');
+Route::permanentRedirect('/jobs/bdjobs.html','/entry/resource-bdjobs');
 // Genuine old section pages with a relevant current hub (from the indexed legacy inventory).
 Route::permanentRedirect('/regional/dailykaratoa.html','/categories/news-media');
 Route::permanentRedirect('/jobs/totaljobs.html','/opportunities/job');
