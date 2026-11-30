@@ -239,6 +239,13 @@ foreach (['/component/k2/itemlist/user/5793/', '/index.php?option=com_k2&view=it
 $www = fetch('https://www.onlinebanglamedia.com/guides?x=1');
 check($www['status'] === 301 && $www['location'] === $base . '/guides?x=1', 'www 301 to apex with query', $www['location']);
 
+$publicRoot = fetch($base . '/public/');
+check($publicRoot['status'] === 301 && $publicRoot['location'] === $base . '/', 'public directory URL 301 to root', $publicRoot['location']);
+$publicPath = fetch($base . '/public/guides?x=1');
+check($publicPath['status'] === 301 && $publicPath['location'] === $base . '/guides?x=1', 'public directory URL keeps path and query', $publicPath['location']);
+$wwwPublic = fetch('https://www.onlinebanglamedia.com/public/');
+check($wwwPublic['status'] === 301 && $wwwPublic['location'] === $base . '/', 'www public URL 301 to apex root', $wwwPublic['location']);
+
 $robots = fetch($base . '/robots.txt');
 check($robots['status'] === 200 && str_contains($robots['body'], 'Sitemap: ' . $base . '/sitemap.xml') && str_contains($robots['body'], 'Disallow: /admin'), 'robots.txt');
 check(!preg_match('/^Disallow:\s*\/\s*$/m', $robots['body']), 'robots.txt does not block the whole site');

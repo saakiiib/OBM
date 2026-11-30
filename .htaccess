@@ -1,5 +1,12 @@
 <IfModule mod_rewrite.c>
     RewriteEngine On
+
+    # Never expose the internal Laravel public directory as /public/...
+    RewriteCond %{THE_REQUEST} \s/+public(?:/|\s|\?) [NC]
+    RewriteRule ^public(?:/index\.php)?/?$ / [L,R=301,QSA]
+    RewriteCond %{THE_REQUEST} \s/+public(?:/|\s|\?) [NC]
+    RewriteRule ^public/?(.*)$ /$1 [L,R=301,QSA]
+
     RewriteCond %{REQUEST_URI} !^public
     RewriteRule ^(.*)$ public/$1 [L]
 </IfModule>

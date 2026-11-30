@@ -16,6 +16,19 @@ class CanonicalHost
     {
         $canonical = 'onlinebanglamedia.com';
         $host = strtolower($request->getHost());
+        $path = parse_url($request->getRequestUri(), PHP_URL_PATH) ?: '/';
+
+        // Some Hostinger setups rewrite / to /public/. Never expose that
+        // internal directory as a public URL or it reaches Laravel as /public/.
+        if ($path === '/public' || str_starts_with($path, '/public/')) {
+            $target = '/'.ltrim(substr($path, 7), '/');
+            $query = $request->getQueryString();
+
+            return redirect()->away(
+                'https://'.$canonical.$target.($query ? '?'.$query : ''),
+                301
+            );
+        }
 
         if ($host === 'www.' . $canonical) {
             return redirect()->away('https://' . $canonical . $request->getRequestUri(), 301);
