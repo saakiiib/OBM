@@ -64,3 +64,35 @@ Route::middleware(['auth',\App\Http\Middleware\AdminOnly::class])->prefix('admin
  Route::post('/entries-bulk',[\App\Http\Controllers\ContentReviewController::class,'bulk']);
  Route::get('/entries-export',[\App\Http\Controllers\ContentReviewController::class,'export']);
 });
+
+// V15: account administration and role-gated media workflows.
+Route::middleware(['auth',\App\Http\Middleware\AdminOnly::class])->prefix('admin')->group(function(){
+ Route::get('/users',[\App\Http\Controllers\AdminAccountController::class,'index']);
+ Route::post('/users/{user?}',[\App\Http\Controllers\AdminAccountController::class,'save'])->whereNumber('user');
+ Route::get('/account',[\App\Http\Controllers\AdminAccountController::class,'account']);
+ Route::post('/account/password',[\App\Http\Controllers\AdminAccountController::class,'password'])->middleware('throttle:5,1');
+});
+
+Route::get('/media',[\App\Http\Controllers\MediaController::class,'show']);
+Route::redirect('/media/all','/media',301);
+Route::get('/media/{slug}',[\App\Http\Controllers\MediaController::class,'show'])->where('slug','[a-z0-9-]+');
+Route::middleware(['auth',\App\Http\Middleware\AdminOnly::class])->prefix('admin/media')->group(function(){
+ $controller=\App\Http\Controllers\MediaController::class;
+ Route::get('/',$controller.'@admin');
+ Route::get('/create',$controller.'@create');
+ Route::get('/groups',$controller.'@groups');
+ Route::post('/groups/{group?}',$controller.'@saveGroup')->whereNumber('group');
+ Route::get('/submissions',$controller.'@inbox');
+ Route::get('/submissions/{submission}',$controller.'@submission')->whereNumber('submission');
+ Route::post('/submissions/{submission}/reject',$controller.'@reject')->whereNumber('submission');
+ Route::post('/submissions/{submission}/link',$controller.'@linkExisting')->whereNumber('submission');
+ Route::post('/csv',$controller.'@csv')->middleware('throttle:2,1');
+ Route::get('/template',$controller.'@template');
+ Route::get('/export',$controller.'@export');
+ Route::post('/bulk',$controller.'@bulk');
+ Route::post('/import',$controller.'@import')->middleware('throttle:2,1');
+ Route::post('/attach',$controller.'@attach');
+ Route::get('/{entry}',$controller.'@edit')->whereNumber('entry');
+ Route::post('/{entry?}',$controller.'@save')->whereNumber('entry');
+ Route::post('/{entry}/check',$controller.'@check')->whereNumber('entry')->middleware('throttle:6,1');
+});

@@ -13,6 +13,10 @@
 <h2 lang="bn">{{ $entry->title_bn }}</h2>
 @endif
 <p>{{ $entry->country }} {{ $entry->city }} · {{ $entry->category }}</p>
+@if($entry->type==='directory')
+@php($mediaGroups=$entry->mediaGroups()->where('media_groups.enabled',true)->orderBy('media_groups.sort_order')->get())
+@if($mediaGroups->isNotEmpty())<p class="small">Media: @foreach($mediaGroups as $group)<a href="/media/{{ $group->slug }}">{{ $group->name }}</a>@unless($loop->last) · @endunless @endforeach</p>@endif
+@endif
 @if($entry->source_id)<p class="small">Source: {{ \App\Models\Source::find($entry->source_id)?->name??'External provider' }} · Confirm current availability and eligibility with the original provider.</p>@endif
 <p style="white-space:pre-wrap">{{ $entry->summary }}</p>
 @if($entry->deadline)

@@ -1,0 +1,4671 @@
+[
+  {
+    "slug": "resource-bonik-barta",
+    "title": "Bonik Barta",
+    "title_bn": null,
+    "url": "https://bonikbarta.com/",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Bonik Barta — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-somoy-tv",
+    "title": "Somoy TV",
+    "title_bn": null,
+    "url": "https://www.somoynews.tv/",
+    "groups": [
+      "tv-radio"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "TV",
+    "summary": "Somoy TV — tv resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-channel-i",
+    "title": "Channel i",
+    "title_bn": null,
+    "url": "https://www.channelionline.com/",
+    "groups": [
+      "tv-radio"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "TV",
+    "summary": "Channel i — tv resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-independent-tv",
+    "title": "Independent TV",
+    "title_bn": null,
+    "url": "https://www.itvbd.com/",
+    "groups": [
+      "tv-radio"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "TV",
+    "summary": "Independent TV — tv resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-atn-bangla",
+    "title": "ATN Bangla",
+    "title_bn": null,
+    "url": "https://www.atnbangla.tv/",
+    "groups": [
+      "tv-radio"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "TV",
+    "summary": "ATN Bangla — tv resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-bangladesh-betar",
+    "title": "Bangladesh Betar",
+    "title_bn": null,
+    "url": "https://betar.gov.bd/",
+    "groups": [
+      "tv-radio"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Radio",
+    "summary": "Bangladesh Betar — radio resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-radio-foorti",
+    "title": "Radio Foorti",
+    "title_bn": null,
+    "url": "https://www.radiofoorti.fm/",
+    "groups": [
+      "tv-radio"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Radio",
+    "summary": "Radio Foorti — radio resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-anandabazar-patrika",
+    "title": "Anandabazar Patrika",
+    "title_bn": "আনন্দবাজার পত্রিকা",
+    "url": "https://www.anandabazar.com/",
+    "groups": [
+      "west-bengal"
+    ],
+    "country": "India",
+    "language": "bn",
+    "city": null,
+    "region": "West Bengal",
+    "kind": "Newspaper",
+    "summary": "Anandabazar Patrika — newspaper resource for readers interested in West Bengal. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-ei-samay",
+    "title": "Ei Samay",
+    "title_bn": "এই সময়",
+    "url": "https://eisamay.com/",
+    "groups": [
+      "west-bengal"
+    ],
+    "country": "India",
+    "language": "bn",
+    "city": null,
+    "region": "West Bengal",
+    "kind": "Newspaper",
+    "summary": "Ei Samay — newspaper resource for readers interested in West Bengal. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-sangbad-pratidin",
+    "title": "Sangbad Pratidin",
+    "title_bn": "সংবাদ প্রতিদিন",
+    "url": "https://www.sangbadpratidin.in/",
+    "groups": [
+      "west-bengal"
+    ],
+    "country": "India",
+    "language": "bn",
+    "city": null,
+    "region": "West Bengal",
+    "kind": "Newspaper",
+    "summary": "Sangbad Pratidin — newspaper resource for readers interested in West Bengal. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-aajkaal",
+    "title": "Aajkaal",
+    "title_bn": "আজকাল",
+    "url": "https://aajkaal.in/",
+    "groups": [
+      "west-bengal"
+    ],
+    "country": "India",
+    "language": "bn",
+    "city": null,
+    "region": "West Bengal",
+    "kind": "Newspaper",
+    "summary": "Aajkaal — newspaper resource for readers interested in West Bengal. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-bbc-bangla",
+    "title": "BBC Bangla",
+    "title_bn": "বিবিসি বাংলা",
+    "url": "https://www.bbc.com/bengali",
+    "groups": [
+      "international"
+    ],
+    "country": "International",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Online news",
+    "summary": "BBC Bangla — online news resource for readers interested in International. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-bangladesh-pratidin",
+    "title": "Bangladesh Pratidin",
+    "title_bn": "বাংলাদেশ প্রতিদিন",
+    "url": "https://www.bd-pratidin.com",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Bangladesh Pratidin — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-jugantor",
+    "title": "Jugantor",
+    "title_bn": "যুগান্তর",
+    "url": "https://www.jugantor.com",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Jugantor — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-kaler-kantho",
+    "title": "Kaler Kantho",
+    "title_bn": "কালের কণ্ঠ",
+    "url": "https://www.kalerkantho.com",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Kaler Kantho — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-samakal",
+    "title": "Samakal",
+    "title_bn": "সমকাল",
+    "url": "https://samakal.com",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Samakal — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-ittefaq",
+    "title": "Ittefaq",
+    "title_bn": "ইত্তেফাক",
+    "url": "https://www.ittefaq.com.bd",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Ittefaq — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-manab-zamin",
+    "title": "Manab Zamin",
+    "title_bn": "মানবজমিন",
+    "url": "https://mzamin.com",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Manab Zamin — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-janakantha",
+    "title": "Janakantha",
+    "title_bn": "জনকণ্ঠ",
+    "url": "https://www.dailyjanakantha.com",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Janakantha — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-bhorer-kagoj",
+    "title": "Bhorer Kagoj",
+    "title_bn": "ভোরের কাগজ",
+    "url": "https://www.bhorerkagoj.com",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Bhorer Kagoj — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-amar-sangbad",
+    "title": "Amar Sangbad",
+    "title_bn": "আমার সংবাদ",
+    "url": "https://www.amarsangbad.com",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Amar Sangbad — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-daily-star",
+    "title": "The Daily Star",
+    "title_bn": null,
+    "url": "https://www.thedailystar.net",
+    "groups": [
+      "english"
+    ],
+    "country": "Bangladesh",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "The Daily Star — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-dhaka-tribune",
+    "title": "Dhaka Tribune",
+    "title_bn": null,
+    "url": "https://www.dhakatribune.com",
+    "groups": [
+      "english"
+    ],
+    "country": "Bangladesh",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Dhaka Tribune — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-business-standard",
+    "title": "The Business Standard",
+    "title_bn": null,
+    "url": "https://www.tbsnews.net",
+    "groups": [
+      "english"
+    ],
+    "country": "Bangladesh",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "The Business Standard — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-financial-express",
+    "title": "The Financial Express",
+    "title_bn": null,
+    "url": "https://thefinancialexpress.com.bd",
+    "groups": [
+      "english"
+    ],
+    "country": "Bangladesh",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "The Financial Express — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-new-age",
+    "title": "New Age",
+    "title_bn": null,
+    "url": "https://www.newagebd.net",
+    "groups": [
+      "english"
+    ],
+    "country": "Bangladesh",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "New Age — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-daily-sun",
+    "title": "Daily Sun",
+    "title_bn": null,
+    "url": "https://www.daily-sun.com",
+    "groups": [
+      "english"
+    ],
+    "country": "Bangladesh",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Daily Sun — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-bdnews24-com",
+    "title": "Bdnews24.Com",
+    "title_bn": null,
+    "url": "https://bdnews24.com",
+    "groups": [
+      "english"
+    ],
+    "country": "Bangladesh",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Bdnews24.Com — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-bangla-tribune",
+    "title": "Bangla Tribune",
+    "title_bn": "বাংলা ট্রিবিউন",
+    "url": "https://www.banglatribune.com",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Bangla Tribune — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-jago-news-24",
+    "title": "Jago News 24",
+    "title_bn": "জাগো নিউজ ২৪",
+    "url": "https://www.jagonews24.com",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Jago News 24 — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-risingbd",
+    "title": "Risingbd",
+    "title_bn": "রাইজিংবিডি",
+    "url": "https://www.risingbd.com",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Risingbd — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-voa",
+    "title": "Voa বাংলা",
+    "title_bn": "ভয়েস অফ আমেরিকা বাংলা",
+    "url": "https://www.voabangla.com",
+    "groups": [
+      "international"
+    ],
+    "country": "International",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Online news",
+    "summary": "Voa বাংলা — online news resource for readers interested in International. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-dw",
+    "title": "Dw বাংলা",
+    "title_bn": "ডয়চে ভেলে বাংলা",
+    "url": "https://www.dw.com/bn/",
+    "groups": [
+      "international"
+    ],
+    "country": "International",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Online news",
+    "summary": "Dw বাংলা — online news resource for readers interested in International. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-daily-azadi",
+    "title": "Daily Azadi",
+    "title_bn": null,
+    "url": "https://dainikazadi.net",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Chattogram",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Daily Azadi — newspaper resource for readers interested in Chattogram. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-daily-purbokone",
+    "title": "Daily Purbokone",
+    "title_bn": null,
+    "url": "https://dainikpurbokone.net",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Chattogram",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Daily Purbokone — newspaper resource for readers interested in Chattogram. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-suprobhat-bangladesh",
+    "title": "Suprobhat Bangladesh",
+    "title_bn": null,
+    "url": "https://suprobhat.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Chattogram",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Suprobhat Bangladesh — newspaper resource for readers interested in Chattogram. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-chattogram-pratidin",
+    "title": "Chattogram Pratidin",
+    "title_bn": null,
+    "url": "https://ctgpratidin.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Chattogram",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Chattogram Pratidin — newspaper resource for readers interested in Chattogram. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-sylhet-view",
+    "title": "Sylhet View",
+    "title_bn": null,
+    "url": "https://sylhetview24.news",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Sylhet",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Sylhet View — newspaper resource for readers interested in Sylhet. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-sylheter-dak",
+    "title": "Sylheter Dak",
+    "title_bn": null,
+    "url": "https://sylheterdak.com.bd",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Sylhet",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Sylheter Dak — newspaper resource for readers interested in Sylhet. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-daily-karatoa",
+    "title": "Daily Karatoa",
+    "title_bn": null,
+    "url": "https://karatoa.com.bd",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Bogura",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Daily Karatoa — newspaper resource for readers interested in Bogura. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-gramer-kagoj",
+    "title": "Gramer Kagoj",
+    "title_bn": null,
+    "url": "https://gramerkagoj.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Jashore",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Gramer Kagoj — newspaper resource for readers interested in Jashore. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-amader-barisal",
+    "title": "Amader Barisal",
+    "title_bn": null,
+    "url": "https://amaderbarisal.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Barishal",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Amader Barisal — newspaper resource for readers interested in Barishal. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-comillar-kagoj",
+    "title": "Comillar Kagoj",
+    "title_bn": null,
+    "url": "https://comillarkagoj.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Cumilla",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Comillar Kagoj — newspaper resource for readers interested in Cumilla. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-daily-cox-s-bazar",
+    "title": "Daily Cox's Bazar",
+    "title_bn": null,
+    "url": "https://dailycoxsbazar.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Cox's Bazar",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Daily Cox's Bazar — newspaper resource for readers interested in Cox's Bazar. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-cox-s-bazar-journal",
+    "title": "Cox's Bazar Journal",
+    "title_bn": null,
+    "url": "https://coxsbazarjournal.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Cox's Bazar",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Cox's Bazar Journal — newspaper resource for readers interested in Cox's Bazar. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-teknaf-today",
+    "title": "Teknaf Today",
+    "title_bn": null,
+    "url": "https://teknaftoday.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Cox's Bazar",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Teknaf Today — newspaper resource for readers interested in Cox's Bazar. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-purbanchal",
+    "title": "Purbanchal",
+    "title_bn": null,
+    "url": "https://purbanchal.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Khulna",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Purbanchal — newspaper resource for readers interested in Khulna. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-rajshahi-news24",
+    "title": "Rajshahi News24",
+    "title_bn": null,
+    "url": "https://rajshahinews24.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Rajshahi",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Rajshahi News24 — newspaper resource for readers interested in Rajshahi. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-abp-ananda",
+    "title": "ABP Ananda",
+    "title_bn": null,
+    "url": "https://bengali.abplive.com",
+    "groups": [
+      "west-bengal"
+    ],
+    "country": "India",
+    "language": "bn",
+    "city": null,
+    "region": "West Bengal",
+    "kind": "Online news",
+    "summary": "ABP Ananda — online news resource for readers interested in West Bengal. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-news18-bangla",
+    "title": "News18 Bangla",
+    "title_bn": null,
+    "url": "https://bengali.news18.com",
+    "groups": [
+      "west-bengal"
+    ],
+    "country": "India",
+    "language": "bn",
+    "city": null,
+    "region": "West Bengal",
+    "kind": "Online news",
+    "summary": "News18 Bangla — online news resource for readers interested in West Bengal. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-tv9-bangla",
+    "title": "TV9 Bangla",
+    "title_bn": null,
+    "url": "https://tv9bangla.com",
+    "groups": [
+      "west-bengal"
+    ],
+    "country": "India",
+    "language": "bn",
+    "city": null,
+    "region": "West Bengal",
+    "kind": "Online news",
+    "summary": "TV9 Bangla — online news resource for readers interested in West Bengal. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-zee-24-ghanta",
+    "title": "Zee 24 Ghanta",
+    "title_bn": null,
+    "url": "https://zeenews.india.com/bengali",
+    "groups": [
+      "west-bengal"
+    ],
+    "country": "India",
+    "language": "bn",
+    "city": null,
+    "region": "West Bengal",
+    "kind": "Online news",
+    "summary": "Zee 24 Ghanta — online news resource for readers interested in West Bengal. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-uttarbanga-sambad",
+    "title": "Uttarbanga Sambad",
+    "title_bn": null,
+    "url": "https://uttarbangasambad.com",
+    "groups": [
+      "west-bengal"
+    ],
+    "country": "India",
+    "language": "bn",
+    "city": null,
+    "region": "West Bengal",
+    "kind": "Online news",
+    "summary": "Uttarbanga Sambad — online news resource for readers interested in West Bengal. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-ganashakti",
+    "title": "Ganashakti",
+    "title_bn": null,
+    "url": "https://ganashakti.com",
+    "groups": [
+      "west-bengal"
+    ],
+    "country": "India",
+    "language": "bn",
+    "city": null,
+    "region": "West Bengal",
+    "kind": "Online news",
+    "summary": "Ganashakti — online news resource for readers interested in West Bengal. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-janomot",
+    "title": "Janomot",
+    "title_bn": null,
+    "url": "https://janomot.com",
+    "groups": [
+      "probashi"
+    ],
+    "country": "United Kingdom",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Janomot — newspaper resource for readers interested in United Kingdom. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-potrika",
+    "title": "Potrika",
+    "title_bn": null,
+    "url": "https://potrika.com",
+    "groups": [
+      "probashi"
+    ],
+    "country": "United Kingdom",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Potrika — newspaper resource for readers interested in United Kingdom. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-bangla-mirror",
+    "title": "Bangla Mirror",
+    "title_bn": null,
+    "url": "https://banglamirrornews.com",
+    "groups": [
+      "probashi"
+    ],
+    "country": "United Kingdom",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Bangla Mirror — newspaper resource for readers interested in United Kingdom. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-ajker-saradin",
+    "title": "Ajker Saradin",
+    "title_bn": null,
+    "url": "https://www.ajkersaradin.com",
+    "groups": [
+      "probashi"
+    ],
+    "country": "United Kingdom",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Ajker Saradin — newspaper resource for readers interested in United Kingdom. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-london-bangla-news",
+    "title": "London Bangla News",
+    "title_bn": null,
+    "url": "https://londonbanglanews.com",
+    "groups": [
+      "probashi"
+    ],
+    "country": "United Kingdom",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "London Bangla News — newspaper resource for readers interested in United Kingdom. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-thikana",
+    "title": "Thikana",
+    "title_bn": null,
+    "url": "https://thikana.us",
+    "groups": [
+      "probashi"
+    ],
+    "country": "United States",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Thikana — newspaper resource for readers interested in United States. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-weekly-bangalee",
+    "title": "Weekly Bangalee",
+    "title_bn": null,
+    "url": "https://weeklybangalee.com",
+    "groups": [
+      "probashi"
+    ],
+    "country": "United States",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Weekly Bangalee — newspaper resource for readers interested in United States. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-bangla-sydney",
+    "title": "Bangla Sydney",
+    "title_bn": null,
+    "url": "https://bangla-sydney.com",
+    "groups": [
+      "probashi"
+    ],
+    "country": "Australia",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Bangla Sydney — newspaper resource for readers interested in Australia. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-dhaka-post",
+    "title": "Dhaka Post",
+    "title_bn": null,
+    "url": "https://dhakapost.com",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Dhaka Post — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-news-bangla-24",
+    "title": "News Bangla 24",
+    "title_bn": null,
+    "url": "https://newsbangla24.com",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "News Bangla 24 — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-kalbela",
+    "title": "Kalbela",
+    "title_bn": null,
+    "url": "https://kalbela.com",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Kalbela — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-desh-rupantor",
+    "title": "Desh Rupantor",
+    "title_bn": null,
+    "url": "https://deshrupantor.com",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Desh Rupantor — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-ajker-patrika",
+    "title": "Ajker Patrika",
+    "title_bn": null,
+    "url": "https://ajkerpatrika.com",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Ajker Patrika — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-daily-inqilab",
+    "title": "Daily Inqilab",
+    "title_bn": null,
+    "url": "https://dailyinqilab.com",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Daily Inqilab — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-naya-diganta",
+    "title": "Naya Diganta",
+    "title_bn": null,
+    "url": "https://dailynayadiganta.com",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Naya Diganta — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-daily-sangram",
+    "title": "Daily Sangram",
+    "title_bn": null,
+    "url": "https://dailysangram.com",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Daily Sangram — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-banglanews24",
+    "title": "Banglanews24",
+    "title_bn": null,
+    "url": "https://banglanews24.com",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Banglanews24 — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-dhaka-times",
+    "title": "Dhaka Times",
+    "title_bn": null,
+    "url": "https://dhakatimes24.com",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Dhaka Times — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-sarabangla",
+    "title": "Sarabangla",
+    "title_bn": null,
+    "url": "https://sarabangla.net",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Sarabangla — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-barta24",
+    "title": "Barta24",
+    "title_bn": null,
+    "url": "https://barta24.com",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Barta24 — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-dhaka-mail",
+    "title": "Dhaka Mail",
+    "title_bn": null,
+    "url": "https://dhakamail.com",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Dhaka Mail — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-bangladesh-sangbad-sangstha",
+    "title": "Bangladesh Sangbad Sangstha",
+    "title_bn": null,
+    "url": "https://bssnews.net",
+    "groups": [
+      "english"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "News agency",
+    "summary": "Bangladesh Sangbad Sangstha — news agency resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-business-post",
+    "title": "The Business Post",
+    "title_bn": null,
+    "url": "https://businesspostbd.com",
+    "groups": [
+      "english"
+    ],
+    "country": "Bangladesh",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "The Business Post — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-daily-observer",
+    "title": "The Daily Observer",
+    "title_bn": null,
+    "url": "https://observerbd.com",
+    "groups": [
+      "english"
+    ],
+    "country": "Bangladesh",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "The Daily Observer — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-independent-bangladesh",
+    "title": "The Independent Bangladesh",
+    "title_bn": null,
+    "url": "https://theindependentbd.com",
+    "groups": [
+      "english"
+    ],
+    "country": "Bangladesh",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "The Independent Bangladesh — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-unb",
+    "title": "UNB",
+    "title_bn": null,
+    "url": "https://unb.com.bd",
+    "groups": [
+      "english"
+    ],
+    "country": "Bangladesh",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "News agency",
+    "summary": "UNB — news agency resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-reuters",
+    "title": "Reuters",
+    "title_bn": null,
+    "url": "https://reuters.com",
+    "groups": [
+      "world-news"
+    ],
+    "country": "United Kingdom",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "News agency",
+    "summary": "Reuters — news agency resource for readers interested in United Kingdom. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-associated-press",
+    "title": "Associated Press",
+    "title_bn": null,
+    "url": "https://apnews.com",
+    "groups": [
+      "world-news"
+    ],
+    "country": "United States",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "News agency",
+    "summary": "Associated Press — news agency resource for readers interested in United States. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-al-jazeera",
+    "title": "Al Jazeera",
+    "title_bn": null,
+    "url": "https://aljazeera.com",
+    "groups": [
+      "world-news"
+    ],
+    "country": "Qatar",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "TV",
+    "summary": "Al Jazeera — tv resource for readers interested in Qatar. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-bbc-news",
+    "title": "BBC News",
+    "title_bn": null,
+    "url": "https://bbc.com/news",
+    "groups": [
+      "world-news",
+      "uk"
+    ],
+    "country": "United Kingdom",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "TV",
+    "summary": "BBC News — tv resource for readers interested in United Kingdom. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-france-24",
+    "title": "France 24",
+    "title_bn": null,
+    "url": "https://france24.com/en/",
+    "groups": [
+      "world-news"
+    ],
+    "country": "France",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "TV",
+    "summary": "France 24 — tv resource for readers interested in France. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-radio-france-internationale",
+    "title": "Radio France Internationale",
+    "title_bn": null,
+    "url": "https://rfi.fr/en/",
+    "groups": [
+      "world-news"
+    ],
+    "country": "France",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Online news",
+    "summary": "Radio France Internationale — online news resource for readers interested in France. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-jamuna-tv",
+    "title": "Jamuna TV",
+    "title_bn": null,
+    "url": "https://jamuna.tv",
+    "groups": [
+      "tv-radio"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "TV",
+    "summary": "Jamuna TV — tv resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-ntv",
+    "title": "NTV",
+    "title_bn": null,
+    "url": "https://ntvbd.com",
+    "groups": [
+      "tv-radio"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "TV",
+    "summary": "NTV — tv resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-ekattor-tv",
+    "title": "Ekattor TV",
+    "title_bn": null,
+    "url": "https://ekattor.tv",
+    "groups": [
+      "tv-radio"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "TV",
+    "summary": "Ekattor TV — tv resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-dbc-news",
+    "title": "DBC News",
+    "title_bn": null,
+    "url": "https://dbcnews.tv",
+    "groups": [
+      "tv-radio"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "TV",
+    "summary": "DBC News — tv resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-channel-24",
+    "title": "Channel 24",
+    "title_bn": null,
+    "url": "https://channel24bd.tv",
+    "groups": [
+      "tv-radio"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "TV",
+    "summary": "Channel 24 — tv resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-rtv",
+    "title": "RTV",
+    "title_bn": null,
+    "url": "https://rtvonline.com",
+    "groups": [
+      "tv-radio"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "TV",
+    "summary": "RTV — tv resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-banglavision",
+    "title": "Banglavision",
+    "title_bn": null,
+    "url": "https://banglavision.tv",
+    "groups": [
+      "tv-radio"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "TV",
+    "summary": "Banglavision — tv resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-desh-tv",
+    "title": "Desh TV",
+    "title_bn": null,
+    "url": "https://desh.tv",
+    "groups": [
+      "tv-radio"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "TV",
+    "summary": "Desh TV — tv resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-bangladesh-television",
+    "title": "Bangladesh Television",
+    "title_bn": null,
+    "url": "https://btv.gov.bd",
+    "groups": [
+      "tv-radio"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "TV",
+    "summary": "Bangladesh Television — tv resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-prothom-alo",
+    "title": "Prothom Alo",
+    "title_bn": "প্রথম আলো",
+    "url": "https://www.prothomalo.com",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Prothom Alo — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-sangbad",
+    "title": "Sangbad",
+    "title_bn": "সংবাদ",
+    "url": "https://sangbad.net.bd",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Sangbad — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-protidiner-bangladesh",
+    "title": "Protidiner Bangladesh",
+    "title_bn": "প্রতিদিনের বাংলাদেশ",
+    "url": "https://protidinerbangladesh.com",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Protidiner Bangladesh — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-khaborer-kagoj",
+    "title": "Khaborer Kagoj",
+    "title_bn": "খবরের কাগজ",
+    "url": "https://www.khaborerkagoj.com",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Khaborer Kagoj — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-amar-desh",
+    "title": "Amar Desh",
+    "title_bn": "আমার দেশ",
+    "url": "https://www.amardesh.com",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Amar Desh — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-daily-manobkantha",
+    "title": "Daily Manobkantha",
+    "title_bn": "মানবকণ্ঠ",
+    "url": "https://www.manobkantha.com.bd",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Daily Manobkantha — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-daily-janata",
+    "title": "Daily Janata",
+    "title_bn": "দৈনিক জনতা",
+    "url": "https://dailyjanata.com",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Daily Janata — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-daily-amader-shomoy",
+    "title": "Daily Amader Shomoy",
+    "title_bn": "আমাদের সময়",
+    "url": "https://www.dainikamadershomoy.com",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Daily Amader Shomoy — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-daily-jayjaydin",
+    "title": "Daily Jayjaydin",
+    "title_bn": "যায়যায়দিন",
+    "url": "https://www.jaijaidinbd.com",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Daily Jayjaydin — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-daily-ajkaler-khobor",
+    "title": "Daily Ajkaler Khobor",
+    "title_bn": "আজকালের খবর",
+    "url": "https://www.ajkalerkhobor.net",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Daily Ajkaler Khobor — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-daily-bangladesh-journal",
+    "title": "Daily Bangladesh Journal",
+    "title_bn": "বাংলাদেশ জার্নাল",
+    "url": "https://www.bd-journal.com",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Daily Bangladesh Journal — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-daily-shomoyer-alo",
+    "title": "Daily Shomoyer Alo",
+    "title_bn": "সময়ের আলো",
+    "url": "https://www.shomoyeralo.com",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Daily Shomoyer Alo — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-daily-share-biz",
+    "title": "Daily Share Biz",
+    "title_bn": "শেয়ার বিজ",
+    "url": "https://sharebiz.net",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Daily Share Biz — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-dhaka-tribune-bangla",
+    "title": "Dhaka Tribune Bangla",
+    "title_bn": null,
+    "url": "https://bangla.dhakatribune.com",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Dhaka Tribune Bangla — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-bss-bangla",
+    "title": "BSS Bangla",
+    "title_bn": null,
+    "url": "https://www.bssnews.net/bangla",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "BSS Bangla — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-bangladesh-times",
+    "title": "Bangladesh Times",
+    "title_bn": null,
+    "url": "https://bangladeshtimes.com",
+    "groups": [
+      "bangla"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Bangladesh Times — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-bangladesh-today",
+    "title": "The Bangladesh Today",
+    "title_bn": null,
+    "url": "https://thebangladeshtoday.com",
+    "groups": [
+      "english"
+    ],
+    "country": "Bangladesh",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "The Bangladesh Today — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-daily-industry",
+    "title": "The Daily Industry",
+    "title_bn": null,
+    "url": "https://dailyindustry.news",
+    "groups": [
+      "english"
+    ],
+    "country": "Bangladesh",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "The Daily Industry — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-asian-age",
+    "title": "The Asian Age",
+    "title_bn": null,
+    "url": "https://dailyasianage.com",
+    "groups": [
+      "english"
+    ],
+    "country": "Bangladesh",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "The Asian Age — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-daily-messenger",
+    "title": "The Daily Messenger",
+    "title_bn": null,
+    "url": "https://www.dailymessenger.net",
+    "groups": [
+      "english"
+    ],
+    "country": "Bangladesh",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "The Daily Messenger — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-daily-bangladesh",
+    "title": "The Daily Bangladesh",
+    "title_bn": null,
+    "url": "https://www.daily-bangladesh.com/english",
+    "groups": [
+      "english"
+    ],
+    "country": "Bangladesh",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "The Daily Bangladesh — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-news-today",
+    "title": "The News Today",
+    "title_bn": null,
+    "url": "https://newstoday.com.bd",
+    "groups": [
+      "english"
+    ],
+    "country": "Bangladesh",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "The News Today — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-bangladesh-monitor",
+    "title": "Bangladesh Monitor",
+    "title_bn": null,
+    "url": "https://bangladeshmonitor.com.bd",
+    "groups": [
+      "english"
+    ],
+    "country": "Bangladesh",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Bangladesh Monitor — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-dhaka-courier",
+    "title": "Dhaka Courier",
+    "title_bn": null,
+    "url": "https://dhakacourier.com.bd",
+    "groups": [
+      "english"
+    ],
+    "country": "Bangladesh",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Dhaka Courier — newspaper resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-chattogram-news",
+    "title": "Chattogram News",
+    "title_bn": "চট্টগ্রাম নিউজ",
+    "url": "https://chattogramnews.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Chattogram",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Chattogram News — newspaper resource for readers interested in Chattogram. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-cvoice24",
+    "title": "Cvoice24",
+    "title_bn": "সিভয়েস",
+    "url": "https://www.cvoice24.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Chattogram",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Cvoice24 — newspaper resource for readers interested in Chattogram. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-chandpur-kantha",
+    "title": "Chandpur Kantha",
+    "title_bn": "চাঁদপুর কণ্ঠ",
+    "url": "https://chandpurkantha24.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Chandpur",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Chandpur Kantha — newspaper resource for readers interested in Chandpur. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-chandpur-times",
+    "title": "Chandpur Times",
+    "title_bn": "চাঁদপুর টাইমস",
+    "url": "https://chandpurtimes.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Chandpur",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Chandpur Times — newspaper resource for readers interested in Chandpur. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-feni-samachar",
+    "title": "Feni Samachar",
+    "title_bn": "ফেনী সমাচার",
+    "url": "https://fenisamachar.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Feni",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Feni Samachar — newspaper resource for readers interested in Feni. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-lakshmipur24",
+    "title": "Lakshmipur24",
+    "title_bn": null,
+    "url": "https://lakshmipur24.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Lakshmipur",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Lakshmipur24 — newspaper resource for readers interested in Lakshmipur. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-brahmanbaria24",
+    "title": "Brahmanbaria24",
+    "title_bn": null,
+    "url": "https://brahmanbaria24.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Brahmanbaria",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Brahmanbaria24 — newspaper resource for readers interested in Brahmanbaria. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-sylhet-mirror",
+    "title": "Sylhet Mirror",
+    "title_bn": null,
+    "url": "https://sylhetmirror.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Sylhet",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Sylhet Mirror — newspaper resource for readers interested in Sylhet. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-daily-jalalabad",
+    "title": "Daily Jalalabad",
+    "title_bn": null,
+    "url": "https://dailyjalalabad.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Sylhet",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Daily Jalalabad — newspaper resource for readers interested in Sylhet. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-sylhet-today24",
+    "title": "Sylhet Today24",
+    "title_bn": null,
+    "url": "https://www.sylhettoday24.news",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Sylhet",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Sylhet Today24 — newspaper resource for readers interested in Sylhet. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-sylhet-voice",
+    "title": "Sylhet Voice",
+    "title_bn": null,
+    "url": "https://sylhetvoice.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Sylhet",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Sylhet Voice — newspaper resource for readers interested in Sylhet. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-daily-uttarpurba",
+    "title": "Daily Uttarpurba",
+    "title_bn": null,
+    "url": "https://uttorpurbo.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Sylhet",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Daily Uttarpurba — newspaper resource for readers interested in Sylhet. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-habiganj-samachar",
+    "title": "Habiganj Samachar",
+    "title_bn": null,
+    "url": "https://habiganjsamachar.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Habiganj",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Habiganj Samachar — newspaper resource for readers interested in Habiganj. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-habiganj-express",
+    "title": "Habiganj Express",
+    "title_bn": null,
+    "url": "https://www.habiganjexpress.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Habiganj",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Habiganj Express — newspaper resource for readers interested in Habiganj. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-sunamganjer-khobor",
+    "title": "Sunamganjer Khobor",
+    "title_bn": null,
+    "url": "https://sunamganjerkhobor.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Sunamganj",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Sunamganjer Khobor — newspaper resource for readers interested in Sunamganj. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-daily-sunamkantha",
+    "title": "Daily Sunamkantha",
+    "title_bn": null,
+    "url": "https://sunamkantha.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Sunamganj",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Daily Sunamkantha — newspaper resource for readers interested in Sunamganj. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-sonali-sangbad",
+    "title": "Sonali Sangbad",
+    "title_bn": "সোনালী সংবাদ",
+    "url": "https://sonalisangbad.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Rajshahi",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Sonali Sangbad — newspaper resource for readers interested in Rajshahi. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-padma-news",
+    "title": "Padma News",
+    "title_bn": null,
+    "url": "https://padmanews24.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Rajshahi",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Padma News — newspaper resource for readers interested in Rajshahi. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-daily-uttar-kon",
+    "title": "Daily Uttar Kon",
+    "title_bn": null,
+    "url": "https://www.uttarkon.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Bogura",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Daily Uttar Kon — newspaper resource for readers interested in Bogura. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-pabna-news",
+    "title": "Pabna News",
+    "title_bn": null,
+    "url": "https://pabnanews.net",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Pabna",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Pabna News — newspaper resource for readers interested in Pabna. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-daily-ichhamati",
+    "title": "Daily Ichhamati",
+    "title_bn": null,
+    "url": "https://dailyichhamati.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Pabna",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Daily Ichhamati — newspaper resource for readers interested in Pabna. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-sirajganj-kantha",
+    "title": "Sirajganj Kantha",
+    "title_bn": null,
+    "url": "https://sirajganjkantha.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Sirajganj",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Sirajganj Kantha — newspaper resource for readers interested in Sirajganj. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-daily-juger-alo",
+    "title": "Daily Juger Alo",
+    "title_bn": null,
+    "url": "https://jugeralo.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Rangpur",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Daily Juger Alo — newspaper resource for readers interested in Rangpur. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-daily-dabanal",
+    "title": "Daily Dabanal",
+    "title_bn": null,
+    "url": "https://dabanal.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Rangpur",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Daily Dabanal — newspaper resource for readers interested in Rangpur. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-daily-khulnanchal",
+    "title": "Daily Khulnanchal",
+    "title_bn": null,
+    "url": "https://khulnanchal.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Khulna",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Daily Khulnanchal — newspaper resource for readers interested in Khulna. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-khulna-gazette",
+    "title": "Khulna Gazette",
+    "title_bn": null,
+    "url": "https://khulnagazette.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Khulna",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Khulna Gazette — newspaper resource for readers interested in Khulna. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-daily-spandan",
+    "title": "Daily Spandan",
+    "title_bn": null,
+    "url": "https://dailyspandan.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Jashore",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Daily Spandan — newspaper resource for readers interested in Jashore. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-daily-noapara",
+    "title": "Daily Noapara",
+    "title_bn": null,
+    "url": "https://dailynoapara.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Jashore",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Daily Noapara — newspaper resource for readers interested in Jashore. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-meherpur-pratidin",
+    "title": "Meherpur Pratidin",
+    "title_bn": "মেহেরপুর প্রতিদিন",
+    "url": "https://www.meherpurpratidin.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Meherpur",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Meherpur Pratidin — newspaper resource for readers interested in Meherpur. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-daily-mathabhanga",
+    "title": "Daily Mathabhanga",
+    "title_bn": null,
+    "url": "https://mathabhanga.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Chuadanga",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Daily Mathabhanga — newspaper resource for readers interested in Chuadanga. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-daily-patradoot",
+    "title": "Daily Patradoot",
+    "title_bn": null,
+    "url": "https://patradoot.net",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Satkhira",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Daily Patradoot — newspaper resource for readers interested in Satkhira. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-bagerhat-info",
+    "title": "Bagerhat Info",
+    "title_bn": null,
+    "url": "https://bagerhatinfo.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Bagerhat",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Bagerhat Info — newspaper resource for readers interested in Bagerhat. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-daily-ajker-barta",
+    "title": "Daily Ajker Barta",
+    "title_bn": null,
+    "url": "https://ajkerbarta.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Barishal",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Daily Ajker Barta — newspaper resource for readers interested in Barishal. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-daily-dakhinanchal",
+    "title": "Daily Dakhinanchal",
+    "title_bn": null,
+    "url": "https://dailydakhinanchal.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Barishal",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Daily Dakhinanchal — newspaper resource for readers interested in Barishal. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-bhola-news",
+    "title": "Bhola News",
+    "title_bn": null,
+    "url": "https://bholanews.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Bhola",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Bhola News — newspaper resource for readers interested in Bhola. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-daily-ajker-mymensingh",
+    "title": "Daily Ajker Mymensingh",
+    "title_bn": null,
+    "url": "https://ajkermymensingh.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Mymensingh",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Daily Ajker Mymensingh — newspaper resource for readers interested in Mymensingh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-mymensingh-live",
+    "title": "Mymensingh Live",
+    "title_bn": null,
+    "url": "https://mymensinghlive.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Mymensingh",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Mymensingh Live — newspaper resource for readers interested in Mymensingh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-sherpur-times",
+    "title": "Sherpur Times",
+    "title_bn": null,
+    "url": "https://sherpurtimes.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Sherpur",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Sherpur Times — newspaper resource for readers interested in Sherpur. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-daily-somoyer-srote",
+    "title": "Daily Somoyer Srote",
+    "title_bn": null,
+    "url": "https://somoyersrote.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Tangail",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Daily Somoyer Srote — newspaper resource for readers interested in Tangail. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-narayanganj-today",
+    "title": "Narayanganj Today",
+    "title_bn": null,
+    "url": "https://narayanganjtoday.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Narayanganj",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Narayanganj Today — newspaper resource for readers interested in Narayanganj. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-narayanganj-times",
+    "title": "Narayanganj Times",
+    "title_bn": null,
+    "url": "https://narayanganjtimes.com",
+    "groups": [
+      "regional"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": "Narayanganj",
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Narayanganj Times — newspaper resource for readers interested in Narayanganj. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-bartaman",
+    "title": "Bartaman",
+    "title_bn": "বর্তমান",
+    "url": "https://bartamanpatrika.com",
+    "groups": [
+      "west-bengal"
+    ],
+    "country": "India",
+    "language": "bn",
+    "city": null,
+    "region": "West Bengal",
+    "kind": "Newspaper",
+    "summary": "Bartaman — newspaper resource for readers interested in West Bengal. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-telegraph-india",
+    "title": "The Telegraph India",
+    "title_bn": null,
+    "url": "https://www.telegraphindia.com",
+    "groups": [
+      "west-bengal",
+      "india"
+    ],
+    "country": "India",
+    "language": "en",
+    "city": null,
+    "region": "West Bengal",
+    "kind": "Newspaper",
+    "summary": "The Telegraph India — newspaper resource for readers interested in West Bengal. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-statesman",
+    "title": "The Statesman",
+    "title_bn": null,
+    "url": "https://www.thestatesman.com",
+    "groups": [
+      "west-bengal",
+      "india"
+    ],
+    "country": "India",
+    "language": "en",
+    "city": null,
+    "region": "West Bengal",
+    "kind": "Newspaper",
+    "summary": "The Statesman — newspaper resource for readers interested in West Bengal. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-kolkata-tv",
+    "title": "Kolkata TV",
+    "title_bn": null,
+    "url": "https://kolkatatvonline.in",
+    "groups": [
+      "west-bengal"
+    ],
+    "country": "India",
+    "language": "bn",
+    "city": null,
+    "region": "West Bengal",
+    "kind": "Newspaper",
+    "summary": "Kolkata TV — newspaper resource for readers interested in West Bengal. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-calcutta-news",
+    "title": "Calcutta News",
+    "title_bn": null,
+    "url": "https://calcuttanews.tv",
+    "groups": [
+      "west-bengal"
+    ],
+    "country": "India",
+    "language": "bn",
+    "city": null,
+    "region": "West Bengal",
+    "kind": "Newspaper",
+    "summary": "Calcutta News — newspaper resource for readers interested in West Bengal. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-sangbad-ekdin",
+    "title": "Sangbad Ekdin",
+    "title_bn": null,
+    "url": "https://sangbadekdin.com",
+    "groups": [
+      "west-bengal"
+    ],
+    "country": "India",
+    "language": "bn",
+    "city": null,
+    "region": "West Bengal",
+    "kind": "Newspaper",
+    "summary": "Sangbad Ekdin — newspaper resource for readers interested in West Bengal. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-sukhabar",
+    "title": "Sukhabar",
+    "title_bn": null,
+    "url": "https://sukhabar.net",
+    "groups": [
+      "west-bengal"
+    ],
+    "country": "India",
+    "language": "bn",
+    "city": null,
+    "region": "West Bengal",
+    "kind": "Newspaper",
+    "summary": "Sukhabar — newspaper resource for readers interested in West Bengal. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-bangla-hunt",
+    "title": "Bangla Hunt",
+    "title_bn": null,
+    "url": "https://banglahunt.com",
+    "groups": [
+      "west-bengal"
+    ],
+    "country": "India",
+    "language": "bn",
+    "city": null,
+    "region": "West Bengal",
+    "kind": "Newspaper",
+    "summary": "Bangla Hunt — newspaper resource for readers interested in West Bengal. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-kolkata24x7",
+    "title": "Kolkata24x7",
+    "title_bn": null,
+    "url": "https://kolkata24x7.in",
+    "groups": [
+      "west-bengal"
+    ],
+    "country": "India",
+    "language": "bn",
+    "city": null,
+    "region": "West Bengal",
+    "kind": "Newspaper",
+    "summary": "Kolkata24x7 — newspaper resource for readers interested in West Bengal. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-biswa-bangla-sangbad",
+    "title": "Biswa Bangla Sangbad",
+    "title_bn": null,
+    "url": "https://biswabanglasangbad.com",
+    "groups": [
+      "west-bengal"
+    ],
+    "country": "India",
+    "language": "bn",
+    "city": null,
+    "region": "West Bengal",
+    "kind": "Newspaper",
+    "summary": "Biswa Bangla Sangbad — newspaper resource for readers interested in West Bengal. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-jago-bangla",
+    "title": "Jago Bangla",
+    "title_bn": null,
+    "url": "https://jagobangla.in",
+    "groups": [
+      "west-bengal"
+    ],
+    "country": "India",
+    "language": "bn",
+    "city": null,
+    "region": "West Bengal",
+    "kind": "Newspaper",
+    "summary": "Jago Bangla — newspaper resource for readers interested in West Bengal. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-millennium-post",
+    "title": "Millennium Post",
+    "title_bn": null,
+    "url": "https://www.millenniumpost.in",
+    "groups": [
+      "west-bengal",
+      "india"
+    ],
+    "country": "India",
+    "language": "en",
+    "city": null,
+    "region": "West Bengal",
+    "kind": "Newspaper",
+    "summary": "Millennium Post — newspaper resource for readers interested in West Bengal. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-wall",
+    "title": "The Wall",
+    "title_bn": null,
+    "url": "https://www.thewall.in",
+    "groups": [
+      "west-bengal"
+    ],
+    "country": "India",
+    "language": "bn",
+    "city": null,
+    "region": "West Bengal",
+    "kind": "Newspaper",
+    "summary": "The Wall — newspaper resource for readers interested in West Bengal. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-khaskhobor",
+    "title": "Khaskhobor",
+    "title_bn": null,
+    "url": "https://www.khaskhobor.com",
+    "groups": [
+      "west-bengal"
+    ],
+    "country": "India",
+    "language": "bn",
+    "city": null,
+    "region": "West Bengal",
+    "kind": "Newspaper",
+    "summary": "Khaskhobor — newspaper resource for readers interested in West Bengal. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-bangla-live",
+    "title": "Bangla Live",
+    "title_bn": null,
+    "url": "https://banglalive.com",
+    "groups": [
+      "west-bengal"
+    ],
+    "country": "India",
+    "language": "bn",
+    "city": null,
+    "region": "West Bengal",
+    "kind": "Newspaper",
+    "summary": "Bangla Live — newspaper resource for readers interested in West Bengal. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-dainik-sambad",
+    "title": "Dainik Sambad",
+    "title_bn": "দৈনিক সংবাদ",
+    "url": "https://dainiksambadnews.in",
+    "groups": [
+      "tripura"
+    ],
+    "country": "India",
+    "language": "both",
+    "city": null,
+    "region": "Tripura",
+    "kind": "Newspaper",
+    "summary": "Dainik Sambad — newspaper resource for readers interested in Tripura. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-syandan-patrika",
+    "title": "Syandan Patrika",
+    "title_bn": "স্যন্দন পত্রিকা",
+    "url": "https://syandanpatrika.in",
+    "groups": [
+      "tripura"
+    ],
+    "country": "India",
+    "language": "both",
+    "city": null,
+    "region": "Tripura",
+    "kind": "Newspaper",
+    "summary": "Syandan Patrika — newspaper resource for readers interested in Tripura. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-jagaran",
+    "title": "Jagaran",
+    "title_bn": "জাগরণ",
+    "url": "https://jagarantripura.com",
+    "groups": [
+      "tripura"
+    ],
+    "country": "India",
+    "language": "both",
+    "city": null,
+    "region": "Tripura",
+    "kind": "Newspaper",
+    "summary": "Jagaran — newspaper resource for readers interested in Tripura. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-tripura-times",
+    "title": "Tripura Times",
+    "title_bn": null,
+    "url": "https://tripuratimes.com",
+    "groups": [
+      "tripura"
+    ],
+    "country": "India",
+    "language": "en",
+    "city": null,
+    "region": "Tripura",
+    "kind": "Newspaper",
+    "summary": "Tripura Times — newspaper resource for readers interested in Tripura. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-tripura-observer",
+    "title": "Tripura Observer",
+    "title_bn": null,
+    "url": "https://tripuraobserver.com",
+    "groups": [
+      "tripura"
+    ],
+    "country": "India",
+    "language": "en",
+    "city": null,
+    "region": "Tripura",
+    "kind": "Newspaper",
+    "summary": "Tripura Observer — newspaper resource for readers interested in Tripura. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-tripura-info",
+    "title": "Tripura Info",
+    "title_bn": null,
+    "url": "https://tripurainfo.com",
+    "groups": [
+      "tripura"
+    ],
+    "country": "India",
+    "language": "en",
+    "city": null,
+    "region": "Tripura",
+    "kind": "Newspaper",
+    "summary": "Tripura Info — newspaper resource for readers interested in Tripura. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-tripura-chronicle",
+    "title": "Tripura Chronicle",
+    "title_bn": null,
+    "url": "https://tripurachronicle.in",
+    "groups": [
+      "tripura"
+    ],
+    "country": "India",
+    "language": "en",
+    "city": null,
+    "region": "Tripura",
+    "kind": "Newspaper",
+    "summary": "Tripura Chronicle — newspaper resource for readers interested in Tripura. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-tripura-live",
+    "title": "Tripura Live",
+    "title_bn": null,
+    "url": "https://tripuralive.in",
+    "groups": [
+      "tripura"
+    ],
+    "country": "India",
+    "language": "both",
+    "city": null,
+    "region": "Tripura",
+    "kind": "Newspaper",
+    "summary": "Tripura Live — newspaper resource for readers interested in Tripura. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-news-vanguard",
+    "title": "News Vanguard",
+    "title_bn": null,
+    "url": "https://newsvanguard.in",
+    "groups": [
+      "tripura"
+    ],
+    "country": "India",
+    "language": "both",
+    "city": null,
+    "region": "Tripura",
+    "kind": "Newspaper",
+    "summary": "News Vanguard — newspaper resource for readers interested in Tripura. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-northeast-today",
+    "title": "Northeast Today",
+    "title_bn": null,
+    "url": "https://www.northeasttoday.in",
+    "groups": [
+      "tripura"
+    ],
+    "country": "India",
+    "language": "both",
+    "city": null,
+    "region": "Tripura",
+    "kind": "Newspaper",
+    "summary": "Northeast Today — newspaper resource for readers interested in Tripura. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-tripura-star-news",
+    "title": "Tripura Star News",
+    "title_bn": null,
+    "url": "https://tripurastarnews.com",
+    "groups": [
+      "tripura"
+    ],
+    "country": "India",
+    "language": "both",
+    "city": null,
+    "region": "Tripura",
+    "kind": "Newspaper",
+    "summary": "Tripura Star News — newspaper resource for readers interested in Tripura. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-dainik-jugasankha",
+    "title": "Dainik Jugasankha",
+    "title_bn": "যুগশঙ্খ",
+    "url": "https://jugasankha.in",
+    "groups": [
+      "assam"
+    ],
+    "country": "India",
+    "language": "both",
+    "city": null,
+    "region": "Assam",
+    "kind": "Newspaper",
+    "summary": "Dainik Jugasankha — newspaper resource for readers interested in Assam. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-samayik-prasanga",
+    "title": "Samayik Prasanga",
+    "title_bn": "সাময়িক প্রসঙ্গ",
+    "url": "https://samayikprasanga.in",
+    "groups": [
+      "assam"
+    ],
+    "country": "India",
+    "language": "both",
+    "city": null,
+    "region": "Assam",
+    "kind": "Newspaper",
+    "summary": "Samayik Prasanga — newspaper resource for readers interested in Assam. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-dainik-prantojyoti",
+    "title": "Dainik Prantojyoti",
+    "title_bn": "প্রান্তজ্যোতি",
+    "url": "https://prantojyoti.com",
+    "groups": [
+      "assam"
+    ],
+    "country": "India",
+    "language": "both",
+    "city": null,
+    "region": "Assam",
+    "kind": "Newspaper",
+    "summary": "Dainik Prantojyoti — newspaper resource for readers interested in Assam. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-barak-bulletin",
+    "title": "Barak Bulletin",
+    "title_bn": null,
+    "url": "https://www.barakbulletin.com",
+    "groups": [
+      "assam"
+    ],
+    "country": "India",
+    "language": "both",
+    "city": null,
+    "region": "Assam",
+    "kind": "Newspaper",
+    "summary": "Barak Bulletin — newspaper resource for readers interested in Assam. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-barak-times",
+    "title": "Barak Times",
+    "title_bn": null,
+    "url": "https://baraktimes.com",
+    "groups": [
+      "assam"
+    ],
+    "country": "India",
+    "language": "both",
+    "city": null,
+    "region": "Assam",
+    "kind": "Newspaper",
+    "summary": "Barak Times — newspaper resource for readers interested in Assam. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-assam-tribune",
+    "title": "The Assam Tribune",
+    "title_bn": null,
+    "url": "https://assamtribune.com",
+    "groups": [
+      "assam"
+    ],
+    "country": "India",
+    "language": "en",
+    "city": null,
+    "region": "Assam",
+    "kind": "Newspaper",
+    "summary": "The Assam Tribune — newspaper resource for readers interested in Assam. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-sentinel",
+    "title": "The Sentinel",
+    "title_bn": null,
+    "url": "https://www.sentinelassam.com",
+    "groups": [
+      "assam"
+    ],
+    "country": "India",
+    "language": "en",
+    "city": null,
+    "region": "Assam",
+    "kind": "Newspaper",
+    "summary": "The Sentinel — newspaper resource for readers interested in Assam. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-guwahati-plus",
+    "title": "Guwahati Plus",
+    "title_bn": null,
+    "url": "https://www.guwahatiplus.com",
+    "groups": [
+      "assam"
+    ],
+    "country": "India",
+    "language": "en",
+    "city": null,
+    "region": "Assam",
+    "kind": "Newspaper",
+    "summary": "Guwahati Plus — newspaper resource for readers interested in Assam. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-eastmojo",
+    "title": "EastMojo",
+    "title_bn": null,
+    "url": "https://www.eastmojo.com",
+    "groups": [
+      "assam"
+    ],
+    "country": "India",
+    "language": "en",
+    "city": null,
+    "region": "Assam",
+    "kind": "Newspaper",
+    "summary": "EastMojo — newspaper resource for readers interested in Assam. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-northeast-now",
+    "title": "Northeast Now",
+    "title_bn": null,
+    "url": "https://nenow.in",
+    "groups": [
+      "assam"
+    ],
+    "country": "India",
+    "language": "en",
+    "city": null,
+    "region": "Assam",
+    "kind": "Newspaper",
+    "summary": "Northeast Now — newspaper resource for readers interested in Assam. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-prag-news",
+    "title": "Prag News",
+    "title_bn": null,
+    "url": "https://pragnews.com",
+    "groups": [
+      "assam"
+    ],
+    "country": "India",
+    "language": "both",
+    "city": null,
+    "region": "Assam",
+    "kind": "Newspaper",
+    "summary": "Prag News — newspaper resource for readers interested in Assam. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-times-of-india",
+    "title": "Times of India",
+    "title_bn": null,
+    "url": "https://timesofindia.indiatimes.com",
+    "groups": [
+      "india"
+    ],
+    "country": "India",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Times of India — newspaper resource for readers interested in India. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-hindu",
+    "title": "The Hindu",
+    "title_bn": null,
+    "url": "https://www.thehindu.com",
+    "groups": [
+      "india"
+    ],
+    "country": "India",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "The Hindu — newspaper resource for readers interested in India. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-hindustan-times",
+    "title": "Hindustan Times",
+    "title_bn": null,
+    "url": "https://www.hindustantimes.com",
+    "groups": [
+      "india"
+    ],
+    "country": "India",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Hindustan Times — newspaper resource for readers interested in India. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-indian-express",
+    "title": "Indian Express",
+    "title_bn": null,
+    "url": "https://indianexpress.com",
+    "groups": [
+      "india"
+    ],
+    "country": "India",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Indian Express — newspaper resource for readers interested in India. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-india-today",
+    "title": "India Today",
+    "title_bn": null,
+    "url": "https://www.indiatoday.in",
+    "groups": [
+      "india"
+    ],
+    "country": "India",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "India Today — newspaper resource for readers interested in India. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-ndtv",
+    "title": "NDTV",
+    "title_bn": null,
+    "url": "https://www.ndtv.com",
+    "groups": [
+      "india"
+    ],
+    "country": "India",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "TV",
+    "summary": "NDTV — tv resource for readers interested in India. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-economic-times",
+    "title": "Economic Times",
+    "title_bn": null,
+    "url": "https://economictimes.indiatimes.com",
+    "groups": [
+      "india"
+    ],
+    "country": "India",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Economic Times — newspaper resource for readers interested in India. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-print",
+    "title": "The Print",
+    "title_bn": null,
+    "url": "https://theprint.in",
+    "groups": [
+      "india"
+    ],
+    "country": "India",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "The Print — newspaper resource for readers interested in India. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-deccan-herald",
+    "title": "Deccan Herald",
+    "title_bn": null,
+    "url": "https://www.deccanherald.com",
+    "groups": [
+      "india"
+    ],
+    "country": "India",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Deccan Herald — newspaper resource for readers interested in India. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-deccan-chronicle",
+    "title": "Deccan Chronicle",
+    "title_bn": null,
+    "url": "https://www.deccanchronicle.com",
+    "groups": [
+      "india"
+    ],
+    "country": "India",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Deccan Chronicle — newspaper resource for readers interested in India. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-new-indian-express",
+    "title": "The New Indian Express",
+    "title_bn": null,
+    "url": "https://www.newindianexpress.com",
+    "groups": [
+      "india"
+    ],
+    "country": "India",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "The New Indian Express — newspaper resource for readers interested in India. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-business-standard",
+    "title": "Business Standard",
+    "title_bn": null,
+    "url": "https://www.business-standard.com",
+    "groups": [
+      "india"
+    ],
+    "country": "India",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Business Standard — newspaper resource for readers interested in India. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-mint",
+    "title": "Mint",
+    "title_bn": null,
+    "url": "https://www.livemint.com",
+    "groups": [
+      "india"
+    ],
+    "country": "India",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Mint — newspaper resource for readers interested in India. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-firstpost",
+    "title": "Firstpost",
+    "title_bn": null,
+    "url": "https://www.firstpost.com",
+    "groups": [
+      "india"
+    ],
+    "country": "India",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Firstpost — newspaper resource for readers interested in India. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-scroll-in",
+    "title": "Scroll.in",
+    "title_bn": null,
+    "url": "https://scroll.in",
+    "groups": [
+      "india"
+    ],
+    "country": "India",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Scroll.in — newspaper resource for readers interested in India. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-wire",
+    "title": "The Wire",
+    "title_bn": null,
+    "url": "https://thewire.in",
+    "groups": [
+      "india"
+    ],
+    "country": "India",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "The Wire — newspaper resource for readers interested in India. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-quint",
+    "title": "The Quint",
+    "title_bn": null,
+    "url": "https://www.thequint.com",
+    "groups": [
+      "india"
+    ],
+    "country": "India",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "The Quint — newspaper resource for readers interested in India. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-outlook-india",
+    "title": "Outlook India",
+    "title_bn": null,
+    "url": "https://www.outlookindia.com",
+    "groups": [
+      "india"
+    ],
+    "country": "India",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Outlook India — newspaper resource for readers interested in India. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-pioneer",
+    "title": "The Pioneer",
+    "title_bn": null,
+    "url": "https://www.dailypioneer.com",
+    "groups": [
+      "india"
+    ],
+    "country": "India",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "The Pioneer — newspaper resource for readers interested in India. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-press-trust-of-india",
+    "title": "Press Trust of India",
+    "title_bn": null,
+    "url": "https://www.ptinews.com",
+    "groups": [
+      "india"
+    ],
+    "country": "India",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "News agency",
+    "summary": "Press Trust of India — news agency resource for readers interested in India. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-ani",
+    "title": "ANI",
+    "title_bn": null,
+    "url": "https://www.aninews.in",
+    "groups": [
+      "india"
+    ],
+    "country": "India",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "News agency",
+    "summary": "ANI — news agency resource for readers interested in India. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-news18-india",
+    "title": "News18 India",
+    "title_bn": null,
+    "url": "https://www.news18.com",
+    "groups": [
+      "india"
+    ],
+    "country": "India",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "News18 India — newspaper resource for readers interested in India. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-india-tv",
+    "title": "India TV",
+    "title_bn": null,
+    "url": "https://www.indiatvnews.com",
+    "groups": [
+      "india"
+    ],
+    "country": "India",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "TV",
+    "summary": "India TV — tv resource for readers interested in India. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-zee-news",
+    "title": "Zee News",
+    "title_bn": null,
+    "url": "https://zeenews.india.com",
+    "groups": [
+      "india"
+    ],
+    "country": "India",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "TV",
+    "summary": "Zee News — tv resource for readers interested in India. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-dd-news",
+    "title": "DD News",
+    "title_bn": null,
+    "url": "https://ddnews.gov.in",
+    "groups": [
+      "india"
+    ],
+    "country": "India",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "TV",
+    "summary": "DD News — tv resource for readers interested in India. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-guardian",
+    "title": "The Guardian",
+    "title_bn": null,
+    "url": "https://www.theguardian.com",
+    "groups": [
+      "uk"
+    ],
+    "country": "United Kingdom",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "The Guardian — newspaper resource for readers interested in United Kingdom. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-times",
+    "title": "The Times",
+    "title_bn": null,
+    "url": "https://www.thetimes.com",
+    "groups": [
+      "uk"
+    ],
+    "country": "United Kingdom",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "The Times — newspaper resource for readers interested in United Kingdom. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-telegraph",
+    "title": "The Telegraph",
+    "title_bn": null,
+    "url": "https://www.telegraph.co.uk",
+    "groups": [
+      "uk"
+    ],
+    "country": "United Kingdom",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "The Telegraph — newspaper resource for readers interested in United Kingdom. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-independent",
+    "title": "The Independent",
+    "title_bn": null,
+    "url": "https://www.independent.co.uk",
+    "groups": [
+      "uk"
+    ],
+    "country": "United Kingdom",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "The Independent — newspaper resource for readers interested in United Kingdom. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-sky-news",
+    "title": "Sky News",
+    "title_bn": null,
+    "url": "https://news.sky.com",
+    "groups": [
+      "uk"
+    ],
+    "country": "United Kingdom",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "TV",
+    "summary": "Sky News — tv resource for readers interested in United Kingdom. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-itv-news",
+    "title": "ITV News",
+    "title_bn": null,
+    "url": "https://www.itv.com/news",
+    "groups": [
+      "uk"
+    ],
+    "country": "United Kingdom",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "TV",
+    "summary": "ITV News — tv resource for readers interested in United Kingdom. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-financial-times",
+    "title": "Financial Times",
+    "title_bn": null,
+    "url": "https://www.ft.com",
+    "groups": [
+      "uk"
+    ],
+    "country": "United Kingdom",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Financial Times — newspaper resource for readers interested in United Kingdom. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-daily-mail",
+    "title": "Daily Mail",
+    "title_bn": null,
+    "url": "https://www.dailymail.co.uk",
+    "groups": [
+      "uk"
+    ],
+    "country": "United Kingdom",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Daily Mail — newspaper resource for readers interested in United Kingdom. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-daily-mirror",
+    "title": "Daily Mirror",
+    "title_bn": null,
+    "url": "https://www.mirror.co.uk",
+    "groups": [
+      "uk"
+    ],
+    "country": "United Kingdom",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Daily Mirror — newspaper resource for readers interested in United Kingdom. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-sun",
+    "title": "The Sun",
+    "title_bn": null,
+    "url": "https://www.thesun.co.uk",
+    "groups": [
+      "uk"
+    ],
+    "country": "United Kingdom",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "The Sun — newspaper resource for readers interested in United Kingdom. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-daily-express",
+    "title": "Daily Express",
+    "title_bn": null,
+    "url": "https://www.express.co.uk",
+    "groups": [
+      "uk"
+    ],
+    "country": "United Kingdom",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Daily Express — newspaper resource for readers interested in United Kingdom. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-metro",
+    "title": "Metro",
+    "title_bn": null,
+    "url": "https://metro.co.uk",
+    "groups": [
+      "uk"
+    ],
+    "country": "United Kingdom",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Metro — newspaper resource for readers interested in United Kingdom. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-i-paper",
+    "title": "The i Paper",
+    "title_bn": null,
+    "url": "https://inews.co.uk",
+    "groups": [
+      "uk"
+    ],
+    "country": "United Kingdom",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "The i Paper — newspaper resource for readers interested in United Kingdom. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-standard",
+    "title": "The Standard",
+    "title_bn": null,
+    "url": "https://www.standard.co.uk",
+    "groups": [
+      "uk"
+    ],
+    "country": "United Kingdom",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "The Standard — newspaper resource for readers interested in United Kingdom. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-scotsman",
+    "title": "The Scotsman",
+    "title_bn": null,
+    "url": "https://www.scotsman.com",
+    "groups": [
+      "uk"
+    ],
+    "country": "United Kingdom",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "The Scotsman — newspaper resource for readers interested in United Kingdom. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-herald-scotland",
+    "title": "The Herald Scotland",
+    "title_bn": null,
+    "url": "https://www.heraldscotland.com",
+    "groups": [
+      "uk"
+    ],
+    "country": "United Kingdom",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "The Herald Scotland — newspaper resource for readers interested in United Kingdom. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-walesonline",
+    "title": "WalesOnline",
+    "title_bn": null,
+    "url": "https://www.walesonline.co.uk",
+    "groups": [
+      "uk"
+    ],
+    "country": "United Kingdom",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "WalesOnline — newspaper resource for readers interested in United Kingdom. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-belfast-telegraph",
+    "title": "Belfast Telegraph",
+    "title_bn": null,
+    "url": "https://www.belfasttelegraph.co.uk",
+    "groups": [
+      "uk"
+    ],
+    "country": "United Kingdom",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Belfast Telegraph — newspaper resource for readers interested in United Kingdom. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-channel-4-news",
+    "title": "Channel 4 News",
+    "title_bn": null,
+    "url": "https://www.channel4.com/news",
+    "groups": [
+      "uk"
+    ],
+    "country": "United Kingdom",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "TV",
+    "summary": "Channel 4 News — tv resource for readers interested in United Kingdom. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-radio-tehran-bangla",
+    "title": "Radio Tehran Bangla",
+    "title_bn": null,
+    "url": "https://parstoday.ir/bn",
+    "groups": [
+      "international"
+    ],
+    "country": "International",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Online news",
+    "summary": "Radio Tehran Bangla — online news resource for readers interested in International. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-china-radio-international-bangla",
+    "title": "China Radio International Bangla",
+    "title_bn": null,
+    "url": "https://bengali.cri.cn",
+    "groups": [
+      "international"
+    ],
+    "country": "International",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Online news",
+    "summary": "China Radio International Bangla — online news resource for readers interested in International. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-cnn",
+    "title": "CNN",
+    "title_bn": null,
+    "url": "https://www.cnn.com",
+    "groups": [
+      "world-news"
+    ],
+    "country": "United States",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "TV",
+    "summary": "CNN — tv resource for readers interested in United States. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-new-york-times",
+    "title": "New York Times",
+    "title_bn": null,
+    "url": "https://www.nytimes.com",
+    "groups": [
+      "world-news"
+    ],
+    "country": "United States",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "New York Times — newspaper resource for readers interested in United States. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-washington-post",
+    "title": "Washington Post",
+    "title_bn": null,
+    "url": "https://www.washingtonpost.com",
+    "groups": [
+      "world-news"
+    ],
+    "country": "United States",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Washington Post — newspaper resource for readers interested in United States. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-npr",
+    "title": "NPR",
+    "title_bn": null,
+    "url": "https://www.npr.org",
+    "groups": [
+      "world-news"
+    ],
+    "country": "United States",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "NPR — newspaper resource for readers interested in United States. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-pbs-newshour",
+    "title": "PBS NewsHour",
+    "title_bn": null,
+    "url": "https://www.pbs.org/newshour",
+    "groups": [
+      "world-news"
+    ],
+    "country": "United States",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "PBS NewsHour — newspaper resource for readers interested in United States. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-nbc-news",
+    "title": "NBC News",
+    "title_bn": null,
+    "url": "https://www.nbcnews.com",
+    "groups": [
+      "world-news"
+    ],
+    "country": "United States",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "TV",
+    "summary": "NBC News — tv resource for readers interested in United States. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-cbs-news",
+    "title": "CBS News",
+    "title_bn": null,
+    "url": "https://www.cbsnews.com",
+    "groups": [
+      "world-news"
+    ],
+    "country": "United States",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "TV",
+    "summary": "CBS News — tv resource for readers interested in United States. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-abc-news-us",
+    "title": "ABC News US",
+    "title_bn": null,
+    "url": "https://abcnews.go.com",
+    "groups": [
+      "world-news"
+    ],
+    "country": "United States",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "TV",
+    "summary": "ABC News US — tv resource for readers interested in United States. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-usa-today",
+    "title": "USA Today",
+    "title_bn": null,
+    "url": "https://www.usatoday.com",
+    "groups": [
+      "world-news"
+    ],
+    "country": "United States",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "USA Today — newspaper resource for readers interested in United States. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-los-angeles-times",
+    "title": "Los Angeles Times",
+    "title_bn": null,
+    "url": "https://www.latimes.com",
+    "groups": [
+      "world-news"
+    ],
+    "country": "United States",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Los Angeles Times — newspaper resource for readers interested in United States. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-arab-news",
+    "title": "Arab News",
+    "title_bn": null,
+    "url": "https://www.arabnews.com",
+    "groups": [
+      "world-news"
+    ],
+    "country": "Saudi Arabia",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Arab News — newspaper resource for readers interested in Saudi Arabia. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-gulf-news",
+    "title": "Gulf News",
+    "title_bn": null,
+    "url": "https://gulfnews.com",
+    "groups": [
+      "world-news"
+    ],
+    "country": "United Arab Emirates",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Gulf News — newspaper resource for readers interested in United Arab Emirates. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-khaleej-times",
+    "title": "Khaleej Times",
+    "title_bn": null,
+    "url": "https://www.khaleejtimes.com",
+    "groups": [
+      "world-news"
+    ],
+    "country": "United Arab Emirates",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Khaleej Times — newspaper resource for readers interested in United Arab Emirates. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-national",
+    "title": "The National",
+    "title_bn": null,
+    "url": "https://www.thenationalnews.com",
+    "groups": [
+      "world-news"
+    ],
+    "country": "United Arab Emirates",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "The National — newspaper resource for readers interested in United Arab Emirates. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-saudi-gazette",
+    "title": "Saudi Gazette",
+    "title_bn": null,
+    "url": "https://saudigazette.com.sa",
+    "groups": [
+      "world-news"
+    ],
+    "country": "Saudi Arabia",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Saudi Gazette — newspaper resource for readers interested in Saudi Arabia. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-le-monde-english",
+    "title": "Le Monde English",
+    "title_bn": null,
+    "url": "https://www.lemonde.fr/en",
+    "groups": [
+      "world-news"
+    ],
+    "country": "France",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Le Monde English — newspaper resource for readers interested in France. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-deutsche-welle-english",
+    "title": "Deutsche Welle English",
+    "title_bn": null,
+    "url": "https://www.dw.com/en",
+    "groups": [
+      "world-news"
+    ],
+    "country": "Germany",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Deutsche Welle English — newspaper resource for readers interested in Germany. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-euronews",
+    "title": "Euronews",
+    "title_bn": null,
+    "url": "https://www.euronews.com",
+    "groups": [
+      "world-news"
+    ],
+    "country": "France",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "TV",
+    "summary": "Euronews — tv resource for readers interested in France. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-politico-europe",
+    "title": "Politico Europe",
+    "title_bn": null,
+    "url": "https://www.politico.eu",
+    "groups": [
+      "world-news"
+    ],
+    "country": "Belgium",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Politico Europe — newspaper resource for readers interested in Belgium. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-cbc-news",
+    "title": "CBC News",
+    "title_bn": null,
+    "url": "https://www.cbc.ca/news",
+    "groups": [
+      "world-news"
+    ],
+    "country": "Canada",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "CBC News — newspaper resource for readers interested in Canada. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-ctv-news",
+    "title": "CTV News",
+    "title_bn": null,
+    "url": "https://www.ctvnews.ca",
+    "groups": [
+      "world-news"
+    ],
+    "country": "Canada",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "CTV News — newspaper resource for readers interested in Canada. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-globe-and-mail",
+    "title": "The Globe and Mail",
+    "title_bn": null,
+    "url": "https://www.theglobeandmail.com",
+    "groups": [
+      "world-news"
+    ],
+    "country": "Canada",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "The Globe and Mail — newspaper resource for readers interested in Canada. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-abc-australia",
+    "title": "ABC Australia",
+    "title_bn": null,
+    "url": "https://www.abc.net.au/news",
+    "groups": [
+      "world-news"
+    ],
+    "country": "Australia",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "ABC Australia — newspaper resource for readers interested in Australia. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-sbs-news",
+    "title": "SBS News",
+    "title_bn": null,
+    "url": "https://www.sbs.com.au/news",
+    "groups": [
+      "world-news"
+    ],
+    "country": "Australia",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "SBS News — newspaper resource for readers interested in Australia. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-sydney-morning-herald",
+    "title": "Sydney Morning Herald",
+    "title_bn": null,
+    "url": "https://www.smh.com.au",
+    "groups": [
+      "world-news"
+    ],
+    "country": "Australia",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Sydney Morning Herald — newspaper resource for readers interested in Australia. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-new-zealand-herald",
+    "title": "New Zealand Herald",
+    "title_bn": null,
+    "url": "https://www.nzherald.co.nz",
+    "groups": [
+      "world-news"
+    ],
+    "country": "New Zealand",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "New Zealand Herald — newspaper resource for readers interested in New Zealand. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-straits-times",
+    "title": "The Straits Times",
+    "title_bn": null,
+    "url": "https://www.straitstimes.com",
+    "groups": [
+      "world-news"
+    ],
+    "country": "Singapore",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "The Straits Times — newspaper resource for readers interested in Singapore. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-channel-news-asia",
+    "title": "Channel News Asia",
+    "title_bn": null,
+    "url": "https://www.channelnewsasia.com",
+    "groups": [
+      "world-news"
+    ],
+    "country": "Singapore",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Channel News Asia — newspaper resource for readers interested in Singapore. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-south-china-morning-post",
+    "title": "South China Morning Post",
+    "title_bn": null,
+    "url": "https://www.scmp.com",
+    "groups": [
+      "world-news"
+    ],
+    "country": "Hong Kong",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "South China Morning Post — newspaper resource for readers interested in Hong Kong. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-nhk-world",
+    "title": "NHK World",
+    "title_bn": null,
+    "url": "https://www3.nhk.or.jp/nhkworld/en/news",
+    "groups": [
+      "world-news"
+    ],
+    "country": "Japan",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "TV",
+    "summary": "NHK World — tv resource for readers interested in Japan. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-japan-times",
+    "title": "The Japan Times",
+    "title_bn": null,
+    "url": "https://www.japantimes.co.jp",
+    "groups": [
+      "world-news"
+    ],
+    "country": "Japan",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "The Japan Times — newspaper resource for readers interested in Japan. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-korea-herald",
+    "title": "The Korea Herald",
+    "title_bn": null,
+    "url": "https://www.koreaherald.com",
+    "groups": [
+      "world-news"
+    ],
+    "country": "South Korea",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "The Korea Herald — newspaper resource for readers interested in South Korea. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-dawn",
+    "title": "Dawn",
+    "title_bn": null,
+    "url": "https://www.dawn.com",
+    "groups": [
+      "world-news"
+    ],
+    "country": "Pakistan",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Dawn — newspaper resource for readers interested in Pakistan. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-kathmandu-post",
+    "title": "The Kathmandu Post",
+    "title_bn": null,
+    "url": "https://kathmandupost.com",
+    "groups": [
+      "world-news"
+    ],
+    "country": "Nepal",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "The Kathmandu Post — newspaper resource for readers interested in Nepal. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-daily-mirror-sri-lanka",
+    "title": "Daily Mirror Sri Lanka",
+    "title_bn": null,
+    "url": "https://www.dailymirror.lk",
+    "groups": [
+      "world-news"
+    ],
+    "country": "Sri Lanka",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Daily Mirror Sri Lanka — newspaper resource for readers interested in Sri Lanka. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-malaysiakini",
+    "title": "Malaysiakini",
+    "title_bn": null,
+    "url": "https://www.malaysiakini.com",
+    "groups": [
+      "world-news"
+    ],
+    "country": "Malaysia",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Malaysiakini — newspaper resource for readers interested in Malaysia. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-star-malaysia",
+    "title": "The Star Malaysia",
+    "title_bn": null,
+    "url": "https://www.thestar.com.my",
+    "groups": [
+      "world-news"
+    ],
+    "country": "Malaysia",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "The Star Malaysia — newspaper resource for readers interested in Malaysia. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-jakarta-post",
+    "title": "The Jakarta Post",
+    "title_bn": null,
+    "url": "https://www.thejakartapost.com",
+    "groups": [
+      "world-news"
+    ],
+    "country": "Indonesia",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "The Jakarta Post — newspaper resource for readers interested in Indonesia. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-bangkok-post",
+    "title": "Bangkok Post",
+    "title_bn": null,
+    "url": "https://www.bangkokpost.com",
+    "groups": [
+      "world-news"
+    ],
+    "country": "Thailand",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Bangkok Post — newspaper resource for readers interested in Thailand. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-rappler",
+    "title": "Rappler",
+    "title_bn": null,
+    "url": "https://www.rappler.com",
+    "groups": [
+      "world-news"
+    ],
+    "country": "Philippines",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Rappler — newspaper resource for readers interested in Philippines. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-al-arabiya-english",
+    "title": "Al Arabiya English",
+    "title_bn": null,
+    "url": "https://english.alarabiya.net",
+    "groups": [
+      "world-news"
+    ],
+    "country": "Saudi Arabia",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Al Arabiya English — newspaper resource for readers interested in Saudi Arabia. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-irish-times",
+    "title": "The Irish Times",
+    "title_bn": null,
+    "url": "https://www.irishtimes.com",
+    "groups": [
+      "world-news"
+    ],
+    "country": "Ireland",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "The Irish Times — newspaper resource for readers interested in Ireland. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-swissinfo",
+    "title": "Swissinfo",
+    "title_bn": null,
+    "url": "https://www.swissinfo.ch/eng",
+    "groups": [
+      "world-news"
+    ],
+    "country": "Switzerland",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Swissinfo — newspaper resource for readers interested in Switzerland. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-the-local",
+    "title": "The Local",
+    "title_bn": null,
+    "url": "https://www.thelocal.com",
+    "groups": [
+      "world-news"
+    ],
+    "country": "Europe",
+    "language": "en",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "The Local — newspaper resource for readers interested in Europe. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-bangla-post",
+    "title": "Bangla Post",
+    "title_bn": null,
+    "url": "https://banglapost.co.uk",
+    "groups": [
+      "probashi"
+    ],
+    "country": "United Kingdom",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Bangla Post — newspaper resource for readers interested in United Kingdom. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-weekly-desh",
+    "title": "Weekly Desh",
+    "title_bn": null,
+    "url": "https://weeklydesh.co.uk",
+    "groups": [
+      "probashi"
+    ],
+    "country": "United Kingdom",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Weekly Desh — newspaper resource for readers interested in United Kingdom. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-london-bangla",
+    "title": "London Bangla",
+    "title_bn": null,
+    "url": "https://londonbangla.com",
+    "groups": [
+      "probashi"
+    ],
+    "country": "United Kingdom",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "London Bangla — newspaper resource for readers interested in United Kingdom. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-bangla-patrika",
+    "title": "Bangla Patrika",
+    "title_bn": null,
+    "url": "https://banglapatrikausa.com",
+    "groups": [
+      "probashi"
+    ],
+    "country": "United States",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Bangla Patrika — newspaper resource for readers interested in United States. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-probashi-news",
+    "title": "Probashi News",
+    "title_bn": null,
+    "url": "https://probashinews.com",
+    "groups": [
+      "probashi"
+    ],
+    "country": "United States",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Probashi News — newspaper resource for readers interested in United States. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-bangladesh-pratidin-usa",
+    "title": "Bangladesh Pratidin USA",
+    "title_bn": null,
+    "url": "https://www.bd-pratidin.com/us",
+    "groups": [
+      "probashi"
+    ],
+    "country": "United States",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Bangladesh Pratidin USA — newspaper resource for readers interested in United States. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-bangla-kagoj",
+    "title": "Bangla Kagoj",
+    "title_bn": null,
+    "url": "https://banglakagoj.com",
+    "groups": [
+      "probashi"
+    ],
+    "country": "Canada",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Bangla Kagoj — newspaper resource for readers interested in Canada. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-bangla-mail",
+    "title": "Bangla Mail",
+    "title_bn": null,
+    "url": "https://thebanglamail.com",
+    "groups": [
+      "probashi"
+    ],
+    "country": "Canada",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Newspaper",
+    "summary": "Bangla Mail — newspaper resource for readers interested in Canada. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-boishakhi-tv",
+    "title": "Boishakhi TV",
+    "title_bn": null,
+    "url": "https://boishakhionline.com",
+    "groups": [
+      "tv-radio"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "TV",
+    "summary": "Boishakhi TV — tv resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-maasranga-tv",
+    "title": "Maasranga TV",
+    "title_bn": null,
+    "url": "https://maasranga.tv",
+    "groups": [
+      "tv-radio"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "TV",
+    "summary": "Maasranga TV — tv resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-gazi-tv",
+    "title": "Gazi TV",
+    "title_bn": null,
+    "url": "https://gazitv.com",
+    "groups": [
+      "tv-radio"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "TV",
+    "summary": "Gazi TV — tv resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-news24",
+    "title": "News24",
+    "title_bn": null,
+    "url": "https://www.news24bd.tv",
+    "groups": [
+      "tv-radio"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "TV",
+    "summary": "News24 — tv resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-ekushey-tv",
+    "title": "Ekushey TV",
+    "title_bn": null,
+    "url": "https://www.ekushey-tv.com",
+    "groups": [
+      "tv-radio"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "TV",
+    "summary": "Ekushey TV — tv resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-my-tv",
+    "title": "My TV",
+    "title_bn": null,
+    "url": "https://mytvbd.tv",
+    "groups": [
+      "tv-radio"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "TV",
+    "summary": "My TV — tv resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-atn-news",
+    "title": "ATN News",
+    "title_bn": null,
+    "url": "https://www.atnnewstv.com",
+    "groups": [
+      "tv-radio"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "TV",
+    "summary": "ATN News — tv resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-satv",
+    "title": "SATV",
+    "title_bn": null,
+    "url": "https://www.satv.tv",
+    "groups": [
+      "tv-radio"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "TV",
+    "summary": "SATV — tv resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-mohona-tv",
+    "title": "Mohona TV",
+    "title_bn": null,
+    "url": "https://mohonatv.com",
+    "groups": [
+      "tv-radio"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "TV",
+    "summary": "Mohona TV — tv resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-deepto-tv",
+    "title": "Deepto TV",
+    "title_bn": null,
+    "url": "https://www.deepto.tv",
+    "groups": [
+      "tv-radio"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "TV",
+    "summary": "Deepto TV — tv resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-t-sports",
+    "title": "T Sports",
+    "title_bn": null,
+    "url": "https://www.tsports.com",
+    "groups": [
+      "tv-radio"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "TV",
+    "summary": "T Sports — tv resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-radio-today",
+    "title": "Radio Today",
+    "title_bn": null,
+    "url": "https://radiotodaybd.fm",
+    "groups": [
+      "tv-radio"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Radio",
+    "summary": "Radio Today — radio resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-abc-radio",
+    "title": "ABC Radio",
+    "title_bn": null,
+    "url": "https://www.abcradiobd.fm",
+    "groups": [
+      "tv-radio"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Radio",
+    "summary": "ABC Radio — radio resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-jago-fm",
+    "title": "Jago FM",
+    "title_bn": null,
+    "url": "https://jagofm.com",
+    "groups": [
+      "tv-radio"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Radio",
+    "summary": "Jago FM — radio resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-radio-bhumi",
+    "title": "Radio Bhumi",
+    "title_bn": null,
+    "url": "https://radiobhumi.fm",
+    "groups": [
+      "tv-radio"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Radio",
+    "summary": "Radio Bhumi — radio resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  },
+  {
+    "slug": "resource-dhaka-fm",
+    "title": "Dhaka FM",
+    "title_bn": null,
+    "url": "https://www.dhakafm904.com",
+    "groups": [
+      "tv-radio"
+    ],
+    "country": "Bangladesh",
+    "language": "bn",
+    "city": null,
+    "region": null,
+    "kind": "Radio",
+    "summary": "Dhaka FM — radio resource for readers interested in Bangladesh. Visit the publisher's own website for current information."
+  }
+]

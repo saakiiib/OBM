@@ -1,0 +1,12 @@
+/* Scoped V15 changes: preserve the remainder of the V14 layout. */
+.obm15-editorial{align-items:start!important;align-content:start!important;min-height:0!important;}
+.obm15-editorial>section{align-self:start!important;min-height:0!important;height:auto!important;margin-bottom:0!important;}
+.obm15-editorial .obm46-news-grid{align-content:start!important;align-items:start!important;min-height:0!important;height:auto!important;grid-auto-rows:auto!important;}
+.obm15-editorial .obm46-tabs{display:flex;flex-wrap:wrap;gap:8px;}
+.obm15-editorial .obm7-media-links{display:flex;flex-wrap:wrap;gap:10px 16px;margin-top:16px;}
+.obm15-media .obm46-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0;}
+.obm15-media .obm45-papers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px;}
+.obm15-media .obm45-resource{height:auto;min-height:90px;overflow-wrap:anywhere;}
+.obm15-media .media-intro{max-width:900px;line-height:1.65;}
+
+@media(min-width:951px){.obm15-editorial .obm45-side{max-height:320px;overflow-y:auto;scrollbar-width:thin;}}

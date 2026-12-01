@@ -8,6 +8,7 @@ class NavigationController {
  public static function destinations(): array {
   $d=['/'=>'Home','/categories'=>'All categories','/submit'=>'Submit listing','/bangla.html'=>'বাংলা','/privacy.html'=>'Privacy','/emergency.html'=>'Emergency','/scholarship-sources'=>'Scholarship providers'];
   foreach(config('obm.types') as $k=>$v)$d['/opportunities/'.$k]=$v;
+  $d['/media']='Global media directory';foreach(\App\Services\MediaDirectory::groups() as $group)$d['/media/'.$group->slug]='Media: '.$group->name;
   foreach(Category::orderBy('sort_order')->get() as $c)$d['/categories/'.$c->slug]='Category: '.$c->name.($c->enabled?'':' (disabled)');
   return $d;
  }

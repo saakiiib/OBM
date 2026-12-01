@@ -114,6 +114,8 @@ class SeoController
                     $add('/probashi/' . $slug);
                 }
             }
+            if (\App\Services\MediaDirectory::eligible()) { $add('/media'); }
+            foreach (\App\Services\MediaDirectory::groups() as $group) { if (\App\Services\MediaDirectory::eligible($group)) { $add('/media/'.$group->slug); } }
         } elseif ($section === 'categories') {
             foreach (Category::where('enabled', true)->get() as $c) {
                 if ((clone $active)->where('type', 'directory')->where('category', $c->name)->exists()) {

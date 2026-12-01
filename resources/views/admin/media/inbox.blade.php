@@ -1,0 +1,6 @@
+@extends('admin.layout')
+@section('body')
+<h1>Newspaper submissions</h1><p>Suggestions are never published automatically. Review the website, select categories and location, and publish only when verified.</p><p><a href="/admin/media">← Media manager</a></p>
+@forelse($submissions as $s)<article class="panel"><h2>{{ $s->listing }}</h2><p>{{ $s->reference }} · {{ $s->status }} · {{ $s->region }}</p><p style="overflow-wrap:anywhere">{{ $s->website }}</p><p style="white-space:pre-wrap">{{ $s->message }}</p><p>Submitted by {{ $s->name }} · {{ $s->email }}</p>@if($s->status==='pending'&&!$s->media_entry_id)<p><a class="button" href="/admin/media/submissions/{{ $s->id }}">Review &amp; create listing</a></p><form method="post" action="/admin/media/submissions/{{ $s->id }}/reject">@csrf<button class="secondary">Reject suggestion</button></form><form method="post" action="/admin/media/submissions/{{ $s->id }}/link">@csrf<label>Already exists? Enter matching media entry ID<input type="number" name="entry_id" min="1" required></label><button class="secondary">Link to existing listing</button></form>@elseif($s->media_entry_id)<p><a href="/admin/media/{{ $s->media_entry_id }}">Open linked media listing</a></p>@endif</article>@empty<p>No newspaper submissions yet.</p>@endforelse
+{{ $submissions->links('admin.pagination') }}
+@endsection

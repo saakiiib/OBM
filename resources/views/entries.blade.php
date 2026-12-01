@@ -3,6 +3,7 @@
 @section('description',$category?->description??'Explore '.strtolower(config('obm.types')[$type]).' for Bengali communities worldwide. Confirm details with the original provider.')
 @section('body')
 <p class="small"><a href="/">Home</a> / <a href="/categories">Categories</a></p><h1>{{ $category?->name??config('obm.types')[$type] }}</h1>
+@if($category?->slug==='news-media')<p><a href="/media">Browse the global media directory →</a> · <a href="/submit?type=newspaper">Suggest a newspaper</a></p>@endif
 @if($category?->name_bn)
 <p lang="bn">{{ $category->name_bn }}</p>
 @endif

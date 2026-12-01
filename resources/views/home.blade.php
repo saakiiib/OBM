@@ -2,6 +2,7 @@
 @section('title','Online Bangla Media | Bangla News, Jobs, Scholarships & Bangladesh Directory')
 @section('description','Discover Bangla newspapers, universities, government services, job and scholarship resources and Bengali communities worldwide.')
 @section('mainClass','obm-home-main')
+@push('head')<link rel="stylesheet" href="/media-v15.css?v=15">@endpush
 @section('body')
 @php($website=\App\Services\Website::settings())
 <div class="obm45-home">
@@ -30,18 +31,18 @@
 @endforeach
 </div></section>
 <section class="obm45-section obm46-intro"><div class="obm45-heading"><h2>Trusted resources for Bengali communities at home and abroad</h2></div><p>Find Bangla newspapers, television, universities, hospitals, public services, jobs, scholarships and community resources across Bangladesh, India and the world. Visit the original providers directly for current information.</p></section>
-<div class="obm45-editorial" id="media-sources">
+<div class="obm45-editorial obm15-editorial" id="media-sources">
 @if($availableCategories->has('news-media'))
-<section class="obm45-section"><div class="obm45-heading"><h2>Bangladesh &amp; international news sources</h2><a href="/categories/news-media">View all →</a></div>
+<section class="obm45-section"><div class="obm45-heading"><h2>Bangladesh &amp; international news sources</h2><a href="/media">View all →</a></div>
 <nav class="obm46-tabs" id="obm-media-tabs" aria-label="Media groups">
 @foreach($mediaTabs as $key=>$label)
-<a href="/?media={{ $key }}#media-sources" data-media="{{ $key }}" aria-controls="obm-media-results" @if($selectedMedia===$key) aria-current="true" @endif>{{ $label }}</a>
+<a href="/?media={{ $key }}#media-sources" data-media="{{ $key }}" data-directory="{{ $key==='all'?'/media':'/media/'.$key }}" aria-controls="obm-media-results" @if($selectedMedia===$key) aria-current="true" @endif>{{ $label }}</a>
 @endforeach
 </nav><div class="obm45-papers obm46-news-grid" id="obm-media-results" aria-live="polite">
 @forelse($papers as $e)
 @include('home-resource',['e'=>$e,'style'=>'paper'])
 @empty
-<p class="obm45-sub">No publishers in this group yet. <a href="/submit">Suggest a media source →</a></p>
+<p class="obm45-sub">No publishers in this group yet. <a href="/submit?type=newspaper">Suggest a newspaper →</a></p>
 @endforelse
 </div>
 @foreach($mediaGroups as $key=>$items)
@@ -49,12 +50,15 @@
 @forelse($items as $e)
 @include('home-resource',['e'=>$e,'style'=>'paper'])
 @empty
-<p class="obm45-sub">No publishers in this group yet. <a href="/submit">Suggest a media source →</a></p>
+<p class="obm45-sub">No publishers in this group yet. <a href="/submit?type=newspaper">Suggest a newspaper →</a></p>
 @endforelse
 </template>
 @endforeach
-<script defer src="/media-tabs-v71.js"></script>
-<div class="obm7-media-links"><a href="/categories/news-media">All national media →</a>
+<script defer src="/media-tabs-v15.js"></script>
+<div class="obm7-media-links"><a id="obm-media-view-all" href="{{ $selectedMedia==='all'?'/media':'/media/'.$selectedMedia }}">View full selected group →</a> <a href="/submit?type=newspaper">＋ Suggest a newspaper</a> <a href="/categories/news-media">National media directory →</a>
+@foreach($mediaTabs as $key=>$label)
+<a href="{{ $key==='all'?'/media':'/media/'.$key }}">{{ $label }} →</a>
+@endforeach
 @foreach(['regional-news','indian-bengali-media','probashi-media','english-news','international-news'] as $slug)
 @if($availableCategories->has($slug))
 <a href="/categories/{{ $slug }}">{{ $availableCategories->get($slug)->name }} →</a>
