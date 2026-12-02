@@ -1,9 +1,9 @@
 @extends('layout')
 @section('title', $entry->title . ' | Online Bangla Media')
 @section('description', \Illuminate\Support\Str::limit((string) $entry->summary, 150))
-@section('robots', \App\Services\Seo::entryRobots($entry))
+@section('robots', ($entry->type === 'news' || !trim((string)$entry->summary) || ($entry->type === 'directory' && !$entry->verified_at)) ? 'noindex,follow' : 'index,follow')
 @push('structured')
-<script type="application/ld+json">{!! \App\Services\Seo::json(\App\Services\Seo::breadcrumbSchema($entry)) !!}</script>
+<script type="application/ld+json">{!! json_encode(['@context'=>'https://schema.org','@type'=>'BreadcrumbList','itemListElement'=>[['@type'=>'ListItem','position'=>1,'name'=>'Home','item'=>\App\Services\Seo::url('/')],['@type'=>'ListItem','position'=>2,'name'=>config('obm.types')[$entry->type],'item'=>\App\Services\Seo::url('/opportunities/'.$entry->type)],['@type'=>'ListItem','position'=>3,'name'=>$entry->title,'item'=>\App\Services\Seo::url('/entry/'.$entry->slug)]]],JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT|JSON_UNESCAPED_SLASHES) !!}</script>
 @endpush
 @section('body')
 <p class="small"><a href="/opportunities/{{ $entry->type }}">{{ config('obm.types')[$entry->type] }}</a> / {{ $entry->title }}</p>
@@ -13,10 +13,6 @@
 <h2 lang="bn">{{ $entry->title_bn }}</h2>
 @endif
 <p>{{ $entry->country }} {{ $entry->city }} · {{ $entry->category }}</p>
-@if($entry->type==='directory')
-@php($mediaGroups=$entry->mediaGroups()->where('media_groups.enabled',true)->orderBy('media_groups.sort_order')->get())
-@if($mediaGroups->isNotEmpty())<p class="small">Media: @foreach($mediaGroups as $group)<a href="/media/{{ $group->slug }}">{{ $group->name }}</a>@unless($loop->last) · @endunless @endforeach</p>@endif
-@endif
 @if($entry->source_id)<p class="small">Source: {{ \App\Models\Source::find($entry->source_id)?->name??'External provider' }} · Confirm current availability and eligibility with the original provider.</p>@endif
 <p style="white-space:pre-wrap">{{ $entry->summary }}</p>
 @if($entry->deadline)
@@ -39,7 +35,7 @@
 @endif
 @endforeach
 @endif
-<p class="small">Editorial review: {{ $entry->verified_at?->format('d M Y') ?? 'Pending' }}. Link availability: {{ $entry->link_status ?? 'Not checked' }}.</p>
+<p class="small">Editorial review: {{ $entry->verified_at ?? 'Pending' }}. Link availability: {{ $entry->link_status ?? 'Not checked' }}.</p>
 @endif
 <p>Confirm eligibility, dates and information directly with the provider. OBM is not the organiser or employer.</p>
 @if(filter_var($entry->url, FILTER_VALIDATE_URL) && in_array(parse_url($entry->url, PHP_URL_SCHEME), ['http','https'], true))

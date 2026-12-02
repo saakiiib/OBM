@@ -1,7 +1,7 @@
 @extends('layout')
 @section('title','Latest Bangla news headlines | Online Bangla Media')
 @section('description','Browse approved headlines with original publisher links and publication dates.')
-@section('robots',$items->isEmpty()||\App\Services\Seo::filteredQuery()?'noindex,follow':'index,follow')
+@section('robots',$items->isEmpty()||count(array_diff(array_keys(request()->query()),['page']))?'noindex,follow':'index,follow')
 @section('body')
 <section class="portal-hero"><h1>Latest news headlines</h1><p>Read the original publishers. Headlines appear after editorial review.</p></section>
 <form class="filters" method="get"><select name="source" aria-label="Publisher"><option value="">All publishers</option>

@@ -13,6 +13,8 @@
     results.replaceChildren(template.content.cloneNode(true));
     tabs.querySelectorAll('a[data-media]').forEach(tab => tab.removeAttribute('aria-current'));
     link.setAttribute('aria-current', 'true');
+    const full = document.getElementById('obm-media-full');
+    if (full && link.dataset.fullUrl) full.setAttribute('href', link.dataset.fullUrl);
     if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && results.animate) {
       results.animate([{opacity: 0.5}, {opacity: 1}], {duration: 150, easing: 'ease-out'});
     }

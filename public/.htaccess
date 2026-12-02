@@ -1,15 +1,6 @@
 Options -Indexes
 <IfModule mod_rewrite.c>
 RewriteEngine On
-
-# If an old link still contains /public/, remove that prefix and use the canonical host.
-RewriteCond %{THE_REQUEST} \s/+public(?:/|\s|\?) [NC]
-RewriteRule ^public/?(.*)$ https://onlinebanglamedia.com/$1 [L,R=301,QSA]
-
-# Canonical host: www -> apex (preserves path and query string).
-# HTTPS itself is terminated and redirected by the Hostinger CDN.
-RewriteCond %{HTTP_HOST} ^www\.onlinebanglamedia\.com(?::\d+)?$ [NC]
-RewriteRule ^ https://onlinebanglamedia.com%{REQUEST_URI} [L,R=301]
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteRule ^ index.php [L]
