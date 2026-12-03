@@ -1,0 +1,24 @@
+V15.1 changes relative to OBM-master (5).zip
+ADD V15.1-HANDOVER.md
+MODIFY app/Http/Controllers/AdminController.php
+MODIFY app/Http/Controllers/ContentReviewController.php
+MODIFY app/Http/Controllers/MediaController.php
+MODIFY app/Http/Controllers/PortalController.php
+MODIFY app/Http/Middleware/AdminOnly.php
+MODIFY app/Models/Entry.php
+ADD app/Services/DirectoryRepair151.php
+ADD app/Services/ReviewPolicy151.php
+MODIFY public/portal-v45.css
+MODIFY resources/views/admin/content.blade.php
+MODIFY resources/views/admin/layout.blade.php
+MODIFY resources/views/admin/media/index.blade.php
+MODIFY resources/views/edit.blade.php
+MODIFY resources/views/entryform.blade.php
+MODIFY resources/views/home.blade.php
+MODIFY resources/views/layout.blade.php
+MODIFY resources/views/media-directory-v15.blade.php
+MODIFY resources/views/submit.blade.php
+MODIFY routes/console.php
+MODIFY routes/web.php
+ADD tests/v151-staging.php
+OMIT generated bootstrap/cache/*.php from full source package (clear deployed cache using Artisan).

@@ -57,6 +57,7 @@ Route::middleware(['auth',\App\Http\Middleware\AdminOnly::class])->prefix('admin
  Route::get('/media/groups',[$m,'groups']);Route::post('/media/groups/{group?}',[$m,'saveGroup'])->whereNumber('group');
  Route::get('/media/submissions',[$m,'inbox']);Route::get('/media/submissions/{submission}',[$m,'submission'])->whereNumber('submission');
  Route::post('/media/submissions/{submission}/reject',[$m,'reject'])->whereNumber('submission');Route::post('/media/submissions/{submission}/link',[$m,'linkExisting'])->whereNumber('submission');
+ Route::post('/media/install-catalogue',[$m,'installCatalogue'])->middleware('throttle:3,1');Route::get('/media/xml-template',[$m,'xmlTemplate']);
  Route::post('/media/attach',[$m,'attach']);Route::post('/media/csv',[$m,'csv']);Route::get('/media/template',[$m,'template']);Route::get('/media/export',[$m,'export']);Route::post('/media/bulk',[$m,'bulk']);
  Route::get('/media/{entry}',[$m,'edit'])->whereNumber('entry');Route::post('/media/{entry}',[$m,'save'])->whereNumber('entry');Route::post('/media/{entry}/check',[$m,'check'])->whereNumber('entry')->middleware('throttle:6,1');
  Route::get('/users',[$a,'index']);Route::post('/users/{user?}',[$a,'save'])->whereNumber('user');Route::get('/account',[$a,'account']);Route::post('/account/password',[$a,'password']);

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<publishers>
+  <!-- Replace sample fields with actual publisher information. Groups use slugs separated by |. -->
+  <publisher>
+    <title></title><title_bn></title_bn><url></url><groups>probashi|uk</groups><country>United Kingdom</country><district></district><region></region><city></city><language>both</language><kind>Newspaper</kind><summary></summary>
+  </publisher>
+</publishers>

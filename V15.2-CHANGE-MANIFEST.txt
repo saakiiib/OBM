@@ -1,0 +1,15 @@
+Baseline: Online-Bangla-Media-V15.1-Laravel.zip
+Modified or new files:
+V15.2-HANDOVER.md
+app/Http/Controllers/MediaController.php
+app/Services/CataloguePublish152.php
+app/Services/DirectoryRepair151.php
+app/Services/MediaCsv.php
+app/Services/MediaXml152.php
+database/media-import-template.xml
+resources/views/admin/layout.blade.php
+resources/views/admin/media/index.blade.php
+resources/views/media-directory-v15.blade.php
+routes/console.php
+routes/web.php
+tests/v152-staging.php

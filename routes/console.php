@@ -17,3 +17,5 @@ Artisan::command('obm:opportunity-sources',function(){
 });
 
 Artisan::command('obm:repair-directory {--apply}',function(){ $result=app(\App\Services\DirectoryRepair151::class)->run((bool)$this->option('apply'));$this->line(json_encode($result,JSON_PRETTY_PRINT|JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES));$this->info($this->option('apply')?'Committed. New listings remain pending.':'Dry run rolled back. Counts are projected.');});
+
+Artisan::command('obm:install-catalogue {--apply} {--publish-links}',function(){ $result=app(\App\Services\CataloguePublish152::class)->run((bool)$this->option('apply'),(bool)$this->option('publish-links'));$this->line(json_encode($result,JSON_PRETTY_PRINT|JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES));$this->info($this->option('apply')?'Committed. Publication does not imply editorial verification.':'Dry run rolled back. Counts are projected.');});

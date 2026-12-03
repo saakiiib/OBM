@@ -6,7 +6,7 @@
 <div class="obm45-home">
 <nav aria-label="Breadcrumb"><a href="/">Home</a> / Media directory</nav>
 <section class="obm45-section"><div class="obm45-heading"><h1>Bangladesh &amp; international media directory</h1></div>
-<p>Browse original publisher websites. These are directory links, not live headlines.</p>
+<p>Browse original publisher websites. These are directory links, not live headlines. Some listings are awaiting editorial verification; confirm information at the original website.</p>
 <nav class="obm46-tabs" aria-label="Media groups">
 @foreach($defs as $key=>[$label,$slugs])
 <a href="/media-directory?group={{ $key }}" @if($group===$key) aria-current="true" @endif>{{ $label }}</a>

@@ -25,4 +25,4 @@
 @endforeach
 </div>
 @endif
-@yield('body')</main><footer>Online Bangla Media · Administration V15.1</footer></div></div></body></html>
+@yield('body')</main><footer>Online Bangla Media · Administration V15.2</footer></div></div></body></html>

@@ -7,6 +7,7 @@ class DirectoryRepair151 {
  public static function alias(string $slug):string{return ['india-national'=>'india','world'=>'world-news'][$slug]??$slug;}
  public static function categoryGroups(string $category,string $sub=''):array {
   $slug=Str::slug($category);
+  if($slug==='news-and-media')$slug='news-media';
   if($slug==='news-media')return preg_match('/tv|radio|television|broadcast/i',$sub)?['tv-radio']:(stripos($sub,'english')!==false?['english']:['bangla']);
   foreach(DirectoryV15::GROUPS as $key=>[$label,$aliases])if($slug===Str::slug($label)||in_array($slug,$aliases,true))return $key==='all'?[]:[self::alias($key)];
   return [];
@@ -23,7 +24,7 @@ class DirectoryRepair151 {
     if(count($matches)>1||($slugMatch&&(!$matches||$slugMatch->id!==$matches[0]->id))||(!$matches&&!empty($byName[$name]))){$stats['conflicts'][]=['title'=>$r['title'],'url'=>$r['url'],'reason'=>'Ambiguous existing URL, slug or title; manual review'];continue;}
     $e=$matches[0]??null;
     if(!$e){$cat=null;foreach(DirectoryV15::categorySlugs($r['category']) as $s){$cat=Category::where('slug',$s)->first();if($cat)break;}$cat??=Category::where('name',$r['category'])->first();if(!$cat)$cat=Category::create(['name'=>$r['category'],'slug'=>Str::slug($r['category']),'enabled'=>true,'featured'=>false,'sort_order'=>180]);
-     if(Entry::where('slug',$r['slug'])->exists()){$stats['conflicts'][]=['title'=>$r['title'],'reason'=>'Slug already used by another record'];continue;}
+     if(Entry::where('slug',$r['slug'])->exists()){$stats['conflicts'][]=['title'=>$r['title'],'url'=>$r['url'],'reason'=>'Slug already used by another record'];continue;}
      $e=Entry::create(['slug'=>$r['slug'],'fingerprint'=>hash('sha256','v151:'.$key),'type'=>'directory','title'=>$r['title'],'title_bn'=>$r['title_bn']??null,'summary'=>$r['summary'],'url'=>$r['url'],'category'=>$cat->name,'country'=>$r['country'],'city'=>$r['city']??null,'status'=>'pending','details'=>['subcategory'=>$r['kind']??'Newspaper','research_reference'=>$r['reference']??null],'editorial_note'=>'V15.1 candidate: verify official source before publication.']);$byUrl[$key]=[$e];$bySlug[$e->slug]=$e;$byName[$name]=[$e];$stats['created_pending']++;
     }else { $stats['matched']++;
      // Restore a missing category reference only when a single known, enabled catalogue category exists. Never re-enable a disabled category.

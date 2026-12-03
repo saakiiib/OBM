@@ -1,0 +1,31 @@
+V14 changed/new files (relative to Laravel root)
+.env.example
+V14-HANDOVER.md
+app/Http/Controllers/AdminController.php
+app/Http/Controllers/ContentReviewController.php
+app/Http/Controllers/PortalController.php
+app/Http/Controllers/SeoController.php
+app/Models/Entry.php
+app/Services/ContentReview.php
+app/Services/Importer.php
+app/Services/PublicationGuard.php
+config/obm.php
+config/seo.php
+database/migrations/2026_11_29_000001_v14_content_review.php
+resources/views/admin/content-health.blade.php
+resources/views/admin/content.blade.php
+resources/views/admin/layout.blade.php
+resources/views/admin/seo.blade.php
+resources/views/edit.blade.php
+resources/views/entryform.blade.php
+resources/views/home.blade.php
+resources/views/layout.blade.php
+routes/console.php
+routes/web.php
+scripts/verify-release.php
+tests/v14-publication-guard.php
+
+Excluded generated cache files (clear on server; do not copy from baseline):
+bootstrap/cache/config.php
+bootstrap/cache/packages.php
+bootstrap/cache/services.php
