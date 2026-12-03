@@ -31,7 +31,7 @@
 @endforeach
 </div></section>
 <section class="obm45-section obm46-intro"><div class="obm45-heading"><h2>Trusted resources for Bengali communities at home and abroad</h2></div><p>Find Bangla newspapers, television, universities, hospitals, public services, jobs, scholarships and community resources across Bangladesh, India and the world. Visit the original providers directly for current information.</p></section>
-<div class="obm45-editorial" id="media-sources">
+<div class="obm45-editorial obm151-editorial" id="media-sources">
 @if($availableCategories->has('news-media'))
 <section class="obm45-section"><div class="obm45-heading"><h2>Bangladesh &amp; international news sources</h2><a href="/media-directory">View all →</a></div>
 <nav class="obm46-tabs" id="obm-media-tabs" aria-label="Media groups">
@@ -55,7 +55,7 @@
 </template>
 @endforeach
 <script defer src="/media-tabs-v71.js"></script>
-<div class="obm7-media-links"><a id="obm-media-full" href="{{ $mediaDestinations[$selectedMedia] }}">View full selected group →</a><a href="/submit?category=News%20%26%20Media">+ Suggest a newspaper →</a><a href="/media-directory">All media →</a>
+<div class="obm7-media-links"><a id="obm-media-full" href="{{ $mediaDestinations[$selectedMedia] }}">View full selected group →</a><a href="/submit?type=newspaper&amp;category=News%20%26%20Media">+ Suggest a newspaper →</a><a href="/media-directory">All media →</a>
 </div></section>
 @endif
 <section class="obm45-section obm45-side"><div class="obm45-heading"><h2>Popular newspapers</h2></div><div class="obm46-popular-papers">

@@ -27,3 +27,6 @@
 .obm-home-main .obm45-hero-copy{min-width:0}
 .obm-home-main .obm45-search{min-width:0;width:100%}
 .obm-home-main>.notice,.obm-home-main>.errors{width:94%;max-width:1320px;margin:12px auto}
+
+/* V15.1: only the media grid; do not stretch empty groups. */
+.obm151-editorial{align-items:start;align-content:start;min-height:0}.obm151-editorial>section{align-self:start;min-height:0;height:auto}.obm151-editorial .obm46-news-grid{min-height:0;height:auto;align-content:start;grid-auto-rows:auto}.obm151-editorial .obm46-news-grid>.obm45-sub{grid-column:1/-1}.obm151-editorial .obm45-side{max-height:460px;overflow:auto}

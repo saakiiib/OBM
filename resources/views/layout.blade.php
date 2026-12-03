@@ -10,7 +10,7 @@ $seo=\App\Services\Seo::meta($__env->yieldContent('title','Online Bangla Media')
 <script type="application/ld+json">{!! json_encode(['@context'=>'https://schema.org','@type'=>'WebSite','name'=>'Online Bangla Media','alternateName'=>'OBM','url'=>\App\Services\Seo::url()],JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT|JSON_UNESCAPED_SLASHES) !!}</script>
 <script type="application/ld+json">{!! json_encode(['@context'=>'https://schema.org','@type'=>'Organization','name'=>'Online Bangla Media','url'=>\App\Services\Seo::url(),'logo'=>\App\Services\Seo::url('/assets/logo-header.webp')],JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT|JSON_UNESCAPED_SLASHES) !!}</script>
 @endif
-<link rel="stylesheet" href="/portal-v45.css?v=10.1">
+<link rel="stylesheet" href="/portal-v45.css?v=15.1">
 <link rel="stylesheet" href="/portal-v47.css?v=4.7">
 <link rel="stylesheet" href="/portal-v12.css?v=12">
 @stack('head')

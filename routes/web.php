@@ -47,3 +47,17 @@ Route::middleware(['auth',\App\Http\Middleware\AdminOnly::class])->prefix('admin
 });
 
 Route::get('/media-directory',[\App\Http\Controllers\PortalController::class,'mediaDirectory']);
+
+// V15.1: connect the existing V15 media and account modules.
+Route::get('/media',fn()=>redirect('/media-directory',301));
+Route::get('/media/{slug}',fn(string $slug)=>redirect('/media-directory?'.http_build_query(['group'=>['india'=>'india-national','world-news'=>'world'][$slug]??$slug]),301))->where('slug','[a-z0-9-]+');
+Route::middleware(['auth',\App\Http\Middleware\AdminOnly::class])->prefix('admin')->group(function(){
+ $m=\App\Http\Controllers\MediaController::class;$a=\App\Http\Controllers\AdminAccountController::class;
+ Route::get('/media',[$m,'admin']);Route::get('/media/create',[$m,'create']);Route::post('/media',[$m,'save']);
+ Route::get('/media/groups',[$m,'groups']);Route::post('/media/groups/{group?}',[$m,'saveGroup'])->whereNumber('group');
+ Route::get('/media/submissions',[$m,'inbox']);Route::get('/media/submissions/{submission}',[$m,'submission'])->whereNumber('submission');
+ Route::post('/media/submissions/{submission}/reject',[$m,'reject'])->whereNumber('submission');Route::post('/media/submissions/{submission}/link',[$m,'linkExisting'])->whereNumber('submission');
+ Route::post('/media/attach',[$m,'attach']);Route::post('/media/csv',[$m,'csv']);Route::get('/media/template',[$m,'template']);Route::get('/media/export',[$m,'export']);Route::post('/media/bulk',[$m,'bulk']);
+ Route::get('/media/{entry}',[$m,'edit'])->whereNumber('entry');Route::post('/media/{entry}',[$m,'save'])->whereNumber('entry');Route::post('/media/{entry}/check',[$m,'check'])->whereNumber('entry')->middleware('throttle:6,1');
+ Route::get('/users',[$a,'index']);Route::post('/users/{user?}',[$a,'save'])->whereNumber('user');Route::get('/account',[$a,'account']);Route::post('/account/password',[$a,'password']);
+});

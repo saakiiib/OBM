@@ -17,8 +17,8 @@
 @csrf
 <fieldset><legend>01 · Your request</legend><div class="fields">
 <div class="wide"><label for="type">Request type <span class="required">*</span></label><select id="type" name="type" required @error('type') aria-invalid="true" @enderror>
-@foreach(['new'=>'Suggest a new listing','correction'=>'Correct existing information','broken'=>'Report a broken link','job'=>'Share a job opportunity','scholarship'=>'Share a scholarship','event'=>'Share a community event','general'=>'General enquiry'] as $value=>$label)
-<option value="{{ $value }}" @selected(old('type',request('listing')?'correction':'new')===$value)>{{ $label }}</option>
+@foreach(['newspaper'=>'Suggest a newspaper or media source','new'=>'Suggest a new listing','correction'=>'Correct existing information','broken'=>'Report a broken link','job'=>'Share a job opportunity','scholarship'=>'Share a scholarship','event'=>'Share a community event','general'=>'General enquiry'] as $value=>$label)
+<option value="{{ $value }}" @selected(old('type',request('type')==='newspaper'?'newspaper':(request('listing')?'correction':'new'))===$value)>{{ $label }}</option>
 @endforeach
 </select>@error('type')<p class="field-error">{{ $message }}</p>@enderror</div>
 <div class="wide"><label for="listing">Listing name or subject <span class="required">*</span></label><input id="listing" name="listing" required maxlength="200" placeholder="e.g. Organisation name or event title" value="{{ old('listing',is_string(request('listing'))?request('listing'):'') }}" @error('listing') aria-invalid="true" @enderror>@error('listing')<p class="field-error">{{ $message }}</p>@enderror</div>

@@ -18,7 +18,7 @@
 @forelse($entries as $e)
 @include('home-resource',['e'=>$e,'style'=>'paper'])
 @empty
-<p>No published resources in this group yet. <a href="/submit?category=News%20%26%20Media">Suggest a newspaper →</a></p>
+<p>No published resources in this group yet. <a href="/submit?type=newspaper&amp;category=News%20%26%20Media">Suggest a newspaper →</a></p>
 @endforelse
 </div>
 {{ $entries->links('admin.pagination') }}
