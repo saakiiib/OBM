@@ -1,0 +1,19 @@
+<?php
+// Dependency-free checks. Laravel database/browser testing is separate.
+foreach(['PublicationGuard','MediaDirectory','DirectoryRepair151','ResourceCounts','Seo','OpportunityRegions','DirectoryImport16'] as $name)require __DIR__.'/../app/Services/'.$name.'.php';
+require __DIR__.'/../app/Http/Controllers/RegionalController.php';
+use App\Services\{ResourceCounts,MediaDirectory,PublicationGuard,Seo,OpportunityRegions,DirectoryImport16};
+$n=0;function expect17($condition,$label){global $n;if(!$condition)throw new RuntimeException($label);echo 'PASS '.(++$n).' '.$label.PHP_EOL;}
+$fixture=function($url,$category,$sub='',$groups=[],$country='Bangladesh',$city='Dhaka'){return (object)['url'=>$url,'title'=>'Fixture','category'=>$category,'details'=>['subcategory'=>$sub],'mediaGroups'=>array_map(fn($g)=>(object)['slug'=>$g],$groups),'country'=>$country,'city'=>$city];};
+$rows=[$fixture('https://www.bbc.com/news/','News & Media','',['world-news','uk'],'United Kingdom','London'),$fixture('http://bbc.com/news','News & Media','',['world-news'],'GB','London'),$fixture('https://buet.ac.bd/','Education','Public University'),$fixture('https://northsouth.edu','Education','Private University'),$fixture('https://iut-dhaka.edu','Education','International University',[],'Bangladesh','Gazipur'),$fixture('https://example.com/job','Jobs')];
+$c=ResourceCounts::summarize($rows,['dhaka'=>['name'=>'Dhaka'],'gazipur'=>['name'=>'Gazipur']],['uk'=>['United Kingdom','GB']]);
+expect17($c['total']===4,'normalized URLs deduplicated and placeholders excluded');expect17($c['media']===1&&$c['groups']['world-news']===1&&$c['groups']['uk']===1,'multi-group publisher counted once overall');expect17(ResourceCounts::group($c,'world')===1&&ResourceCounts::group($c,'all')===1,'public group aliases');expect17($c['categories']['Education']===3&&$c['universities']===3&&$c['public']===1&&$c['private']===1,'university breakdown');expect17($c['districts']['dhaka']===2&&$c['districts']['gazipur']===1&&$c['countries']['uk']===1,'regional deduplication');
+$req=fn($q)=>new class($q){public function __construct(private array $q){}function query(){return $this->q;}};
+expect17(!Seo::hasFilters($req(['utm_source'=>'facebook','gclid'=>'x'])),'tracking query stays canonical');expect17(Seo::hasFilters($req(['media'=>'uk'])),'media filter noindex');expect17(!Seo::hasFilters($req(['page'=>2]))&&Seo::hasFilters($req(['page'=>2]),false),'pagination rules');expect17(Seo::hasFilters($req(['q'=>'jobs','utm_source'=>'x'])),'search filter noindex');
+expect17(array_keys(OpportunityRegions::LABELS)===array_keys(OpportunityRegions::COUNTRIES)&&in_array('gb',OpportunityRegions::COUNTRIES['uk'],true),'region filters match provider codes');
+$guides=json_decode(file_get_contents(__DIR__.'/../resources/editorial/guides.json'),true,512,JSON_THROW_ON_ERROR);expect17(count($guides)===8,'eight guides');foreach($guides as $slug=>$g)expect17(isset($g['en']['sections'],$g['bn']['sections'])&&count($g['en']['sections'])===count($g['bn']['sections']),'bilingual '.$slug);
+$path=__DIR__.'/../database/';$known=[];foreach(['directory-v15.json','media-v15.json','directory-v16.json','directory.json','directory-v7.json'] as $file)foreach(json_decode(file_get_contents($path.$file),true,512,JSON_THROW_ON_ERROR) as $r){$url=$r['url']??$r['website']??'';if($url)$known[MediaDirectory::normalizeUrl($url)]=true;}
+$rows=json_decode(file_get_contents($path.'directory-v17.json'),true,512,JSON_THROW_ON_ERROR);$districts=json_decode(file_get_contents($path.'districts.json'),true,512,JSON_THROW_ON_ERROR);
+foreach($rows as $r){$key=MediaDirectory::normalizeUrl($r['url']);expect17(!isset($known[$key])&&!PublicationGuard::invalid($r['url'],$r['title'])&&(!$r['district']||isset($districts[$r['district']])), 'new candidate '.$r['title']);$known[$key]=true;}
+expect17(DirectoryImport16::read($path.'directory-v17.csv','csv')===$rows,'V17 CSV matches JSON');
+echo "PASS $n checks\n";

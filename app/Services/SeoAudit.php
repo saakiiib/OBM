@@ -7,6 +7,8 @@ class SeoAudit
     public function run(): array
     {
         $entries = Entry::where('status', 'published')->get();
+        $active=\App\Http\Controllers\PortalController::active()->pluck('id')->flip();
+        $blocked=\Illuminate\Support\Facades\DB::table('seo_pages')->where('noindex',true)->pluck('path')->flip();
         $samples = [];
         $indexable = 0;
         $missing = 0;
@@ -14,16 +16,16 @@ class SeoAudit
         $sampleLike = 0;
 
         foreach ($entries as $entry) {
-            if (Seo::entryIndexable($entry)) {
+            if (isset($active[$entry->id]) && !isset($blocked['/entry/'.$entry->slug]) && Seo::entryContentIndexable($entry)) {
                 $indexable++;
             }
-            if (trim((string) $entry->summary) === '') {
+            if ($entry->type!=='news' && trim((string) $entry->summary) === '') {
                 $missing++;
             }
             if ($this->isExpired($entry)) {
                 $expired++;
             }
-            if (PublicationGuard::looksLikeSample((string) $entry->title, (string) $entry->slug)) {
+            if (PublicationGuard::invalid((string)$entry->url,(string)$entry->title)) {
                 $sampleLike++;
                 $samples[] = [
                     'id' => $entry->id,

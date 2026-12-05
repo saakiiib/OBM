@@ -6,17 +6,17 @@ $remaining = $menus->slice(7);
 @endphp
 <details class="obm47-menu"><summary>☰ Menu</summary><div class="obm47-mobile-links">
 @foreach($menus as $menu)
-<a href="{{ $menu->destination }}" @if(request()->getPathInfo() === $menu->destination) aria-current="page" @endif>{{ $menu->label }}</a>
+@include('v17.menu-item')
 @endforeach
 </div></details>
 <nav class="obm47-nav" aria-label="Main navigation">
 @foreach($primary as $menu)
-<a href="{{ $menu->destination }}" @if(request()->getPathInfo() === $menu->destination) aria-current="page" @endif>{{ $menu->label }}</a>
+@include('v17.menu-item')
 @endforeach
 @if($remaining->isNotEmpty())
 <details class="obm47-more"><summary>More <span aria-hidden="true">⌄</span></summary><div class="obm47-dropdown">
 @foreach($remaining as $menu)
-<a href="{{ $menu->destination }}" @if(request()->getPathInfo() === $menu->destination) aria-current="page" @endif>{{ $menu->label }}</a>
+@include('v17.menu-item')
 @endforeach
 </div></details>
 @endif

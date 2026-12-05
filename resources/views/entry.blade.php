@@ -1,7 +1,7 @@
 @extends('layout')
 @section('title', $entry->title . ' | Online Bangla Media')
 @section('description', \Illuminate\Support\Str::limit((string) $entry->summary, 150))
-@section('robots', ($entry->type === 'news' || !trim((string)$entry->summary) || ($entry->type === 'directory' && !$entry->verified_at)) ? 'noindex,follow' : 'index,follow')
+@section('robots', \App\Services\Seo::entryContentIndexable($entry) ? 'index,follow' : 'noindex,follow')
 @push('structured')
 <script type="application/ld+json">{!! json_encode(['@context'=>'https://schema.org','@type'=>'BreadcrumbList','itemListElement'=>[['@type'=>'ListItem','position'=>1,'name'=>'Home','item'=>\App\Services\Seo::url('/')],['@type'=>'ListItem','position'=>2,'name'=>config('obm.types')[$entry->type],'item'=>\App\Services\Seo::url('/opportunities/'.$entry->type)],['@type'=>'ListItem','position'=>3,'name'=>$entry->title,'item'=>\App\Services\Seo::url('/entry/'.$entry->slug)]]],JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT|JSON_UNESCAPED_SLASHES) !!}</script>
 @endpush
@@ -41,6 +41,14 @@
 @if(filter_var($entry->url, FILTER_VALIDATE_URL) && in_array(parse_url($entry->url, PHP_URL_SCHEME), ['http','https'], true))
 <a class="action" href="{{ $entry->url }}" rel="noopener noreferrer nofollow" target="_blank">Original source / apply ↗</a>
 @endif
+<p><button type="button" data-obm-save data-slug="{{ $entry->slug }}" data-title="{{ $entry->title }}" hidden aria-pressed="false">Save this resource</button> <a href="/saved-resources">Saved resources →</a></p><p id="obm17-save-status" role="status"></p><script defer src="/favourites-v17.js"></script>
 <p><a href="/submit?listing={{ urlencode($entry->title) }}">Report incorrect information</a></p>
 </article>
+@if(isset($related) && $related->isNotEmpty())
+<section class="obm17-related"><h2>Related resources</h2><ul>
+@foreach($related as $item)
+<li><a href="/entry/{{ $item->slug }}">{{ $item->title }}</a></li>
+@endforeach
+</ul></section>
+@endif
 @endsection

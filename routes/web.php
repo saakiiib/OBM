@@ -6,7 +6,7 @@ Route::middleware(['auth',\App\Http\Middleware\AdminOnly::class])->prefix('admin
 Route::get('/scholarship-sources',fn()=>redirect('/categories/scholarship-providers',301));
 Route::get('/directory.html',fn(\Illuminate\Http\Request $r)=>redirect('/opportunities/directory'.($r->filled('q')?'?'.http_build_query(['q'=>(string)$r->input('q')]):''),301));
 Route::get('/ads.txt',function(){ $id=config('advertising.publisher');abort_unless(preg_match('/^pub-[0-9]{16}$/D',$id),404);return response('google.com, '.$id.', DIRECT, f08c47fec0942fa0'.PHP_EOL,200,['Content-Type'=>'text/plain']);});
-Route::get('/profile-{slug}.html',fn(string $slug)=>redirect('/entry/'.$slug,301))->where('slug','[a-z0-9-]+');
+Route::get('/profile-{slug}.html',function(string $slug){abort_unless(P::active()->where('slug',$slug)->exists(),410);return redirect('/entry/'.$slug,301);})->where('slug','[a-z0-9-]+');
 Route::get('/listing.html',function(\Illuminate\Http\Request $r){$id=$r->input('id');return redirect(is_string($id)&&preg_match('/^[a-z0-9-]+$/D',$id)?'/entry/'.$id:'/opportunities/directory',301);});
 Route::get('/categories',[P::class,'categories']);
 Route::get('/categories/{slug}',[P::class,'category']);
@@ -61,4 +61,25 @@ Route::middleware(['auth',\App\Http\Middleware\AdminOnly::class])->prefix('admin
  Route::post('/media/attach',[$m,'attach']);Route::post('/media/csv',[$m,'csv']);Route::get('/media/template',[$m,'template']);Route::get('/media/export',[$m,'export']);Route::post('/media/bulk',[$m,'bulk']);
  Route::get('/media/{entry}',[$m,'edit'])->whereNumber('entry');Route::post('/media/{entry}',[$m,'save'])->whereNumber('entry');Route::post('/media/{entry}/check',[$m,'check'])->whereNumber('entry')->middleware('throttle:6,1');
  Route::get('/users',[$a,'index']);Route::post('/users/{user?}',[$a,'save'])->whereNumber('user');Route::get('/account',[$a,'account']);Route::post('/account/password',[$a,'password']);
+});
+
+// V16 universal directory imports; existing public and media routes unchanged.
+Route::middleware(['auth',\App\Http\Middleware\AdminOnly::class])->prefix('admin/directory-import')->group(function(){
+ Route::get('/',[\App\Http\Controllers\DirectoryImportController::class,'index']);
+ Route::post('/',[\App\Http\Controllers\DirectoryImportController::class,'run'])->middleware('throttle:4,1');
+ Route::get('/template',[\App\Http\Controllers\DirectoryImportController::class,'template']);
+ Route::get('/xml-template',[\App\Http\Controllers\DirectoryImportController::class,'xmlTemplate']);
+ Route::post('/{batch}/rollback',[\App\Http\Controllers\DirectoryImportController::class,'rollback'])->whereNumber('batch');
+});
+
+// V17: exact historical URLs matched to the equivalent seeded provider, not blanket redirects.
+Route::get('/jobs/bdjobs.html',function(){ $entry=P::active()->where('slug','resource-bdjobs')->first();abort_unless($entry,404);return redirect('/entry/'.$entry->slug,301);});
+Route::get('/tvradio/atnbangla.html',function(){ $entry=P::active()->where('slug','resource-atn-bangla')->first();abort_unless($entry,404);return redirect('/entry/'.$entry->slug,301);});
+
+
+Route::view('/saved-resources','v17.favourites');
+
+Route::middleware(['auth',\App\Http\Middleware\AdminOnly::class])->prefix('admin/seo-audit')->group(function(){
+ Route::get('/',[\App\Http\Controllers\SeoAuditController::class,'index']);
+ Route::post('/run',[\App\Http\Controllers\SeoAuditController::class,'run'])->middleware('throttle:3,1');
 });

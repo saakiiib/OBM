@@ -1,0 +1,237 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+  <resource>
+    <title>University of Frontier Technology, Bangladesh</title>
+    <title_bn />
+    <url>https://uftb.ac.bd/</url>
+    <category>Education</category>
+    <subcategory>Public University</subcategory>
+    <country>Bangladesh</country>
+    <district>gazipur</district>
+    <city>Gazipur</city>
+    <groups />
+    <summary>Visit the original website for current information. Confirm institutional recognition, approved programmes and admissions with the appropriate authority.</summary>
+    <reference>https://www.ugc.gov.bd/universities/public-universities</reference>
+  </resource>
+  <resource>
+    <title>Netrokona University</title>
+    <title_bn />
+    <url>https://neu.ac.bd/</url>
+    <category>Education</category>
+    <subcategory>Public University</subcategory>
+    <country>Bangladesh</country>
+    <district>netrokona</district>
+    <city>Netrokona</city>
+    <groups />
+    <summary>Visit the original website for current information. Confirm institutional recognition, approved programmes and admissions with the appropriate authority.</summary>
+    <reference>https://www.ugc.gov.bd/universities/public-universities</reference>
+  </resource>
+  <resource>
+    <title>Sunamganj Science and Technology University</title>
+    <title_bn />
+    <url>https://sstu.ac.bd/</url>
+    <category>Education</category>
+    <subcategory>Public University</subcategory>
+    <country>Bangladesh</country>
+    <district>sunamganj</district>
+    <city>Sunamganj</city>
+    <groups />
+    <summary>Visit the original website for current information. Confirm institutional recognition, approved programmes and admissions with the appropriate authority.</summary>
+    <reference>https://www.ugc.gov.bd/universities/public-universities</reference>
+  </resource>
+  <resource>
+    <title>Jamalpur Science and Technology University</title>
+    <title_bn />
+    <url>https://www.jstu.ac.bd/</url>
+    <category>Education</category>
+    <subcategory>Public University</subcategory>
+    <country>Bangladesh</country>
+    <district>jamalpur</district>
+    <city>Jamalpur</city>
+    <groups />
+    <summary>Visit the original website for current information. Confirm institutional recognition, approved programmes and admissions with the appropriate authority.</summary>
+    <reference>https://www.ugc.gov.bd/universities/public-universities</reference>
+  </resource>
+  <resource>
+    <title>Pirojpur Science and Technology University</title>
+    <title_bn />
+    <url>https://www.prstu.ac.bd/</url>
+    <category>Education</category>
+    <subcategory>Public University</subcategory>
+    <country>Bangladesh</country>
+    <district>pirojpur</district>
+    <city>Pirojpur</city>
+    <groups />
+    <summary>Visit the original website for current information. Confirm institutional recognition, approved programmes and admissions with the appropriate authority.</summary>
+    <reference>https://www.ugc.gov.bd/universities/public-universities</reference>
+  </resource>
+  <resource>
+    <title>Aviation and Aerospace University, Bangladesh</title>
+    <title_bn />
+    <url>https://www.aaub.edu.bd/</url>
+    <category>Education</category>
+    <subcategory>Public University</subcategory>
+    <country>Bangladesh</country>
+    <district />
+    <city />
+    <groups />
+    <summary>Visit the original website for current information. Confirm institutional recognition, approved programmes and admissions with the appropriate authority.</summary>
+    <reference>https://afd.gov.bd/index.php/training/training-institutions/aaub</reference>
+  </resource>
+  <resource>
+    <title>Kishoreganj University</title>
+    <title_bn />
+    <url>https://kiu.ac.bd/</url>
+    <category>Education</category>
+    <subcategory>Public University</subcategory>
+    <country>Bangladesh</country>
+    <district>kishoreganj</district>
+    <city>Kishoreganj</city>
+    <groups />
+    <summary>Visit the original website for current information. Confirm institutional recognition, approved programmes and admissions with the appropriate authority.</summary>
+    <reference>https://www.ugc.gov.bd/universities/public-universities</reference>
+  </resource>
+  <resource>
+    <title>Naogaon University</title>
+    <title_bn />
+    <url>https://nau.ac.bd/</url>
+    <category>Education</category>
+    <subcategory>Public University</subcategory>
+    <country>Bangladesh</country>
+    <district>naogaon</district>
+    <city>Naogaon</city>
+    <groups />
+    <summary>Visit the original website for current information. Confirm institutional recognition, approved programmes and admissions with the appropriate authority.</summary>
+    <reference>https://www.ugc.gov.bd/universities/public-universities</reference>
+  </resource>
+  <resource>
+    <title>Bangladesh Islami University</title>
+    <title_bn />
+    <url>https://biu.ac.bd/</url>
+    <category>Education</category>
+    <subcategory>Private University</subcategory>
+    <country>Bangladesh</country>
+    <district />
+    <city />
+    <groups />
+    <summary>Visit the original website for current information. Confirm institutional recognition, approved programmes and admissions with the appropriate authority.</summary>
+    <reference>https://www.ugc.gov.bd/universities/private-universities</reference>
+  </resource>
+  <resource>
+    <title>Bangladesh Army University of Science and Technology, Khulna</title>
+    <title_bn />
+    <url>https://baustkhulna.ac.bd/</url>
+    <category>Education</category>
+    <subcategory>Private University</subcategory>
+    <country>Bangladesh</country>
+    <district>khulna</district>
+    <city>Khulna</city>
+    <groups />
+    <summary>Visit the original website for current information. Confirm institutional recognition, approved programmes and admissions with the appropriate authority.</summary>
+    <reference>https://www.ugc.gov.bd/universities/private-universities</reference>
+  </resource>
+  <resource>
+    <title>Atish Dipankar University of Science and Technology</title>
+    <title_bn />
+    <url>https://adust.edu.bd/</url>
+    <category>Education</category>
+    <subcategory>Private University</subcategory>
+    <country>Bangladesh</country>
+    <district />
+    <city />
+    <groups />
+    <summary>Visit the original website for current information. Confirm institutional recognition, approved programmes and admissions with the appropriate authority.</summary>
+    <reference>https://www.ugc.gov.bd/universities/private-universities</reference>
+  </resource>
+  <resource>
+    <title>Anwer Khan Modern University</title>
+    <title_bn />
+    <url>https://akmu.edu.bd/</url>
+    <category>Education</category>
+    <subcategory>Private University</subcategory>
+    <country>Bangladesh</country>
+    <district>dhaka</district>
+    <city>Dhaka</city>
+    <groups />
+    <summary>Visit the original website for current information. Confirm institutional recognition, approved programmes and admissions with the appropriate authority.</summary>
+    <reference>https://www.ugc.gov.bd/universities/private-universities</reference>
+  </resource>
+  <resource>
+    <title>Royal University of Dhaka</title>
+    <title_bn />
+    <url>https://www.royal.edu.bd/</url>
+    <category>Education</category>
+    <subcategory>Private University</subcategory>
+    <country>Bangladesh</country>
+    <district />
+    <city />
+    <groups />
+    <summary>Visit the original website for current information. Confirm institutional recognition, approved programmes and admissions with the appropriate authority.</summary>
+    <reference>https://www.ugc.gov.bd/universities/private-universities</reference>
+  </resource>
+  <resource>
+    <title>Northern University of Business and Technology Khulna</title>
+    <title_bn />
+    <url>https://nubtkhulna.ac.bd/</url>
+    <category>Education</category>
+    <subcategory>Private University</subcategory>
+    <country>Bangladesh</country>
+    <district>khulna</district>
+    <city>Khulna</city>
+    <groups />
+    <summary>Visit the original website for current information. Confirm institutional recognition, approved programmes and admissions with the appropriate authority.</summary>
+    <reference>https://www.ugc.gov.bd/universities/private-universities</reference>
+  </resource>
+  <resource>
+    <title>Islamic University of Technology</title>
+    <title_bn />
+    <url>https://www.iut-dhaka.edu/</url>
+    <category>Education</category>
+    <subcategory>International University</subcategory>
+    <country>Bangladesh</country>
+    <district>gazipur</district>
+    <city>Gazipur</city>
+    <groups />
+    <summary>Visit the original website for current information. Confirm institutional recognition, approved programmes and admissions with the appropriate authority.</summary>
+    <reference>https://www.iut-dhaka.edu/</reference>
+  </resource>
+  <resource>
+    <title>Asian University for Women</title>
+    <title_bn />
+    <url>https://asian-university.org/</url>
+    <category>Education</category>
+    <subcategory>International University</subcategory>
+    <country>Bangladesh</country>
+    <district>chattogram</district>
+    <city>Chattogram</city>
+    <groups />
+    <summary>Visit the original website for current information. Confirm institutional recognition, approved programmes and admissions with the appropriate authority.</summary>
+    <reference>https://asian-university.org/</reference>
+  </resource>
+  <resource>
+    <title>UGC Public University Directory</title>
+    <title_bn />
+    <url>https://www.ugc.gov.bd/universities/public-universities</url>
+    <category>Education</category>
+    <subcategory>Official university directory</subcategory>
+    <country>Bangladesh</country>
+    <district />
+    <city />
+    <groups />
+    <summary>Visit the original website for current information. Confirm institutional recognition, approved programmes and admissions with the appropriate authority.</summary>
+    <reference>https://www.ugc.gov.bd/universities/public-universities</reference>
+  </resource>
+  <resource>
+    <title>UGC Private University Rules and Notices</title>
+    <title_bn />
+    <url>https://ugc.gov.bd/service-details/forms-private-uni</url>
+    <category>Education</category>
+    <subcategory>Official education resource</subcategory>
+    <country>Bangladesh</country>
+    <district />
+    <city />
+    <groups />
+    <summary>Visit the original website for current information. Confirm institutional recognition, approved programmes and admissions with the appropriate authority.</summary>
+    <reference>https://ugc.gov.bd/service-details/forms-private-uni</reference>
+  </resource>
+</resources>

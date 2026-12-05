@@ -5,14 +5,14 @@
     <div>
         <p class="eyebrow">SEO OPERATIONS</p>
         <h1>SEO audit reports</h1>
-        <p>Weekly content audit results are saved here, so you do not need to open the server log. The audit checks published entries for sample-like records, missing summaries, expired dates and indexing eligibility.</p>
+        <p>Weekly content audit results are saved here, so you do not need to open the server log. The audit checks published entries for placeholder or invalid source URLs, missing summaries, expired dates and indexing eligibility.</p>
     </div>
     <form method="post" action="/admin/seo-audit/run">@csrf
         <button>Run audit now</button>
     </form>
 </div>
 
-<p>The scheduled audit runs every Monday at 08:00 Bangladesh time. Hostinger runs <code>php artisan schedule:run</code> every minute and Laravel decides when the weekly task is due.</p>
+<p>The scheduled audit is configured for every Monday at 08:00 Bangladesh time. Hostinger runs <code>php artisan schedule:run</code> every minute and Laravel decides when the weekly task is due.</p>
 
 @if($latest)
     <section class="panel">
@@ -39,10 +39,10 @@
             <section class="metric"><span>Published but noindex</span><strong>{{ number_format($latest->noindex) }}</strong></section>
             <section class="metric"><span>Missing summaries</span><strong>{{ number_format($latest->missing_summaries) }}</strong></section>
             <section class="metric"><span>Expired still published</span><strong>{{ number_format($latest->expired) }}</strong></section>
-            <section class="metric"><span>Sample-like published</span><strong>{{ number_format($latest->sample_like) }}</strong></section>
+            <section class="metric"><span>Invalid / placeholder sources</span><strong>{{ number_format($latest->sample_like) }}</strong></section>
         </div>
 
-        <p class="small">“Published but noindex” can include intentional news/thin entries. A report is marked healthy when there are no sample-like, missing-summary or expired published records.</p>
+        <p class="small">“Published but noindex” can include intentional news/thin entries. A report is marked healthy when there are no invalid-source, missing-summary or expired published records.</p>
 
         @if(!$latest->canonical_ok)
             <div class="errors" role="alert">
@@ -52,7 +52,7 @@
         @endif
 
         @if(!empty($latest->samples))
-            <h2>Sample-like entries in this run</h2>
+            <h2>Invalid or placeholder sources in this run</h2>
             <div class="panel tablewrap">
                 <table>
                     <thead><tr><th>Type</th><th>Slug</th><th>Title</th><th>Action</th></tr></thead>

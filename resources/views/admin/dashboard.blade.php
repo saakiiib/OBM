@@ -4,7 +4,17 @@
 @foreach($counts as $label=>$count)
 <section class="metric"><span>{{ $label }}</span><strong>{{ number_format($count) }}</strong></section>
 @endforeach
-</div><h2>Content modules</h2><div class="modules">
+</div>
+@php($resourceCounts=\App\Services\ResourceCounts::snapshot())
+<h2>Public directory coverage</h2><p>Distinct eligible website URLs, not editorial verification totals.</p><div class="metrics">
+@foreach(['Useful links'=>$resourceCounts['total'],'Media sources'=>$resourceCounts['media'],'Universities'=>$resourceCounts['universities']] as $label=>$count)
+<section class="metric"><span>{{ $label }}</span><strong>{{ number_format($count) }}</strong></section>
+@endforeach
+</div><div class="panel tablewrap"><table><thead><tr><th>Category</th><th>Useful links</th></tr></thead><tbody>
+@foreach($resourceCounts['categories'] as $name=>$count)
+<tr><td>{{ $name ?: 'Uncategorised' }}</td><td>{{ number_format($count) }}</td></tr>
+@endforeach
+</tbody></table></div><h2>Content modules</h2><div class="modules">
 @foreach(config('obm.types') as $key=>$label)
 <a class="panel module" href="/admin/content/{{ $key }}"><strong>{{ $label }}</strong><span>{{ $types[$key]??0 }} records · Manage →</span></a>
 @endforeach

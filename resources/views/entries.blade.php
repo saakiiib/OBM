@@ -1,9 +1,17 @@
 @extends('layout')
 @section('title',($category?->name??config('obm.types')[$type]).' | Online Bangla Media')
 @section('description',$category?->description??'Explore '.strtolower(config('obm.types')[$type]).' for Bengali communities worldwide. Confirm details with the original provider.')
-@section('robots',count(array_diff(array_keys(request()->query()),['page']))||$entries->isEmpty()?'noindex,follow':'index,follow')
+@section('robots',\App\Services\Seo::hasFilters(request())||($entries->isEmpty()&&(!isset($providerResources)||$providerResources->isEmpty()))?'noindex,follow':'index,follow')
 @section('body')
+@php($resourceCounts=\App\Services\ResourceCounts::snapshot())
 <p class="small"><a href="/">Home</a> / <a href="/categories">Categories</a></p><h1>{{ $category?->name??config('obm.types')[$type] }}</h1>
+@if($category)
+<p class="obm17-count">{{ number_format($resourceCounts['categories'][$category->name]??0) }} useful links in this category</p>
+@endif
+@if($category?->slug==='education')
+<p>Public universities: {{ $resourceCounts['public'] }} · Private universities: {{ $resourceCounts['private'] }}</p>
+@endif
+@include('v17.opportunity-links')
 @if($category?->name_bn)
 <p lang="bn">{{ $category->name_bn }}</p>
 @endif
@@ -21,6 +29,13 @@
 @endif
 @if($category?->slug==='education')
 <select name="institution" aria-label="University type"><option value="">All education resources</option><option value="public" @selected(request('institution')==='public')>Public universities</option><option value="private" @selected(request('institution')==='private')>Private universities</option></select>
+@endif
+@if(in_array($type,['job','scholarship'],true))
+<select name="region" aria-label="Region"><option value="">All regions</option>
+@foreach(\App\Services\OpportunityRegions::LABELS as $key=>$label)
+<option value="{{ $key }}" @selected(request('region')===$key)>{{ $label }}</option>
+@endforeach
+</select>
 @endif
 <button>Search</button></form><div class="portal-grid listing-grid">
 @forelse($entries as $e)
@@ -41,7 +56,7 @@
 @endif
 </article>
 @empty
-<p>No current published entries match this selection. <a href="/submit">Suggest a resource</a>.</p>
+<p>No current published entries match this selection. Provider websites are listed separately below when available. <a href="/submit">Suggest a resource</a>.</p>
 @if($type==='job')
 <p><a href="/categories/jobs">Browse official recruitment providers →</a></p>
 @elseif($type==='event')
@@ -58,7 +73,7 @@
 @if($category)
 @include('ad-slot',['slot'=>'category_bottom'])
 @endif
-@if($type==='scholarship')
-<p><a href="/scholarship-sources">Official scholarship providers</a></p>
+@if(in_array($type,['job','scholarship'],true))
+@include('v17.provider-list')
 @endif
 @endsection

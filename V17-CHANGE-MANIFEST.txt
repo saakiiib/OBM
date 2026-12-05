@@ -1,0 +1,53 @@
+V17 change manifest
+Baseline: Online-Bangla-Media-V16-Laravel.zip
+SHA-256: 963aaba4aac1b74273c40f748239d979085ddfe22effe037558b81c21a94679d
+No existing files removed.
+Modified/new files (including guide and this manifest):
+
+NEW      V17-HANDOVER.md
+MODIFIED app/Http/Controllers/NavigationController.php
+MODIFIED app/Http/Controllers/NewsController.php
+MODIFIED app/Http/Controllers/PortalController.php
+MODIFIED app/Http/Controllers/RegionalController.php
+MODIFIED app/Http/Controllers/SeoAuditController.php
+MODIFIED app/Http/Controllers/SeoController.php
+MODIFIED app/Http/Middleware/CanonicalHost.php
+NEW      app/Services/OpportunityRegions.php
+NEW      app/Services/ResourceCounts.php
+MODIFIED app/Services/Seo.php
+MODIFIED app/Services/SeoAudit.php
+NEW      app/Services/SourceReadiness.php
+MODIFIED bootstrap/app.php
+NEW      database/directory-v17.csv
+NEW      database/directory-v17.json
+NEW      database/directory-v17.xml
+NEW      public/favourites-v17.js
+NEW      public/portal-v17.css
+MODIFIED resources/editorial/guides.json
+MODIFIED resources/views/admin/dashboard.blade.php
+MODIFIED resources/views/admin/layout.blade.php
+MODIFIED resources/views/admin/seo-audit.blade.php
+MODIFIED resources/views/admin/seo.blade.php
+MODIFIED resources/views/admin/sources.blade.php
+MODIFIED resources/views/categories.blade.php
+MODIFIED resources/views/entries.blade.php
+MODIFIED resources/views/entry.blade.php
+MODIFIED resources/views/header-nav.blade.php
+MODIFIED resources/views/home.blade.php
+MODIFIED resources/views/layout.blade.php
+MODIFIED resources/views/live-news.blade.php
+MODIFIED resources/views/media-directory-v15.blade.php
+MODIFIED resources/views/regional-detail.blade.php
+MODIFIED resources/views/regional-index.blade.php
+MODIFIED resources/views/submit.blade.php
+NEW      resources/views/v17/favourites.blade.php
+NEW      resources/views/v17/menu-item.blade.php
+NEW      resources/views/v17/opportunity-links.blade.php
+NEW      resources/views/v17/provider-list.blade.php
+NEW      resources/views/v17/stats.blade.php
+MODIFIED routes/console.php
+MODIFIED routes/web.php
+MODIFIED scripts/verify-release.php
+NEW      tests/v17-staging.php
+NEW      tests/v17-static.php
+NEW      V17-CHANGE-MANIFEST.txt

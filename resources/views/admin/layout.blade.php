@@ -6,7 +6,8 @@
 @endforeach
 <a href="/admin/content/all">All entries</a>@if(\App\Services\AdminAccess::allows(auth()->user(),'/admin/media'))<a href="/admin/media">Media manager</a>@endif
 @if(\App\Services\AdminAccess::allows(auth()->user(),'/admin/users'))<a href="/admin/users">Administrator accounts</a>@endif
-<a href="/admin/account">My account</a><span class="navlabel">WEBSITE</span><a href="/admin/categories">Categories</a><a href="/admin/menus">Navigation menus</a><a href="/admin/guides">Resource guides</a><a href="/admin/website">Website & house ads</a><a href="/admin/missions">Embassies</a><a href="/admin/seo">SEO Manager</a><a href="/admin/health">SEO & import health</a><a href="/admin/content-health">Content health</a><a href="/admin/advertising">Commercial advertising</a><span class="navlabel">OPERATIONS</span><a href="/admin/submissions">Submissions</a><a href="/admin/sources">Import sources</a><a href="/admin/imports">Import history</a><a href="/admin/activity">Activity log</a></nav></aside><div class="workspace-body"><header class="top"><a href="/" target="_blank" rel="noopener">View website ↗</a><span>{{ auth()->user()->name ?? 'Administrator' }}</span><form method="post" action="/admin/logout">@csrf
+@if(\App\Services\AdminAccess::allows(auth()->user(),'/admin/directory-import'))<a href="/admin/directory-import">Directory imports</a>@endif
+<a href="/admin/account">My account</a><span class="navlabel">WEBSITE</span><a href="/admin/categories">Categories</a><a href="/admin/menus">Navigation menus</a><a href="/admin/guides">Resource guides</a><a href="/admin/website">Website & house ads</a><a href="/admin/missions">Embassies</a><a href="/admin/seo">SEO Manager</a>@if(\App\Services\AdminAccess::allows(auth()->user(),'/admin/seo-audit'))<a href="/admin/seo-audit">SEO audit reports</a>@endif<a href="/admin/health">SEO & import health</a><a href="/admin/content-health">Content health</a><a href="/admin/advertising">Commercial advertising</a><span class="navlabel">OPERATIONS</span><a href="/admin/submissions">Submissions</a><a href="/admin/sources">Import sources</a><a href="/admin/imports">Import history</a><a href="/admin/activity">Activity log</a></nav></aside><div class="workspace-body"><header class="top"><a href="/" target="_blank" rel="noopener">View website ↗</a><span>{{ auth()->user()->name ?? 'Administrator' }}</span><form method="post" action="/admin/logout">@csrf
 <button class="secondary">Sign out</button></form></header><main>
 @if(session('success'))
 <p class="notice" role="status">{{ session('success') }}</p>
@@ -25,4 +26,4 @@
 @endforeach
 </div>
 @endif
-@yield('body')</main><footer>Online Bangla Media · Administration V15.2</footer></div></div></body></html>
+@yield('body')</main><footer>Online Bangla Media · Administration V17</footer></div></div></body></html>

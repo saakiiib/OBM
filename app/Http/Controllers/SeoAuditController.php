@@ -21,7 +21,7 @@ class SeoAuditController
         return redirect('/admin/seo-audit')->with(
             'success',
             $report->healthy()
-                ? 'SEO audit completed. No sample, missing-summary or expired content found.'
+                ? 'SEO audit completed. No invalid-source, missing-summary or expired content found.'
                 : 'SEO audit completed. Issues were found; review the latest report below.'
         );
     }

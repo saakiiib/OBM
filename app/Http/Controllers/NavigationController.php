@@ -6,7 +6,7 @@ use Illuminate\Validation\Rule;
 use App\Services\AdminActivity;
 class NavigationController {
  public static function destinations(): array {
-  $d=['/'=>'Home','/categories'=>'All categories','/submit'=>'Submit listing','/bangla.html'=>'বাংলা','/privacy.html'=>'Privacy','/emergency.html'=>'Emergency','/scholarship-sources'=>'Scholarship providers'];
+  $d=['/'=>'Home','/categories'=>'All categories','/submit'=>'Submit listing','/bangla.html'=>'বাংলা','/privacy.html'=>'Privacy','/emergency.html'=>'Emergency','/scholarship-sources'=>'Scholarship providers','/media-directory'=>'Media directory','/live-news'=>'Latest news','/districts'=>'Districts','/probashi'=>'Probashi centre','/embassies'=>'Embassies','/guides'=>'Resource guides'];
   foreach(config('obm.types') as $k=>$v)$d['/opportunities/'.$k]=$v;
   foreach(Category::orderBy('sort_order')->get() as $c)$d['/categories/'.$c->slug]='Category: '.$c->name.($c->enabled?'':' (disabled)');
   return $d;

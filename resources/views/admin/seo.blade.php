@@ -1,7 +1,7 @@
 @extends('admin.layout')
 @section('title','SEO Manager | OBM')
 @section('body')
-<h1>SEO Manager</h1><p>Override metadata for dynamic public paths. Blank fields retain automatic defaults. Exclusion cannot override built-in safety restrictions.</p>
+<h1>SEO Manager</h1><p><a href="/admin/seo-audit">SEO audit reports and weekly checks →</a></p><p>Override metadata for dynamic public paths. Blank fields retain automatic defaults. Exclusion cannot override built-in safety restrictions.</p>
 <p><a href="/sitemap.xml" target="_blank" rel="noopener">XML sitemap index</a> · <a href="/robots.txt" target="_blank" rel="noopener">Robots.txt</a></p>
 <form method="post" action="/admin/seo">@csrf
 <label>Page path<input name="path" required placeholder="/categories/news-media" maxlength="190" value="{{ old('path',request('path')) }}"></label>

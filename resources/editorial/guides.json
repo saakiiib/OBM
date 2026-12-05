@@ -370,5 +370,177 @@
         }
       ]
     }
+  },
+  "bangladesh-universities": {
+    "en": {
+      "title": "Universities and higher education in Bangladesh",
+      "description": "Explore public and private universities, admission information and official education resources.",
+      "sections": [
+        {
+          "heading": "Start with official university information",
+          "body": "Use the OBM education directory to compare institutions. The University Grants Commission (UGC) maintains separate public and private university lists. Check the current UGC list and the university’s own admission notice before making a decision."
+        },
+        {
+          "heading": "Check recognition and programme details",
+          "body": "Confirm the campus and programme are authorised, and ask the admissions office about entry requirements, teaching language, tuition, accommodation and application deadlines. A directory entry alone does not establish accreditation."
+        },
+        {
+          "heading": "Prepare your application",
+          "body": "Read the current prospectus, collect the required academic records, and use only the institution’s official application and payment channels. Save confirmation receipts. Never pay an unofficial intermediary for a guaranteed admission."
+        },
+        {
+          "heading": "Compare funding and location",
+          "body": "Check scholarship providers and district resources to plan costs, travel and accommodation. Confirm current funding availability and admission dates at the original source."
+        }
+      ],
+      "links": [
+        {
+          "label": "OBM education directory",
+          "url": "/categories/education"
+        },
+        {
+          "label": "UGC public university list",
+          "url": "https://www.ugc.gov.bd/universities/public-universities"
+        },
+        {
+          "label": "UGC private university list",
+          "url": "https://www.ugc.gov.bd/universities/private-universities"
+        },
+        {
+          "label": "Scholarships",
+          "url": "/opportunities/scholarship"
+        },
+        {
+          "label": "District directory",
+          "url": "/districts"
+        }
+      ]
+    },
+    "bn": {
+      "title": "বাংলাদেশের বিশ্ববিদ্যালয় ও উচ্চশিক্ষা",
+      "description": "সরকারি ও বেসরকারি বিশ্ববিদ্যালয়, ভর্তি তথ্য এবং উচ্চশিক্ষার নির্ভরযোগ্য সূত্র খুঁজুন।",
+      "sections": [
+        {
+          "heading": "সরকারি তথ্য দিয়ে শুরু করুন",
+          "body": "ওবিএমের শিক্ষা ডিরেক্টরিতে বিভিন্ন প্রতিষ্ঠান খুঁজুন। বিশ্ববিদ্যালয় মঞ্জুরি কমিশনের (ইউজিসি) সরকারি ও বেসরকারি বিশ্ববিদ্যালয়ের পৃথক তালিকা রয়েছে। সিদ্ধান্ত নেওয়ার আগে বর্তমান তালিকা এবং সংশ্লিষ্ট বিশ্ববিদ্যালয়ের ভর্তি বিজ্ঞপ্তি দেখুন।"
+        },
+        {
+          "heading": "অনুমোদন ও পাঠ্যক্রম যাচাই করুন",
+          "body": "ক্যাম্পাস ও শিক্ষাক্রমের অনুমোদন নিশ্চিত করুন। ভর্তির যোগ্যতা, শিক্ষার ভাষা, টিউশন ফি, আবাসন ও আবেদনের শেষ তারিখ সম্পর্কে ভর্তি অফিসে যোগাযোগ করুন। শুধু ডিরেক্টরিতে নাম থাকলেই অনুমোদন নিশ্চিত হয় না।"
+        },
+        {
+          "heading": "আবেদনের প্রস্তুতি নিন",
+          "body": "বর্তমান ভর্তি নির্দেশিকা পড়ুন, প্রয়োজনীয় শিক্ষাগত কাগজপত্র সংগ্রহ করুন এবং প্রতিষ্ঠানের আনুষ্ঠানিক আবেদন ও অর্থ পরিশোধের মাধ্যম ব্যবহার করুন। রসিদ সংরক্ষণ করুন। নিশ্চিত ভর্তির প্রতিশ্রুতি দিয়ে অর্থ দাবি করা অননুমোদিত ব্যক্তিকে টাকা দেবেন না।"
+        },
+        {
+          "heading": "বৃত্তি ও অবস্থান বিবেচনা করুন",
+          "body": "বৃত্তির সূত্র ও জেলা ডিরেক্টরি দেখে খরচ, যাতায়াত ও আবাসনের পরিকল্পনা করুন। বৃত্তির প্রাপ্যতা ও ভর্তির সময়সীমা মূল সূত্র থেকে নিশ্চিত করুন।"
+        }
+      ],
+      "links": [
+        {
+          "label": "শিক্ষা ডিরেক্টরি",
+          "url": "/categories/education"
+        },
+        {
+          "label": "সরকারি বিশ্ববিদ্যালয়ের তালিকা",
+          "url": "https://www.ugc.gov.bd/universities/public-universities"
+        },
+        {
+          "label": "বেসরকারি বিশ্ববিদ্যালয়ের তালিকা",
+          "url": "https://www.ugc.gov.bd/universities/private-universities"
+        },
+        {
+          "label": "বৃত্তি",
+          "url": "/opportunities/scholarship"
+        },
+        {
+          "label": "জেলা ডিরেক্টরি",
+          "url": "/districts"
+        }
+      ]
+    }
+  },
+  "bangladesh-healthcare": {
+    "en": {
+      "title": "Bangladesh healthcare and hospital services",
+      "description": "Find hospitals, specialist facilities and official healthcare information across Bangladesh.",
+      "sections": [
+        {
+          "heading": "Find a suitable facility",
+          "body": "Browse the OBM healthcare and district directories. The official health facility registry provides another starting point. Confirm that the facility offers the service you need and check the address and contact information directly."
+        },
+        {
+          "heading": "Plan a non-emergency visit",
+          "body": "Contact the hospital or clinic to confirm appointments, opening hours, available specialists, accessibility, fees and documents to bring. Ask the provider about any referral requirements."
+        },
+        {
+          "heading": "Urgent situations",
+          "body": "Do not wait for a directory search in an emergency. Use the relevant emergency service or seek urgent local medical care. The OBM emergency page lists Bangladesh domestic helpline numbers; they may not work overseas."
+        },
+        {
+          "heading": "Protect your privacy",
+          "body": "Use official hospital contact channels. Do not share medical records, passwords or identity documents in a public directory submission. OBM helps locate services; it does not provide diagnosis or guarantee service availability."
+        }
+      ],
+      "links": [
+        {
+          "label": "Healthcare directory",
+          "url": "/categories/health"
+        },
+        {
+          "label": "Official health facility registry",
+          "url": "https://hris.mohfw.gov.bd/public/facility-registry"
+        },
+        {
+          "label": "District directory",
+          "url": "/districts"
+        },
+        {
+          "label": "Emergency helplines",
+          "url": "/emergency.html"
+        }
+      ]
+    },
+    "bn": {
+      "title": "বাংলাদেশের স্বাস্থ্যসেবা ও হাসপাতাল",
+      "description": "বাংলাদেশের হাসপাতাল, বিশেষায়িত চিকিৎসা প্রতিষ্ঠান ও সরকারি স্বাস্থ্যসেবার তথ্য খুঁজুন।",
+      "sections": [
+        {
+          "heading": "উপযুক্ত চিকিৎসা প্রতিষ্ঠান খুঁজুন",
+          "body": "ওবিএমের স্বাস্থ্য ও জেলা ডিরেক্টরি দেখুন। সরকারি স্বাস্থ্য প্রতিষ্ঠান নিবন্ধন তালিকাও তথ্য খোঁজার একটি সূত্র। আপনার প্রয়োজনীয় সেবা সেখানে পাওয়া যায় কি না, ঠিকানা ও যোগাযোগের তথ্য সরাসরি নিশ্চিত করুন।"
+        },
+        {
+          "heading": "সাধারণ চিকিৎসার জন্য প্রস্তুতি",
+          "body": "হাসপাতাল বা ক্লিনিকে যোগাযোগ করে অ্যাপয়েন্টমেন্ট, সময়সূচি, বিশেষজ্ঞ চিকিৎসক, প্রবেশগম্যতা, ফি ও প্রয়োজনীয় কাগজপত্র সম্পর্কে জানুন। রেফারেলের প্রয়োজন আছে কি না জেনে নিন।"
+        },
+        {
+          "heading": "জরুরি পরিস্থিতি",
+          "body": "জরুরি অবস্থায় ডিরেক্টরিতে খোঁজার জন্য অপেক্ষা করবেন না। সংশ্লিষ্ট জরুরি সেবায় যোগাযোগ করুন বা দ্রুত স্থানীয় চিকিৎসাসেবা নিন। ওবিএমের জরুরি সেবা পাতায় বাংলাদেশের অভ্যন্তরীণ হেল্পলাইন রয়েছে; বিদেশ থেকে সেগুলো কাজ নাও করতে পারে।"
+        },
+        {
+          "heading": "ব্যক্তিগত তথ্য সুরক্ষিত রাখুন",
+          "body": "হাসপাতালের আনুষ্ঠানিক যোগাযোগের মাধ্যম ব্যবহার করুন। প্রকাশ্য ডিরেক্টরি ফর্মে চিকিৎসার নথি, পাসওয়ার্ড বা পরিচয়পত্র দেবেন না। ওবিএম সেবার তথ্য খুঁজতে সাহায্য করে; রোগ নির্ণয় বা সেবা পাওয়ার নিশ্চয়তা দেয় না।"
+        }
+      ],
+      "links": [
+        {
+          "label": "স্বাস্থ্য ডিরেক্টরি",
+          "url": "/categories/health"
+        },
+        {
+          "label": "সরকারি স্বাস্থ্য প্রতিষ্ঠান নিবন্ধন",
+          "url": "https://hris.mohfw.gov.bd/public/facility-registry"
+        },
+        {
+          "label": "জেলা ডিরেক্টরি",
+          "url": "/districts"
+        },
+        {
+          "label": "জরুরি হেল্পলাইন",
+          "url": "/emergency.html"
+        }
+      ]
+    }
   }
 }

@@ -16,6 +16,7 @@ class CanonicalHost
     {
         $canonical = 'onlinebanglamedia.com';
         $host = strtolower($request->getHost());
+        if (!in_array($host, [$canonical, 'www.'.$canonical], true) || (!$request->isMethod('GET') && !$request->isMethod('HEAD'))) return $next($request);
         $path = parse_url($request->getRequestUri(), PHP_URL_PATH) ?: '/';
 
         // Some Hostinger setups rewrite / to /public/. Never expose that
